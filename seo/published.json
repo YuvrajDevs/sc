@@ -152,5 +152,12 @@
     "section": "scenarios",
     "keyword": "can my parents check my phone at 16",
     "score": 19
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "app-lock-not-working",
+    "section": "guides",
+    "keyword": "app lock not working",
+    "score": 17
   }
 ]

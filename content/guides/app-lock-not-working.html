@@ -1,0 +1,117 @@
+<!--meta {
+  "title": "App lock not working on Android? Fixes that actually work",
+  "navTitle": "App lock not working",
+  "description": "App lock not working on your Android phone? Fixes for built-in locks on realme, OnePlus, Xiaomi, Infinix and Tecno, plus third-party lock apps that stop.",
+  "keyword": "app lock not working",
+  "alsoTargets": [
+    "realme app lock not working",
+    "xiaomi app lock fingerprint not working",
+    "oneplus app lock not working",
+    "infinix app lock not working",
+    "tecno app lock not working"
+  ],
+  "summary": "Apps open without asking, the fingerprint is ignored, or the lock vanished after an update? Find the cause and fix it.",
+  "date": "2026-12-03",
+  "readMins": 8,
+  "nav": "guides",
+  "steps": [
+    "Check when apps relock and switch it to lock on exit",
+    "Make sure each app, including cloned copies, has its lock switched on",
+    "Re-enable fingerprint for app lock and re-enrol the finger if needed",
+    "For a lock app from the Play Store, restore usage access, display over other apps and battery permissions",
+    "Update the phone, restart, and test with the app swiped out of Recents"
+  ],
+  "faq": [
+    {"q": "Why does my app lock not ask for a password when I open the app?", "a": "Most often the lock is set to relock only when the screen locks, so an app you opened recently stays unlocked until the screen goes off. Change the relock setting to lock when you exit the app, then swipe the app out of Recents and test again."},
+    {"q": "Why is my realme app lock not working?", "a": "Check the Lock app when setting in App lock and choose exiting the app. realme also says its R, S, T and Go editions of realme UI don't support App lock at all, so if the option is missing, check your edition in Settings, About device."},
+    {"q": "Why is my Xiaomi app lock fingerprint not working?", "a": "Open Settings, Apps, App lock, tap the settings icon in the top right and make sure fingerprint unlock is switched on there. After a restart, Android asks for your screen lock PIN or pattern once before any fingerprint works, and a finger that keeps failing is worth deleting and adding again."},
+    {"q": "Why did my app lock app stop working after an update?", "a": "Third-party lock apps depend on permissions such as usage access, display over other apps and freedom from battery restrictions. System updates and battery savers can switch these off. Open the app's page in Settings and turn them back on, and remove it from any battery optimisation list."},
+    {"q": "Is it safe to clear data to fix a broken app lock?", "a": "Not on a locked app. Clearing a locked app's storage wipes its chats and settings for good. Clearing the data of a third-party lock app only resets the lock, but it can also remove the lock from every app until you set it up again."},
+    {"q": "Can an app lock protect my photos if it keeps failing?", "a": "An app lock only guards the door of an app; the photos stay in normal storage either way. For pictures that must stay private, move them into an encrypted vault, which keeps them locked even when another app or a computer reads the phone's storage."}
+  ]
+} -->
+<section class="panel">
+  <div class="panel-inner wrap">
+    <article class="article">
+      <div class="meta">Guide · 8 min read</div>
+      <h1>App lock not working on Android: why it happens and how to fix it</h1>
+      <p class="lead">You switched on app lock, but WhatsApp or Gallery opens without asking, the fingerprint is ignored, or the lock disappeared after an update. When an app lock is not working, the cause is usually a setting, not a fault. This guide goes through the fixes for built-in locks on realme, OnePlus, OPPO, Xiaomi, Infinix and Tecno phones, and for lock apps from the Play Store.</p>
+      <div class="answer">
+        <div class="eyebrow">Quick answer</div>
+        <p>First check when apps relock: if it says "when the screen locks", switch it to lock when you exit the app. Then confirm each app's switch is on, turn fingerprint unlock back on inside the app lock settings, and restart the phone. If you use a lock app from the Play Store, restore its usage access, display over other apps and battery permissions, because updates and battery savers often switch these off.</p>
+      </div>
+      <div class="prose">
+        <h2>First, match the symptom to the cause</h2>
+        <p>"Not working" covers several different problems. Find yours in the table, then jump to the fix.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>What you see</th><th>Likely cause</th><th>Fix</th></tr></thead>
+          <tbody>
+            <tr><td>App opens with no prompt right after you used it</td><td>Relock is set to "when the screen locks"</td><td>Switch to lock on exit (step 1)</td></tr>
+            <tr><td>One app is never locked</td><td>Its switch is off, or it's a cloned copy</td><td>Check the app list (step 2)</td></tr>
+            <tr><td>Only the password works, never the fingerprint</td><td>Fingerprint not enabled for app lock, or a fresh restart</td><td>Step 3</td></tr>
+            <tr><td>A Play Store lock app stopped locking</td><td>A permission was removed or the app was put to sleep</td><td>Step 4</td></tr>
+            <tr><td>App lock option has vanished from Settings</td><td>Your phone's software edition doesn't include it, or it moved after an update</td><td>Search Settings for "App lock"</td></tr>
+            <tr><td>You can't get past the lock at all</td><td>Forgotten password</td><td>Use the maker's reset, see below</td></tr>
+          </tbody>
+        </table></div>
+
+        <h2>Step-by-step: fix an app lock that is not working</h2>
+        <ol>
+          <li><strong>Change when apps relock.</strong> Many built-in locks offer two choices: lock when the screen locks, or lock when you leave the app. With the first, an app you opened a minute ago opens again with no prompt, which looks exactly like a broken lock. realme's own support gives this as the usual reason the password isn't asked for. On realme UI 6.0, open Settings, search for App lock, open it, tap the three dots in the top right and set Lock app when to exiting the app. OPPO and OnePlus phones use a very similar App lock screen.</li>
+          <li><strong>Check every app's switch, including copies.</strong> Open the app lock list and make sure the app you care about is switched on. If you use Dual apps, App twin or a clone feature, the second WhatsApp is treated as its own app on many phones, so look for it separately in the list. Locking Gallery or Photos doesn't lock the file manager either, so switch on Files as well.</li>
+          <li><strong>Turn fingerprint unlock back on for app lock.</strong> Fingerprint for the screen and fingerprint for app lock are often separate switches. On Xiaomi, Redmi and POCO, Xiaomi's help says to open Settings, then Apps, then App lock, and use the settings icon in the top right, where you can turn on fingerprint or face unlock and change the password type. On realme, OPPO and OnePlus, look for fingerprint and face options on the App lock or privacy password screens.</li>
+          <li><strong>Restore the permissions of a Play Store lock app.</strong> Lock apps watch which app is on screen and draw their lock screen on top of it. For that, they usually need usage access, permission to display over other apps, and sometimes an accessibility service. Open Settings, Apps, find the lock app and check each permission it asks for. Then take it out of battery optimisation: names differ, such as Battery, Unrestricted on many phones, Autostart on Xiaomi, or allowing background activity on realme and OPPO. A lock app the system has put to sleep can't lock anything.</li>
+          <li><strong>Update and restart, then test properly.</strong> Install pending system and app updates, restart the phone, and unlock it once with your PIN or pattern. Then swipe the app away from Recents, turn the screen off and on, and tap the app icon. A prompt should appear before anything loads.</li>
+        </ol>
+        <p>If the built-in option has gone missing, open Settings and type "App lock" in the search bar. Menus move between software versions. realme also says the R, S, T and Go editions of realme UI, used on some entry-level phones, don't have App lock at all. Our <a href="{{root}}guides/realme-app-lock">realme app lock guide</a> covers the privacy password paths version by version.</p>
+
+        <h2>When the fingerprint is the problem</h2>
+        <p>"Xiaomi app lock fingerprint not working" and "OnePlus app lock not working" are often the same complaint: the password works, the finger doesn't. A few things cause this on almost every Android phone.</p>
+        <ul>
+          <li><strong>A fresh restart.</strong> After the phone restarts, Android requires your screen lock PIN, pattern or password once before fingerprints work again. Until you've done that, app locks fall back to their password.</li>
+          <li><strong>Too many failed reads.</strong> After repeated failed touches, the phone temporarily stops accepting fingerprints and asks for the PIN instead. Wait, unlock with the PIN, and try again.</li>
+          <li><strong>A worn or badly enrolled finger.</strong> Delete that fingerprint in the security settings and add it again, cleaning the sensor and any screen protector first. Under-display sensors are fussy about thick or scratched protectors.</li>
+          <li><strong>Lock apps and new fingerprints.</strong> Some apps that use the phone's secure key storage stop accepting fingerprints after you add a new one, as a safety measure. If a lock app's fingerprint stopped right after you enrolled a finger, switch fingerprint off and on inside that app.</li>
+        </ul>
+        <p>The <a href="{{root}}guides/app-lock-fingerprint">fingerprint app lock guide</a> shows where each brand keeps the setting.</p>
+
+        <h2>Infinix and Tecno app lock not working</h2>
+        <p>Infinix (XOS) and Tecno (HiOS) phones include an app lock, and its place in Settings has changed between versions, so the reliable route is the Settings search bar: type "App lock" and open the result. The same causes apply as above. Check that each app is switched on, check the relock behaviour if your version offers a choice, and make sure the phone's battery or phone-cleaner tool isn't closing a third-party lock app in the background. If you've forgotten the lock code, use the forgot option on the lock screen and the recovery method you set up, and avoid "app lock remover" downloads from unknown sites, which are a common way to install malware.</p>
+
+        <h2>Forgot the password? That's a different fix</h2>
+        <p>If the lock works but you can't open it, troubleshooting won't help; the maker's reset will. Xiaomi resets App lock through the linked Xiaomi Account, explained step by step in our <a href="{{root}}guides/xiaomi-app-lock-forgot-password">Xiaomi App Lock forgot password guide</a>. realme, OPPO and OnePlus use a privacy password with a security question or recovery option set up in advance. Whatever the brand, don't clear the storage of a locked app to get in: that wipes its chats and data for good.</p>
+
+        <h2>Why a working app lock still isn't enough for private photos</h2>
+        <p>Even a perfectly working app lock only guards the door of an app. The photos you care about still sit in ordinary storage. A file manager you forgot to lock, any app with photo permission, a computer on a USB cable or a cloud backup can show them, lock or no lock. And as you've just seen, one setting or one battery saver can quietly switch the lock off.</p>
+        <p>So use app lock for what it's good at, keeping a borrower out of WhatsApp and Messages, and move truly private photos somewhere the gallery can't reach. Our guide to <a href="{{root}}guides/how-to-hide-photos-on-android">hiding photos on Android</a> compares hiding, locking and encrypting.</p>
+
+        {{cta}}
+
+        <h2>An encrypted vault for the files themselves</h2>
+        <p>Sealcloak is an offline, encrypted vault for Android 8.0 and newer. It doesn't lock other apps; it protects the files you put inside it, so it works alongside your phone's app lock rather than replacing it.</p>
+        <ul>
+          <li><strong>The files are encrypted, not just behind a screen.</strong> Photos, videos, documents, audio, notes and scans are encrypted on the phone with AES-256-GCM, so a file manager or a USB copy only finds unreadable data. Details are on the <a href="{{root}}security">security page</a>.</li>
+          <li><strong>No background permissions to lose.</strong> The vault's lock is built into the app itself, so there's no usage access or battery setting that can switch it off. You open it with a <a href="{{root}}features/pattern-lock">pattern of at least 6 dots on a 5x5 grid</a>, with optional fingerprint or face unlock. The pattern always still works when the fingerprint doesn't.</li>
+          <li><strong>See who tried.</strong> With <a href="{{root}}features/intruder-photos">intruder photos</a> switched on, the front camera photographs whoever gets the pattern wrong three times in a row. You see it after unlocking.</li>
+          <li><strong>A way back if you forget.</strong> Each vault has a 9-word <a href="{{root}}features/recovery-phrase">recovery phrase</a>. Nobody, including the developer, can open a vault without the pattern or the phrase, so keep it safe.</li>
+          <li><strong>Nothing leaves the phone.</strong> No account, no email, and no internet permission at all.</li>
+        </ul>
+        <p>One honest limit: adding files to Sealcloak offers to keep the originals, and deleting them from the gallery is up to you. <a href="{{root}}how-it-works">How it works</a> shows the full flow.</p>
+
+        <h2>Mistakes to avoid</h2>
+        <ul>
+          <li><strong>Clearing a locked app's storage.</strong> It removes the app's data, not just the lock.</li>
+          <li><strong>Installing "unlock" or "remover" tools.</strong> Many ask for full device access. The maker's own reset is free.</li>
+          <li><strong>Leaving relock on "when the screen locks".</strong> It's the most common reason a lock seems broken.</li>
+          <li><strong>Forgetting notification previews.</strong> Message previews can appear on the lock screen even when the app is locked. Hide notification content for chat apps.</li>
+          <li><strong>Locking Gallery but not Files.</strong> The same pictures are a tap away in the file manager.</li>
+        </ul>
+
+        <h2>Bottom line</h2>
+        <p>An app lock not working is usually a relock setting, a switch that's off, fingerprint not enabled for app lock, or a third-party lock app that lost a permission or was put to sleep. Work through the five steps, restart, and test with the app swiped out of Recents. Keep the app lock for your apps, and put photos that really matter in an encrypted vault, where they stay locked whatever happens to a setting.</p>
+        {{faq}}
+      </div>
+      {{related}}
+    </article>
+  </div>
+</section>
