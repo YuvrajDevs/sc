@@ -1,0 +1,128 @@
+<!--meta {
+  "title": "How to encrypt a picture on Android: 5 ways that really work",
+  "navTitle": "Encrypt a picture",
+  "description": "How to encrypt a picture on Android so only you can open it: what phone encryption already covers, built-in locked folders, encrypted ZIP files and vault apps.",
+  "keyword": "how to encrypt a picture",
+  "alsoTargets": ["encrypt a photo on android", "how to encrypt photos", "encrypt pictures on phone", "password protect a picture", "encrypt image before sending"],
+  "summary": "Phone encryption, locked folders, AES ZIP files and vault apps, with what each one protects and where copies leak.",
+  "date": "2026-12-05",
+  "readMins": 9,
+  "nav": "guides",
+  "steps": [
+    "Decide whether the picture stays on your phone or needs to be sent",
+    "To keep it, move it into an encrypted vault or locked folder with its own lock",
+    "To send it, put it in an AES-256 encrypted archive or locked package and share the passphrase separately",
+    "Delete the unencrypted original from the gallery, the trash and any cloud backup",
+    "Write down your recovery code or passphrase somewhere safe"
+  ],
+  "faq": [
+    {"q": "Isn't my Android phone already encrypted?", "a": "Yes. Phones that launched with Android 10 or later must use file-based encryption, so your pictures are encrypted while the phone is locked or off. Once you unlock it, every app with photo access and anyone holding the phone can see them. Encrypting a single picture adds a second key that only you know."},
+    {"q": "Can I password protect a picture without an app?", "a": "Not a single picture in the gallery. Without installing anything you can use Google Photos Locked Folder, Safe folder in Files by Google if it is already on your phone, or your brand's secure area such as Samsung Secure Folder. These lock the picture behind a PIN, pattern or your screen lock rather than turning it into a file you can carry elsewhere."},
+    {"q": "How do I encrypt a picture before sending it?", "a": "Put it in an archive that uses AES-256, such as a 7z or AES ZIP file made with an archive app, and send the passphrase by a different route, such as a phone call. Avoid the old ZipCrypto method, which is weak. The person receiving it needs an app that can open that archive type."},
+    {"q": "Is Google Photos Locked Folder encrypted?", "a": "Google says Locked Folder is protected by Google Photos' standard encryption, and it opens with your phone's screen lock. You cannot set a separate password. Items you do not back up stay only on that phone and are lost if you uninstall Photos, clear its data or lose the phone."},
+    {"q": "What happens if I forget the password to an encrypted picture?", "a": "With real encryption, the picture is gone unless you have a recovery code or a backup you can still open. That is the trade-off for strong protection. Pick a method that gives you a written recovery code and keep it on paper."}
+  ]
+} -->
+<section class="panel">
+  <div class="panel-inner wrap">
+    <article class="article">
+      <div class="meta">Guide · 9 min read</div>
+      <h1>How to encrypt a picture on Android</h1>
+      <p class="lead">You have a photo you want nobody else to open: an ID card, a medical scan, a private moment. This guide explains how to encrypt a picture on Android, which free options really scramble the file, and how to send an encrypted photo to someone without it leaking on the way.</p>
+      <div class="answer">
+        <div class="eyebrow">Quick answer</div>
+        <p>Your phone already encrypts storage while it is locked, but once it's unlocked any app or person using it can see your gallery. To encrypt a picture with a key only you know, move it into an encrypted space with its own lock: a vault app, Samsung Secure Folder, or Safe folder in Files by Google. To send one, put it in an AES-256 encrypted 7z or ZIP archive and share the passphrase separately. Then delete the original from the gallery, the trash and any cloud backup.</p>
+      </div>
+      <div class="prose">
+        <h2>What your phone already encrypts, and what it doesn't</h2>
+        <p>Every phone that launched with Android 10 or later is required to use <strong>file-based encryption</strong>. Your photos sit on the storage chip as scrambled data, and the key is tied to your screen lock. If the phone is switched off, or locked after a restart, someone who pulls the data straight off the chip gets nothing useful.</p>
+        <p>That protection ends the moment the phone is unlocked. After that:</p>
+        <ul>
+          <li>The Gallery and any app with photo permission can show the picture.</li>
+          <li>A friend you hand the phone to can scroll straight to it.</li>
+          <li>A computer you plug in over USB, with file transfer allowed, can copy the DCIM folder.</li>
+          <li>A cloud backup app may already have uploaded a copy.</li>
+        </ul>
+        <p>So when people search for how to encrypt a photo, what they usually want is a <strong>second layer</strong>: the picture stays scrambled even while the phone is open, until they enter a key that is different from the screen lock. Everything below is about adding that layer.</p>
+
+        <h2>Five ways to encrypt a picture, compared</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Method</th><th>Separate key from screen lock</th><th>Good for sending</th><th>Main catch</th></tr></thead>
+          <tbody>
+            <tr><td>Google Photos Locked Folder</td><td>No, uses screen lock</td><td>No</td><td>Anyone who knows your phone PIN can open it</td></tr>
+            <tr><td>Files by Google Safe folder</td><td>Yes, PIN or pattern</td><td>No, sharing is turned off inside it</td><td>Forget the PIN and the files are lost</td></tr>
+            <tr><td>Samsung Secure Folder</td><td>Yes, its own lock</td><td>No</td><td>Galaxy phones only, needs a Samsung account</td></tr>
+            <tr><td>AES-256 7z or ZIP archive</td><td>Yes, a passphrase</td><td>Yes</td><td>Clumsy to view; weak ZipCrypto is still offered by some apps</td></tr>
+            <tr><td>Encrypted vault app</td><td>Yes, its own lock</td><td>Depends on the app</td><td>Only as good as the app's encryption and recovery</td></tr>
+          </tbody>
+        </table></div>
+
+        <h2>Built-in options: no new app needed</h2>
+        <p>Menus change between versions. If a step doesn't match, search the app's settings for the feature name.</p>
+
+        <h3>Google Photos Locked Folder</h3>
+        <ol>
+          <li>Open <strong>Google Photos</strong> and go to <strong>Collections</strong> (older versions: <strong>Library</strong>), then <strong>Utilities</strong> and <strong>Locked Folder</strong>.</li>
+          <li>Tap <strong>Set up Locked Folder</strong> and confirm with your screen lock.</li>
+          <li>Back in your photos, select the picture, tap <strong>More</strong> and choose <strong>Move to Locked Folder</strong>.</li>
+        </ol>
+        <p>Google says Locked Folder is protected by its standard encryption practices. The weak point is the lock: it is your phone's screen lock, and Google states you can't set a different one. Anyone who has watched you type your PIN can open it. If you turn on backup for Locked Folder, copies also go to your Google account.</p>
+
+        <h3>Files by Google: Safe folder</h3>
+        <ol>
+          <li>Open <strong>Files by Google</strong> and tap <strong>Browse</strong>.</li>
+          <li>Scroll to <strong>Collections</strong> and tap <strong>Safe folder</strong>, then choose a PIN or pattern.</li>
+          <li>Find the picture, press and hold it, tap <strong>More</strong> and choose <strong>Move to Safe folder</strong>.</li>
+        </ol>
+        <p>Google describes Safe folder as using Android storage with encryption, behind a PIN or pattern that is separate from your screen lock. It blocks screenshots, and you can't share or back up to Google Drive from inside it. Google is also honest about the limits: if you forget the PIN or pattern you can't get the files back, and someone with unauthorised access to the phone's internal storage may still be able to reach them.</p>
+
+        <h3>Samsung Secure Folder</h3>
+        <p>On a Galaxy phone, set up <strong>Secure Folder</strong> from Settings (search for it), then in <strong>Gallery</strong> select the picture, tap <strong>More</strong> and choose <strong>Move to Secure Folder</strong>. It has its own lock and runs as a separate space on the phone. It needs a Samsung account, and on recent One UI versions you may need to unlock Secure Folder before the move option appears. Our guide to <a href="{{root}}guides/samsung-hidden-photos">Samsung hidden photos</a> covers the Galaxy options in more detail.</p>
+
+        <h2>How to encrypt a picture to send it</h2>
+        <p>Locked folders keep a picture safe on your phone, but they don't help when you need to send a scan of your passport to a landlord or a medical photo to a relative. For that, you want the file itself encrypted, so it stays protected in chat apps, email and the other person's downloads.</p>
+        <ol>
+          <li><strong>Install an archive app</strong> that can create encrypted 7z or ZIP files. Check its store listing or help page says <strong>AES-256</strong>.</li>
+          <li><strong>Select the picture</strong> in the app and choose to compress or create an archive.</li>
+          <li><strong>Pick 7z if you can</strong>, set a long passphrase, and turn on file name encryption if offered, so the name "passport.jpg" isn't visible either.</li>
+          <li>If you must use ZIP, choose <strong>AES-256</strong>, not ZipCrypto or "standard" encryption. ZipCrypto is an old method that can be broken.</li>
+          <li><strong>Send the archive</strong> through any app.</li>
+          <li><strong>Send the passphrase another way</strong>: say it on a call, or send it in a different app. Never in the same message as the file.</li>
+        </ol>
+        <p>The receiver needs an app that opens that archive type. Most desktop archive tools handle 7z and AES ZIP; on phones it varies, so check with them first. And once they extract the picture, it is a normal file on their device. Encryption protects the trip, not what happens after.</p>
+
+        <h2>Why a lock screen isn't the same as encryption</h2>
+        <p>Many "photo lock" apps only put a password screen in front of an ordinary folder. The pictures are still plain JPG files, often just renamed or moved to a hidden folder. Open any file manager with "show hidden files" on, or plug into a computer, and they appear. Our guide to <a href="{{root}}guides/lock-folder-android">locking a folder on Android</a> shows how quickly those tricks fall apart.</p>
+        <p>Real encryption changes the file itself. Without the key, the bytes are noise, wherever they end up: a computer, a backup drive, a repair shop. When you compare apps, look for a plain statement of the encryption method, such as AES-256, and for where the key comes from. Words like "secure" or "private" on their own don't tell you anything.</p>
+
+        {{cta}}
+
+        <h2>Encrypting pictures with Sealcloak</h2>
+        <p>Sealcloak is an Android vault built around this idea. Each picture you add is encrypted on the phone with AES-256-GCM. The key is derived from a pattern you draw on a 5×5 grid (at least 6 dots) using Argon2id, and each vault has its own random master key protected with help from the Android Keystore. Fingerprint or face unlock is optional, and the pattern always still works. The app has no internet permission at all and needs no account, so it has no way to upload your pictures. The <a href="{{root}}security">security page</a> explains how the keys fit together, and <a href="{{root}}features/encryption">encryption</a> covers it in short.</p>
+        <ol>
+          <li>Install Sealcloak, draw your pattern, and write the <strong>9-word recovery phrase</strong> on paper.</li>
+          <li>Tap <strong>+</strong> and add the picture from your gallery or files. You can also take a new photo from inside the app so it goes straight into the vault rather than the gallery. Some camera apps keep their own copy, so check your gallery once after the first try.</li>
+          <li>Open the picture in the vault to check it displays.</li>
+          <li>Delete the original from your gallery yourself, then empty the gallery's trash.</li>
+          <li>To send it, use <a href="{{root}}features/secure-sharing">secure sharing</a>: Sealcloak makes a package locked with a passphrase you choose. Share the passphrase separately.</li>
+        </ol>
+        <p>Screenshots and screen recording are blocked inside the app, and wrong patterns lead to growing waits after the first 4 tries. For a copy that survives a lost phone, set up <a href="{{root}}features/encrypted-backups">encrypted backups</a> to a folder you choose. It is Android only, and if you lose both the pattern and the recovery phrase, nobody can open the vault, including the developer.</p>
+
+        <h2>Mistakes that leave the picture readable</h2>
+        <ul>
+          <li><strong>Forgetting the trash.</strong> Gallery apps and Google Photos keep deleted items in a trash or recycle bin for weeks. Empty it after you move the picture.</li>
+          <li><strong>Cloud backup already ran.</strong> If Google Photos or your phone maker's cloud backed up the photo, delete it there too.</li>
+          <li><strong>Chat app copies.</strong> A picture you received in WhatsApp or Telegram also sits in that app's media folder and the chat itself.</li>
+          <li><strong>Edited and duplicate versions.</strong> Cropping or editing often saves a new copy. Search the gallery for the date it was taken.</li>
+          <li><strong>A key that's easy to guess.</strong> Your birthday, your screen PIN or "1234" turns strong encryption into a formality.</li>
+          <li><strong>No written recovery.</strong> Strong encryption has no reset button. Keep your recovery code or passphrase on paper, away from the phone.</li>
+        </ul>
+
+        <h2>Bottom line</h2>
+        <p>Android already encrypts your storage, but only while the phone is locked. To encrypt a picture so it stays private on an unlocked phone, move it into a space with its own key: Safe folder, Secure Folder or an encrypted vault. Google Photos Locked Folder is easy but shares your screen lock. To send a picture safely, use an AES-256 archive or a locked package and give the passphrase separately. Whichever you choose, clean up the original, the trash and the cloud copy. For more ways to keep photos out of sight, see <a href="{{root}}guides/how-to-hide-photos-on-android">how to hide photos on Android</a> and <a href="{{root}}guides/photo-vault-app-without-account">photo vault apps without an account</a>.</p>
+        {{faq}}
+      </div>
+      {{related}}
+    </article>
+  </div>
+</section>
