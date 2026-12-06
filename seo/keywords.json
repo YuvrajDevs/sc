@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T03:42:51.025Z",
+  "updated": "2026-12-06T03:42:50.435Z",
   "queries": 438,
   "phrases": 3151,
   "queue": [
     {
       "keyword": "photo vault customer service",
       "type": "guide",
-      "score": 74,
+      "score": 87,
       "sources": [
         "google",
         "bing"
@@ -16,7 +16,7 @@
     {
       "keyword": "app lock kaise kare",
       "type": "guide",
-      "score": 65,
+      "score": 62,
       "sources": [
         "google",
         "bing"
@@ -44,8 +44,8 @@
         "hidden videos on youtube",
         "hidden videos on youtube playlist",
         "best hidden videos",
-        "best hidden videos app",
         "hidden videos youtube playlist",
+        "best hidden videos app",
         "hidden videos app",
         "hidden unavailable videos on youtube",
         "hidden videos youtube channel"
@@ -154,6 +154,16 @@
       ]
     },
     {
+      "keyword": "app lock pro",
+      "type": "guide",
+      "score": 33,
+      "sources": [
+        "bing",
+        "google"
+      ],
+      "variants": []
+    },
+    {
       "keyword": "app lock timer",
       "type": "guide",
       "score": 33,
@@ -184,16 +194,6 @@
       "sources": [
         "google",
         "bing"
-      ],
-      "variants": []
-    },
-    {
-      "keyword": "app lock pro",
-      "type": "guide",
-      "score": 32,
-      "sources": [
-        "bing",
-        "google"
       ],
       "variants": []
     },
@@ -299,9 +299,20 @@
       "variants": []
     },
     {
+      "keyword": "private photoshoot near me",
+      "type": "guide",
+      "score": 25,
+      "sources": [
+        "bing"
+      ],
+      "variants": [
+        "private photographer near me"
+      ]
+    },
+    {
       "keyword": "app lock kaise tode",
       "type": "guide",
-      "score": 26,
+      "score": 25,
       "sources": [
         "bing"
       ],
@@ -312,17 +323,6 @@
         "app lock ka password kaise tode",
         "poco app lock kaise tode",
         "infinix app lock kaise tode"
-      ]
-    },
-    {
-      "keyword": "private photoshoot near me",
-      "type": "guide",
-      "score": 25,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "private photographer near me"
       ]
     },
     {
@@ -432,21 +432,6 @@
       ]
     },
     {
-      "keyword": "app lock old version",
-      "type": "guide",
-      "score": 22,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "app lock old",
-        "gallery lock old version",
-        "gallery lock old version 2018",
-        "gallery lock old version 2022"
-      ]
-    },
-    {
       "keyword": "app lock application",
       "type": "guide",
       "score": 21,
@@ -520,15 +505,6 @@
         "hide non video participants",
         "hide non video participants discord"
       ]
-    },
-    {
-      "keyword": "how to encrypt a picture",
-      "type": "guide",
-      "score": 19,
-      "sources": [
-        "bing"
-      ],
-      "variants": []
     },
     {
       "keyword": "photo chupane wala lock",
@@ -845,6 +821,19 @@
       "variants": []
     },
     {
+      "keyword": "how to vault a ceiling",
+      "type": "guide",
+      "score": 15,
+      "sources": [
+        "bing"
+      ],
+      "variants": [
+        "how to vault a ceiling with rafters",
+        "how to vault a ceiling in revit",
+        "how to vault a ceiling with trusses"
+      ]
+    },
+    {
       "keyword": "hide apps ko kaise dekhe",
       "type": "guide",
       "score": 15,
@@ -1128,17 +1117,6 @@
       ]
     },
     {
-      "keyword": "how to vault a ceiling",
-      "type": "guide",
-      "score": 13,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "how to vault a ceiling in revit"
-      ]
-    },
-    {
       "keyword": "gallery te lock korbo kivabe",
       "type": "guide",
       "score": 13,
@@ -1233,6 +1211,17 @@
       ],
       "variants": [
         "lock photos and videos vault"
+      ]
+    },
+    {
+      "keyword": "app lock old",
+      "type": "guide",
+      "score": 12,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "app lock old version"
       ]
     },
     {
@@ -1672,13 +1661,22 @@
         "google"
       ],
       "variants": []
+    },
+    {
+      "keyword": "how to keepsafe online",
+      "type": "guide",
+      "score": 10,
+      "sources": [
+        "google"
+      ],
+      "variants": []
     }
   ],
   "alreadyCovered": [
     {
       "keyword": "photo vault app",
       "type": "guide",
-      "score": 1103,
+      "score": 1099,
       "sources": [
         "google",
         "bing"
@@ -1690,15 +1688,15 @@
         "photo vault recovery",
         "photo vault cricket",
         "photo vault free",
-        "photo vault calculator app",
-        "photo vault gratis"
+        "photo vault gratis",
+        "photo vault calculator app"
       ],
       "coveredBy": "guides/photo-vault-app-without-account"
     },
     {
       "keyword": "hide videos and photos",
       "type": "guide",
-      "score": 1037,
+      "score": 1035,
       "sources": [
         "bing",
         "google"
@@ -1738,7 +1736,7 @@
     {
       "keyword": "lock photos",
       "type": "guide",
-      "score": 367,
+      "score": 366,
       "sources": [
         "google",
         "bing"
@@ -1816,6 +1814,26 @@
       "coveredBy": "guides/how-to-hide-photos-on-android"
     },
     {
+      "keyword": "app lock in samsung",
+      "type": "guide",
+      "score": 203,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "app lock on samsung",
+        "app lock samsung",
+        "samsung app lock",
+        "how to app lock in samsung",
+        "best app lock for samsung",
+        "lock photos samsung",
+        "app lock on samsung phone",
+        "app lock app for samsung"
+      ],
+      "coveredBy": "guides/gallery-lock-android"
+    },
+    {
       "keyword": "how to lock a folder on android",
       "type": "guide",
       "score": 190,
@@ -1833,26 +1851,6 @@
         "folder quick lock"
       ],
       "coveredBy": "guides/lock-folder-android"
-    },
-    {
-      "keyword": "app lock on samsung",
-      "type": "guide",
-      "score": 187,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "app lock in samsung",
-        "app lock samsung",
-        "samsung app lock",
-        "how to app lock in samsung",
-        "best app lock for samsung",
-        "lock photos samsung",
-        "app lock on samsung phone",
-        "app lock app for samsung"
-      ],
-      "coveredBy": "guides/gallery-lock-android"
     },
     {
       "keyword": "hide apps on desktop",
@@ -1873,7 +1871,7 @@
     {
       "keyword": "app lock",
       "type": "guide",
-      "score": 171,
+      "score": 175,
       "sources": [
         "google",
         "bing"
@@ -2008,6 +2006,26 @@
       "coveredBy": "guides/hide-videos-on-android"
     },
     {
+      "keyword": "xiaomi app lock forgot password",
+      "type": "guide",
+      "score": 118,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "gallery lock password forgot",
+        "gallery lock forgot password",
+        "app lock password forgot",
+        "oppo app lock forgot password",
+        "forgot app lock password oppo",
+        "oneplus app lock forgot password",
+        "nothing phone app lock password forgot",
+        "redmi app lock forgot password"
+      ],
+      "coveredBy": "guides/xiaomi-app-lock-forgot-password"
+    },
+    {
       "keyword": "calculator vault",
       "type": "guide",
       "score": 118,
@@ -2026,26 +2044,6 @@
         "calculator app vault how to use"
       ],
       "coveredBy": "compare/sealcloak-vs-calculator-vault"
-    },
-    {
-      "keyword": "xiaomi app lock forgot password",
-      "type": "guide",
-      "score": 118,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "gallery lock password forgot",
-        "gallery lock forgot password",
-        "oppo app lock forgot password",
-        "forgot app lock password oppo",
-        "oneplus app lock forgot password",
-        "nothing phone app lock password forgot",
-        "app lock password forgot",
-        "redmi app lock forgot password"
-      ],
-      "coveredBy": "guides/xiaomi-app-lock-forgot-password"
     },
     {
       "keyword": "app lock calculator",
@@ -2149,20 +2147,20 @@
     {
       "keyword": "app lock setting",
       "type": "guide",
-      "score": 109,
+      "score": 103,
       "sources": [
         "google",
         "bing"
       ],
       "variants": [
         "vivo app lock setting",
-        "samsung app lock setting",
         "poco app lock setting",
         "pixel app lock setting",
         "infinix app lock setting",
         "tecno app lock setting",
         "nothing phone app lock setting",
-        "app lock setting in vivo"
+        "app lock setting in vivo",
+        "oppo app lock setting"
       ],
       "coveredBy": "guides/vivo-app-lock"
     },
@@ -2314,6 +2312,22 @@
       "coveredBy": "guides/how-to-hide-photos-on-android"
     },
     {
+      "keyword": "hide photos on fire tablet",
+      "type": "guide",
+      "score": 74,
+      "sources": [
+        "bing"
+      ],
+      "variants": [
+        "hide apps amazon fire tablet",
+        "hide apps on fire tablet",
+        "how to hide photos on fire tablet",
+        "hide apps on amazon fire tablet",
+        "hide apps fire tablet"
+      ],
+      "coveredBy": "guides/how-to-hide-photos-on-android"
+    },
+    {
       "keyword": "secret photo album",
       "type": "guide",
       "score": 74,
@@ -2348,22 +2362,6 @@
         "intruder selfie alert app"
       ],
       "coveredBy": "features/intruder-photos"
-    },
-    {
-      "keyword": "hide photos on fire tablet",
-      "type": "guide",
-      "score": 72,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "hide apps amazon fire tablet",
-        "hide apps on fire tablet",
-        "how to hide photos on fire tablet",
-        "hide apps on amazon fire tablet",
-        "hide apps fire tablet"
-      ],
-      "coveredBy": "guides/how-to-hide-photos-on-android"
     },
     {
       "keyword": "motorola app lock",
@@ -2415,19 +2413,32 @@
       "variants": [
         "app lock vivo",
         "vivo app lock password",
-        "app lock in vivo",
         "app lock vivo phone",
         "how to lock app in vivo phone",
         "how to app lock in vivo",
+        "app lock in vivo",
         "app lock vivo y21",
         "vivo app lock unlock"
       ],
       "coveredBy": "guides/vivo-app-lock"
     },
     {
+      "keyword": "lost private photos recovery android",
+      "type": "scenario",
+      "score": 65,
+      "sources": [
+        "bing"
+      ],
+      "variants": [
+        "private photos delete recovery",
+        "private photos recovery"
+      ],
+      "coveredBy": "scenarios/lost-phone-private-photos"
+    },
+    {
       "keyword": "gallery lock kaise lagaye",
       "type": "guide",
-      "score": 66,
+      "score": 65,
       "sources": [
         "google"
       ],
@@ -2442,19 +2453,6 @@
         "gallery lock password kaise lagaye"
       ],
       "coveredBy": "guides/gallery-lock-android"
-    },
-    {
-      "keyword": "lost private photos recovery android",
-      "type": "scenario",
-      "score": 65,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "private photos delete recovery",
-        "private photos recovery"
-      ],
-      "coveredBy": "scenarios/lost-phone-private-photos"
     },
     {
       "keyword": "hide photos in redmi",
@@ -2474,26 +2472,6 @@
         "hide apps in redmi"
       ],
       "coveredBy": "guides/hide-photos-redmi-note-13-pro"
-    },
-    {
-      "keyword": "app lock password",
-      "type": "guide",
-      "score": 62,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "app lock with password",
-        "app lock remove password",
-        "lock photo password",
-        "app lock without password",
-        "app lock password check",
-        "app lock change password",
-        "app lock reset password",
-        "oppo app lock password"
-      ],
-      "coveredBy": "guides/gallery-lock-android"
     },
     {
       "keyword": "how to hide apps in motorola",
@@ -2570,6 +2548,26 @@
       "coveredBy": "guides/gallery-lock-photo-recovery"
     },
     {
+      "keyword": "app lock password",
+      "type": "guide",
+      "score": 59,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "app lock with password",
+        "app lock remove password",
+        "lock photo password",
+        "app lock without password",
+        "app lock password check",
+        "app lock change password",
+        "app lock reset password",
+        "oppo app lock password"
+      ],
+      "coveredBy": "guides/gallery-lock-android"
+    },
+    {
       "keyword": "android encrypt phone photos",
       "type": "guide",
       "score": 56,
@@ -2582,7 +2580,7 @@
         "how to encrypt photos on android",
         "can you encrypt photos"
       ],
-      "coveredBy": "features/encryption"
+      "coveredBy": "guides/how-to-encrypt-a-picture"
     },
     {
       "keyword": "best app lock for android without ads",
