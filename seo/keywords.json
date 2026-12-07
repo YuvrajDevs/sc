@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T03:42:50.435Z",
+  "updated": "2026-12-07T03:42:50.117Z",
   "queries": 438,
-  "phrases": 3151,
+  "phrases": 3150,
   "queue": [
     {
       "keyword": "photo vault customer service",
@@ -16,7 +16,7 @@
     {
       "keyword": "app lock kaise kare",
       "type": "guide",
-      "score": 62,
+      "score": 64,
       "sources": [
         "google",
         "bing"
@@ -27,9 +27,9 @@
         "app lock unlock kaise kare",
         "poco app lock kaise kare",
         "nothing phone me app lock kaise kare",
+        "app lock password kaise pata kare",
         "redmi app lock change kaise kare",
-        "photo gallery kaise lock kare",
-        "app lock kaise change kare"
+        "photo gallery kaise lock kare"
       ]
     },
     {
@@ -136,21 +136,6 @@
       ],
       "variants": [
         "how to hide profile photo in whatsapp"
-      ]
-    },
-    {
-      "keyword": "when you private some photos on google photos",
-      "type": "guide",
-      "score": 35,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "private photos on google",
-        "how to private photos in google photos",
-        "private photos google photos",
-        "how to private google photos",
-        "private photos in google photos"
       ]
     },
     {
@@ -1670,6 +1655,15 @@
         "google"
       ],
       "variants": []
+    },
+    {
+      "keyword": "infinix smart 10 app lock",
+      "type": "guide",
+      "score": 10,
+      "sources": [
+        "bing"
+      ],
+      "variants": []
     }
   ],
   "alreadyCovered": [
@@ -1814,26 +1808,6 @@
       "coveredBy": "guides/how-to-hide-photos-on-android"
     },
     {
-      "keyword": "app lock in samsung",
-      "type": "guide",
-      "score": 203,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "app lock on samsung",
-        "app lock samsung",
-        "samsung app lock",
-        "how to app lock in samsung",
-        "best app lock for samsung",
-        "lock photos samsung",
-        "app lock on samsung phone",
-        "app lock app for samsung"
-      ],
-      "coveredBy": "guides/gallery-lock-android"
-    },
-    {
       "keyword": "how to lock a folder on android",
       "type": "guide",
       "score": 190,
@@ -1851,6 +1825,26 @@
         "folder quick lock"
       ],
       "coveredBy": "guides/lock-folder-android"
+    },
+    {
+      "keyword": "app lock on samsung",
+      "type": "guide",
+      "score": 186,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "app lock samsung",
+        "app lock in samsung",
+        "samsung app lock",
+        "how to app lock in samsung",
+        "best app lock for samsung",
+        "app lock for samsung",
+        "lock photos samsung",
+        "app lock on samsung phone"
+      ],
+      "coveredBy": "guides/gallery-lock-android"
     },
     {
       "keyword": "hide apps on desktop",
@@ -1871,7 +1865,7 @@
     {
       "keyword": "app lock",
       "type": "guide",
-      "score": 175,
+      "score": 177,
       "sources": [
         "google",
         "bing"
@@ -2147,20 +2141,20 @@
     {
       "keyword": "app lock setting",
       "type": "guide",
-      "score": 103,
+      "score": 109,
       "sources": [
         "google",
         "bing"
       ],
       "variants": [
         "vivo app lock setting",
+        "samsung app lock setting",
         "poco app lock setting",
         "pixel app lock setting",
         "infinix app lock setting",
         "tecno app lock setting",
         "nothing phone app lock setting",
-        "app lock setting in vivo",
-        "oppo app lock setting"
+        "app lock setting in vivo"
       ],
       "coveredBy": "guides/vivo-app-lock"
     },
@@ -2413,32 +2407,19 @@
       "variants": [
         "app lock vivo",
         "vivo app lock password",
+        "app lock in vivo",
         "app lock vivo phone",
         "how to lock app in vivo phone",
         "how to app lock in vivo",
-        "app lock in vivo",
         "app lock vivo y21",
         "vivo app lock unlock"
       ],
       "coveredBy": "guides/vivo-app-lock"
     },
     {
-      "keyword": "lost private photos recovery android",
-      "type": "scenario",
-      "score": 65,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "private photos delete recovery",
-        "private photos recovery"
-      ],
-      "coveredBy": "scenarios/lost-phone-private-photos"
-    },
-    {
       "keyword": "gallery lock kaise lagaye",
       "type": "guide",
-      "score": 65,
+      "score": 66,
       "sources": [
         "google"
       ],
@@ -2453,6 +2434,19 @@
         "gallery lock password kaise lagaye"
       ],
       "coveredBy": "guides/gallery-lock-android"
+    },
+    {
+      "keyword": "lost private photos recovery android",
+      "type": "scenario",
+      "score": 65,
+      "sources": [
+        "bing"
+      ],
+      "variants": [
+        "private photos delete recovery",
+        "private photos recovery"
+      ],
+      "coveredBy": "scenarios/lost-phone-private-photos"
     },
     {
       "keyword": "hide photos in redmi",
