@@ -7,12 +7,14 @@
     "how to hide apps on android",
     "hide apps samsung",
     "hide apps xiaomi",
+    "how to hide apps",
+    "how to unhide apps on android",
     "how to find hidden apps on android"
   ],
   "summary": "Launcher hiding, Private space, Secure Folder or a disguised icon, and what each really hides.",
   "date": "2026-10-24",
-  "updated": "2026-11-08",
-  "readMins": 5,
+  "updated": "2026-12-10",
+  "readMins": 8,
   "nav": "guides",
   "steps": [
     "Decide whether you need to hide the app or just its contents",
@@ -23,11 +25,15 @@
   "faq": [
     {
       "q": "How do I hide apps on Samsung?",
-      "a": "Long-press the home screen, open Settings, and choose Hide apps on Home and Apps screens (wording varies by One UI version). For stronger separation, use Secure Folder."
+      "a": "Touch and hold an empty spot on the Home screen, tap Settings, then Hide apps on Home and Apps screens, and tap the apps to hide. Hidden apps can still be found by search, so use Secure Folder for stronger separation."
     },
     {
       "q": "How do I hide apps on Xiaomi or Redmi?",
       "a": "Many Xiaomi phones have Hidden apps under Settings, Apps, App lock; others hide apps from the launcher's settings. The exact menu depends on your HyperOS or MIUI version."
+    },
+    {
+      "q": "How do I unhide apps on Android?",
+      "a": "Go back to the same place you hid them: your launcher's hide apps screen, the Hidden apps list in your brand's app lock, or Private space or Secure Folder. On Samsung, tap the red minus on the app in Hide apps on Home and Apps screens, then Done."
     },
     {
       "q": "Can people find hidden apps?",
@@ -50,7 +56,7 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <article class="article">
-      <div class="meta">Guide · 5 min read</div>
+      <div class="meta">Guide · 8 min read</div>
       <h1>How to hide apps on Android</h1>
       <p class="lead">Sometimes it isn't only the photos you want private, it's the fact that an app is on your phone at all. Android gives you several ways to hide apps, from removing an icon to a whole separate locked space. Here's how each works on popular phones, and what it still leaves visible.</p>
       <div class="answer">
@@ -70,15 +76,30 @@
           </tbody>
         </table></div>
 
-        <h2>1. Hide apps in your launcher</h2>
-        <p>Most launchers can remove an app from the home screen and app drawer without uninstalling it.</p>
-        <ol>
-          <li><strong>Samsung:</strong> long-press the home screen, tap Settings, then Hide apps on Home and Apps screens, and select the apps.</li>
-          <li><strong>Xiaomi, Redmi, POCO:</strong> look under Settings, Apps, App lock, Hidden apps, or in the home screen settings, depending on your version.</li>
-          <li><strong>OPPO, realme, OnePlus:</strong> search Settings for "Hide apps"; some versions use a dial-code to open them.</li>
-          <li><strong>Pixel:</strong> the stock launcher doesn't hide apps; use Private space instead.</li>
-        </ol>
-        <p><strong>Watch out:</strong> the app still appears in Settings, Apps, and in the Play Store's installed list, and anyone who knows the menu can unhide it.</p>
+        <h2>Hide an app, or lock it?</h2>
+        <p>These are two different things, and most people need one more than the other:</p>
+        <ul>
+          <li><strong>Hiding</strong> removes the icon, so nobody sees the app is there. It doesn't stop anyone opening it if they find it.</li>
+          <li><strong>Locking</strong> leaves the icon but asks for a password, pattern or fingerprint when the app opens. Everyone can see the app; only you can get in.</li>
+        </ul>
+        <p>If you want an app locked rather than hidden, see <a href="{{root}}guides/app-lock-fingerprint">app lock with fingerprint</a>, our pick of the <a href="{{root}}guides/best-app-lock-without-ads">best app lock without ads</a>, and <a href="{{root}}guides/whatsapp-app-lock">app lock on WhatsApp</a>. If a lock you set up has stopped asking, read <a href="{{root}}guides/app-lock-not-working">app lock not working</a>. For the strongest result, combine both: hide the icon and keep the private files encrypted behind their own lock.</p>
+
+        <h2>1. Hide apps on your phone's brand</h2>
+        <p>Most phone makers can remove an app from the home screen and app drawer without uninstalling it. The menu depends on the brand:</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Brand</th><th>How to hide apps</th><th>Full guide</th></tr></thead>
+          <tbody>
+            <tr><td>Samsung Galaxy</td><td>Touch and hold an empty spot on the Home screen, tap Settings, then Hide apps on Home and Apps screens. Select the apps and tap Done.</td><td><a href="{{root}}guides/samsung-hide-apps">Hide apps on Samsung</a></td></tr>
+            <tr><td>Xiaomi, Redmi, POCO</td><td>Settings, Apps, App lock; many HyperOS versions also have a Hidden apps option there. If it's missing, search Settings for "hidden apps".</td><td><a href="{{root}}guides/hide-photos-redmi-note-13-pro">Redmi Note 13 Pro</a>, <a href="{{root}}guides/xiaomi-app-lock-forgot-password">Xiaomi app lock password</a></td></tr>
+            <tr><td>realme</td><td>Hide apps is a separate feature with its own access code that starts and ends with #, typed into the dialer to open hidden apps. It shares the privacy password with App lock.</td><td><a href="{{root}}guides/realme-app-lock">realme app lock</a></td></tr>
+            <tr><td>vivo, iQOO</td><td>Privacy and app encryption locks apps; check the same menu for hiding options on your version.</td><td><a href="{{root}}guides/vivo-app-lock">vivo app lock</a></td></tr>
+            <tr><td>Tecno</td><td>Swipe up with two fingers on the home screen and tap the plus icon, or pinch the home screen and open Desktop settings, then Hide apps.</td><td><a href="{{root}}guides/hide-photos-tecno-spark-go-2024">Tecno Spark Go 2024</a></td></tr>
+            <tr><td>Google Pixel</td><td>The Pixel launcher doesn't hide single apps; install them in Private space and turn on Hide private space when it's locked.</td><td><a href="{{root}}guides/pixel-app-lock">Pixel app lock</a></td></tr>
+            <tr><td>Nothing</td><td>On Nothing OS 3, swipe right in the app drawer to set up Private Space. App locker in Settings, Apps locks apps without hiding them.</td><td><a href="{{root}}guides/nothing-phone-app-lock">Nothing Phone app lock</a></td></tr>
+            <tr><td>Motorola</td><td>Add apps to Secure folder in Moto Secure (Settings, Security &amp; privacy, More security &amp; privacy), then delete the outside copy.</td><td><a href="{{root}}guides/motorola-app-lock">Motorola app lock</a></td></tr>
+          </tbody>
+        </table></div>
+        <p><strong>Watch out:</strong> launcher hiding only removes the icon. The app still appears in Settings, Apps, in search on some phones, and in the Play Store's installed list, and anyone who knows the menu can unhide it.</p>
 
         <h2>2. Android Private space</h2>
         <p>On Android 15 and newer, Settings, Security and privacy, Private space creates a locked area at the bottom of the app drawer. Apps installed inside are hidden and paused until you unlock it, and their notifications don't show while it's locked. On some phones you can hide the Private space entry itself, so it only appears when you search for it.</p>
@@ -106,7 +127,7 @@
         <p>Android's Settings, Apps list shows every installed app by its real name, and the Play Store lists what you've installed. No method makes an app truly invisible to someone who goes looking. That's why the contents matter more than the icon: a hidden app with unencrypted files is still exposed; a disguised vault with encrypted files stays private even if someone finds it. If you're worried about someone checking your phone, our page on <a href="{{root}}scenarios/someone-went-through-my-phone">what to do if someone went through your phone</a> may help.</p>
 
         <h2>Hiding apps from children</h2>
-        <p>If the goal is stopping children opening certain apps on a phone you share, hiding isn't the best tool; they find menus quickly. App pinning keeps the phone locked to one app until you unlock it, and a kids mode or a separate device managed with Google Family Link gives them their own space. Our page on <a href="{{root}}scenarios/kids-using-my-phone">kids using your phone</a> walks through each option.</p>
+        <p>If the goal is stopping children opening certain apps on a phone you share, hiding isn't the best tool; they find menus quickly. App pinning keeps the phone locked to one app until you unlock it, and a kids mode or a separate device managed with Google Family Link gives them their own space. Our page on <a href="{{root}}scenarios/kids-using-my-phone">kids using your phone</a> walks through each option, and <a href="{{root}}scenarios/shared-family-tablet">sharing a family tablet</a> covers separate profiles for everyone.</p>
 
         <h2>Hiding apps before handing over your phone</h2>
         <p>Repairs, borrowed phones and checks at work or school are the moments people most often search for this. Hiding icons helps a little; a repair or maintenance mode helps more, because it hides your whole account. See <a href="{{root}}scenarios/phone-repair-private-photos">giving your phone for repair</a>.</p>

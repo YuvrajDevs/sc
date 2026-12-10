@@ -11,7 +11,8 @@
   ],
   "summary": "What a managed phone shows your employer, and how to separate life and work.",
   "date": "2026-11-08",
-  "readMins": 4,
+  "updated": "2026-12-10",
+  "readMins": 7,
   "nav": "guides",
   "steps": [
     "Find out whether your phone is company-owned or uses a work profile",
@@ -50,7 +51,7 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <article class="article">
-      <div class="meta">Real situation · 4 min read</div>
+      <div class="meta">Real situation · 7 min read</div>
       <h1>Personal photos on a work phone</h1>
       <p class="lead">Work and personal life mix on phones more than anywhere else. Maybe you use your own phone for work email, or your employer gave you a phone you also use for everything else. Either way, it's worth knowing what your employer can see, and how to keep your private photos out of it.</p>
       <div class="answer">
@@ -69,6 +70,12 @@
           </tbody>
         </table></div>
         <p>Look in Settings for "Work profile" or a briefcase icon on some apps, or for a message saying the device is managed by your organisation. Your IT team or device policy will tell you what's monitored.</p>
+
+        <h2>What your employer can and can't see</h2>
+        <p>This is the question most people really have, and on Android the answer depends on the setup.</p>
+        <p><strong>Your own phone with a work profile.</strong> Google's own help pages say your organisation can't see or access your personal apps, data or how you use them. What IT can see is limited to the work side: the apps in the work profile and the data they hold, the work account, network activity and location from work apps, and basic device details such as model, phone number, carrier and Android version. IT can also delete the work profile, but not your personal photos.</p>
+        <p><strong>A company-owned phone.</strong> Here the organisation can apply policies to the whole device, including the personal side if it has one. What's actually collected depends on the tools your employer uses, so read its privacy policy or device policy. Assume anything on a company-owned phone could be seen, and plan around that.</p>
+        <p>On your phone, open Settings and search for "work" or "device management" to see what your organisation enforces. Many phones show a page listing the policies in place.</p>
 
         <h2>On your own phone</h2>
         <ol>
@@ -92,6 +99,14 @@
         <p>Even on your own phone, colleagues borrow it, screens get shared in meetings, and screenshots get sent to the wrong chat. Keeping your most private photos and documents in an encrypted vault means they never show up in your gallery, your photo widgets or a screen share. Sealcloak <a href="{{root}}features/encryption">encrypts every file</a> with a key made from its own <a href="{{root}}features/pattern-lock">pattern</a>, blocks screenshots inside the app, and has no internet permission, so nothing syncs anywhere. Install it in your personal profile, not the work one.</p>
         <p>The <a href="{{root}}features/custom-icon">custom icon</a> option lets the app blend in on your home screen, which helps when your phone is on the meeting-room table.</p>
 
+        <h2>When you leave the job</h2>
+        <ol>
+          <li><strong>Own phone:</strong> your employer will usually remove the work profile remotely. If not, you can remove it yourself in Settings (search for "work profile"). Your personal side stays as it is.</li>
+          <li><strong>Company-owned phone:</strong> copy personal photos and files to your own device before your last day, sign out of personal accounts, and check that nothing personal is left in chats, downloads or the gallery's trash. Then assume the phone will be wiped and reissued.</li>
+          <li><strong>Either way:</strong> remove your work account from personal apps you used for work, and change any password you typed on a work device.</li>
+        </ol>
+        <p>Travelling for work with a company phone? Our page on <a href="{{root}}scenarios/phone-search-at-border">phone searches at the border</a> covers what to carry. If a work phone is lost, follow <a href="{{root}}scenarios/lost-phone-private-photos">lost phone with private photos</a> and tell your IT team at once.</p>
+
         <h2>Screen sharing and presentations</h2>
         <ul>
           <li>Turn on Do Not Disturb before presenting from your phone.</li>
@@ -101,6 +116,7 @@
 
         <h2>Bottom line</h2>
         <p>Know which kind of work phone you have. Keep personal photos off company-owned devices, keep work inside the work profile on your own, and keep what's truly private encrypted behind a separate lock. For more, see <a href="{{root}}guides/how-to-hide-photos-on-android">how to hide photos on Android</a> and <a href="{{root}}security">how Sealcloak works</a>.</p>
+        <p>Sending a personal document from a work device? Lock it first with the <a href="{{root}}tools/encrypt-file">encrypt file tool</a>, and strip names and dates from PDFs with <a href="{{root}}tools/remove-pdf-metadata">remove PDF metadata</a>.</p>
         {{faq}}
       </div>
       {{related}}

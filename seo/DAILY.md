@@ -53,6 +53,7 @@ Copy the template for the type: `seo/template-guide.html` → `content/guides/<s
 - **Length and structure.** Aim for 1,400–2,000 words of real substance, with at least 4 `<h2>` sections. Include numbered steps (`<ol>`) for how-to topics and a comparison table for "which/best/vs" topics. Put each table in `<div class="table-wrap">`.
 - **FAQ.** At least 4 FAQs in `meta.faq`, taken from the variants and related questions people ask. Put the steps in `meta.steps` when the page has a main procedure.
 - **Internal links.** Link 2–4 other articles, at least one main page, and the feature page that fits (for example `{{root}}features/intruder-photos`) (`{{root}}features`, `{{root}}security`, `{{root}}pricing`, `{{root}}how-it-works`, `{{root}}faq`). Links look like `<a href="{{root}}guides/hide-apps-on-android">`.
+- **Links into the new page.** A page nothing links to ranks slowly. Add one sentence with a link to the new article in 2 older articles on the closest topics, ideally ones that aren't translated yet (so their translations don't go stale), and run `node seo/check.mjs` on them too. Where a free tool in `content/tools/` fits the reader's next step (for example `{{root}}tools/encrypt-file` or `{{root}}tools/blur-face`), link it.
 - **Placeholders.** Put `{{cta}}` once in the middle, after the reader has the answer, never before it. Keep `{{faq}}` at the end of the prose and `{{related}}` after it.
 
 **What makes it trustworthy:**
@@ -78,7 +79,7 @@ node build.mjs
 
 Make sure the build succeeds. It writes the site to `public/`, which is never committed because Vercel builds it on deploy. Then:
 - Add `{"date": "YYYY-MM-DD", "slug": "...", "section": "guides|compare|scenarios", "keyword": "...", "score": N}` to `seo/published.json`.
-- Commit the new content file, `seo/keywords.json` and `seo/published.json` with the message `Article: <title>`.
+- Commit the new content file, the older articles you added links to, `seo/keywords.json` and `seo/published.json` with the message `Article: <title>`.
 - Push to `main`. If the push is rejected because someone else pushed, run `git pull --rebase` and push again. Vercel deploys in about a minute.
 
 ## 7. Share image

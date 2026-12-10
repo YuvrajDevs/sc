@@ -73,7 +73,7 @@ function playLink(lang, section, slug) {
   return `${url}&referrer=${encodeURIComponent(ref)}`;
 }
 
-const words = (a) => new Set(`${a.keyword || ""} ${a.title}`.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, " ").split(/\s+/).filter((w) => w.length > 3));
+const words = (a) => new Set(`${a.keyword || ""} ${a.title} ${(a.alsoTargets || []).join(" ")}`.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, " ").split(/\s+/).filter((w) => w.length > 3));
 // The tools linked from every page's footer: the most searched ones, so search engines see them as key pages.
 const POPULAR_TOOLS = ["compress-image", "passport-photo-maker", "jpg-to-pdf", "merge-pdf", "compress-pdf", "protect-pdf", "remove-photo-location", "password-generator"];
 function related(all, me, n = 3) {
@@ -147,6 +147,15 @@ function buildPage(lang, out, { meta, body }) {
     author: { "@type": "Organization", name: SITE.name, url: SITE.url }, publisher: org, mainEntityOfPage: { "@type": "WebPage", "@id": url } });
 
   // A tool page lists the how-to pages filed under it (content/tools/<tool>/…); a how-to links back to its siblings.
+  // A feature page lists the articles that link to it, newest first: feature pages are among the most linked
+  // pages on the site, so this passes their strength on to the articles and helps readers go deeper.
+  const usedIn = (a) => {
+    if (a.section !== "features") return "";
+    const target = `{{root}}features/${a.slug}"`;
+    const list = [...lists.guides, ...lists.compare, ...lists.scenarios].filter((x) => avail.get(x.out)?.body.includes(target))
+      .sort((x, y) => (y.date || "").localeCompare(x.date || "")).slice(0, 6);
+    return list.length ? `<div class="keep-reading"><div class="eyebrow">${esc(ui.usedInGuides || "Guides that use this")}</div><div class="cards">${cards(list)}\n        </div></div>` : "";
+  };
   const howTos = (a) => {
     if (a.section !== "tools") return "";
     const base = a.slug.split("/")[0];
@@ -160,12 +169,12 @@ ${meta.faq.map((f) => `      <h3>${esc(f.q)}</h3>\n      <p>${esc(f.a)}</p>`).jo
     const play = playLink(lang, art.section, art.slug);
     body = body.replace("{{faq}}", faq)
       .replaceAll("{{cta}}", `<div class="cta-card">
-          <img src="{{root}}assets/img/logo-512.png" alt="" width="56" height="56">
+          <img src="{{root}}assets/img/logo-128.png" alt="" width="56" height="56" loading="lazy">
           <div><h3>${esc(ui.ctaTitle)}</h3><p>${esc(ui.ctaBody)}</p></div>
           <a class="btn btn-primary" href="${play}">${esc(ui.ctaButton)}</a>
         </div>`)
       .replaceAll("{{play}}", play)
-      .replace("{{related}}", `${howTos(art)}<div class="keep-reading"><div class="eyebrow">${esc(ui.keepReading)}</div><div class="cards">${cards(related(all, art))}
+      .replace("{{related}}", `${howTos(art)}${usedIn(art)}<div class="keep-reading"><div class="eyebrow">${esc(ui.keepReading)}</div><div class="cards">${cards(related(all, art))}
         </div></div>`);
     // A visible date next to the reading time: readers and search engines both favour fresh pages.
     if (meta.date) {
@@ -198,7 +207,9 @@ ${meta.faq.map((f) => `      <h3>${esc(f.q)}</h3>\n      <p>${esc(f.a)}</p>`).jo
   // The section a page belongs to in the main menu: compare and tools have their own, guides and situations live under Learn.
   const active = /^compare\//.test(out) ? "compare" : /^tools\//.test(out) ? "tools" : /^(guides|scenarios)\//.test(out) ? "learn" : meta.nav;
   const navItem = (key, href) => `<li><a href="${link(href)}"${active === key ? ' aria-current="page"' : ""}>${esc(ui.nav[key])}</a></li>`;
-  const fontLink = lang.fontQuery ? `\n<link href="https://fonts.googleapis.com/css2?family=${lang.fontQuery}&display=swap" rel="stylesheet">` : "";
+  // Web fonts load without blocking the first paint; text shows in the fallback font until they arrive.
+  const fontCss = (href) => `<link rel="preload" as="style" href="${href}" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="${href}"></noscript>`;
+  const fontLink = lang.fontQuery ? `\n${fontCss(`https://fonts.googleapis.com/css2?family=${lang.fontQuery}&display=swap`)}` : "";
   const fontVars = lang.font ? `\n<style>:root{--sans:${lang.fontFirst ? `"${lang.font}","Outfit"` : `"Outfit","${lang.font}"`},system-ui,sans-serif;--mono:"Spline Sans Mono","${lang.font}",ui-monospace,monospace}</style>` : "";
   const toolStrings = /tool-metadata\.js/.test(body) ? `\n<script>window.SC_TOOL=${JSON.stringify(ui.tool)}</script>` : "";
   const toolsStrings = /js\/tools\.js/.test(body) && ui.tools ? `\n<script>window.SC_TOOLS=${JSON.stringify(ui.tools)}</script>` : "";
@@ -226,7 +237,7 @@ ${hreflang}
 <link rel="apple-touch-icon" href="${root}assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&display=swap" rel="stylesheet">${fontLink}
+${fontCss("https://fonts.googleapis.com/css2?family=Outfit:wght@300..700&display=swap")}${fontLink}
 <link rel="stylesheet" href="${root}css/site.css">${fontVars}${toolStrings}${toolsStrings}
 <script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">${JSON.stringify(jsonLd.length === 1 ? jsonLd[0] : jsonLd)}</script>
@@ -235,7 +246,7 @@ ${hreflang}
 <header class="site-header">
   <div class="wrap">
     <nav class="nav" aria-label="Main">
-      <a class="brand" href="${link("")}"><img src="${root}assets/img/logo-512.png" alt="" width="30" height="30">${SITE.name}</a>
+      <a class="brand" href="${link("")}"><img src="${root}assets/img/logo-128.png" alt="" width="30" height="30">${SITE.name}</a>
       <ul class="nav-links">
         ${navItem("home", "")}
         ${navItem("features", "features")}
@@ -268,7 +279,7 @@ ${body.trim()}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="brand" href="${link("")}"><img src="${root}assets/img/logo-512.png" alt="" width="30" height="30">${SITE.name}</a>
+        <a class="brand" href="${link("")}"><img src="${root}assets/img/logo-128.png" alt="" width="30" height="30">${SITE.name}</a>
         <p style="max-width:34ch">${esc(ui.footTagline)}</p>
       </div>
       <div><h4>${esc(ui.footProduct)}</h4><ul>
