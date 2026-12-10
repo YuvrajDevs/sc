@@ -30,7 +30,16 @@
     "encrypt photos android",
     "hide photos from gallery",
     "hide whatsapp photos",
-    "intruder selfie"
+    "intruder selfie",
+    "private album",
+    "hidden album",
+    "safe folder",
+    "gallery vault",
+    "hide it pro",
+    "private photo vault",
+    "secure folder samsung",
+    "locked folder google photos",
+    "photo vault app"
   ],
   "brands": [
     "samsung",
@@ -46,7 +55,12 @@
     "infinix",
     "tecno",
     "iqoo",
-    "nothing phone"
+    "nothing phone",
+    "honor",
+    "itel",
+    "lava",
+    "nokia",
+    "galaxy a"
   ],
   "situations": [
     "someone went through my phone",
@@ -63,6 +77,9 @@
     "stop family seeing my photos",
     "someone screenshot my photos",
     "lost my phone private photos",
-    "border phone search"
+    "border phone search",
+    "someone hacked my gallery",
+    "hide photos from boyfriend",
+    "hide photos from parents"
   ]
 }

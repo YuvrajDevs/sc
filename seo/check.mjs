@@ -7,6 +7,7 @@
 
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, basename, dirname } from "node:path";
+import { english } from "./filter.mjs";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const file = process.argv[2];
@@ -30,6 +31,9 @@ const section = basename(dirname(file));
 // ---- Meta
 for (const k of ["title", "description", "keyword", "summary", "date", "readMins", "nav"]) if (meta[k] === undefined || meta[k] === "") fail(`meta.${k} is missing`);
 if (meta.title?.length > 65) fail(`title is ${meta.title.length} chars; keep it under 65 so Google shows all of it`);
+else if (meta.title?.length > 60) warn(`title is ${meta.title.length} chars; Google shows about 60, so check the keyword comes first`);
+if (meta.keyword && !english(meta.keyword)) fail(`keyword "${meta.keyword}" isn't English: articles target English searches and the translations cover other languages (no romanized Hindi such as "kaise kare")`);
+for (const v of meta.alsoTargets || []) if (!english(v)) fail(`alsoTargets "${v}" isn't English`);
 if (meta.description && (meta.description.length < 110 || meta.description.length > 160)) fail(`description is ${meta.description.length} chars; aim for 110–160`);
 if (meta.date && !/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) fail("date must be YYYY-MM-DD");
 if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) fail(`file name "${slug}" must be lowercase words joined by hyphens`);

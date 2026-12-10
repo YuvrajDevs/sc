@@ -12,10 +12,8 @@ const ROOT = new URL("..", import.meta.url).pathname;
 const seeds = JSON.parse(readFileSync(join(ROOT, "seo/seeds.json"), "utf8"));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Off-topic or wrong-platform phrases. Sealcloak is Android only, and we don't chase piracy terms.
-const EXCLUDE = /\b(iphone|ipad|ios|mac|macbook|windows|pc|laptop|linux|apk|mod|crack|hack|login|sign in|download free|porn|nude|xxx|sex|reddit|quora|meaning in|in hindi meaning|stock|share price|kindle|fire tv|smart tv|download|facebook|instagram|snapchat|tiktok|twitter|telegram channel)\b/i;
-// A suggestion must be about hiding, locking or protecting private stuff on a phone.
-const ON_TOPIC = /(hide|hidden|hider|vault|lock|locker|private|secret|secure|encrypt|calculator|gallery|album|intruder|keepsafe|lockmypix|vaulty|incognito|disguise|password protect|protect (photos|pictures|videos|files)|went through my phone|looked (at|through) my|check(s|ing)? my phone|snoop|my phone (for|to) repair|lend(ing)? my phone|someone (saw|looked|screenshot)|privacy)/i;
+// What counts as a good topic (English, about privacy on a phone, not off-topic) lives in seo/filter.mjs.
+import { relevant } from "./filter.mjs";
 const STOP = new Set(["how", "to", "the", "a", "an", "in", "on", "for", "my", "your", "of", "and", "or", "with", "without", "is", "can", "i", "do", "you", "app", "apps", "best", "android", "phone", "mobile"]);
 
 async function fetchJson(url) {
@@ -26,8 +24,9 @@ async function fetchJson(url) {
   } catch { return null; }
 }
 
-const google = async (q) => (await fetchJson(`https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=in&q=${encodeURIComponent(q)}`))?.[1] ?? [];
-const bing = async (q) => (await fetchJson(`https://api.bing.com/osjson.aspx?query=${encodeURIComponent(q)}&mkt=en-IN`))?.[1] ?? [];
+// English searches from India (the biggest Android market) and the US (the biggest English one).
+const google = async (q, gl) => (await fetchJson(`https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=${gl}&q=${encodeURIComponent(q)}`))?.[1] ?? [];
+const bing = async (q, mkt) => (await fetchJson(`https://api.bing.com/osjson.aspx?query=${encodeURIComponent(q)}&mkt=${mkt}`))?.[1] ?? [];
 
 function queries() {
   const list = [];
@@ -69,7 +68,7 @@ const scores = new Map(); // phrase -> { score, sources:Set, seen }
 function add(list, source) {
   list.forEach((raw, i) => {
     const k = raw.toLowerCase().trim().replace(/\s+/g, " ");
-    if (k.split(" ").length < 2 || EXCLUDE.test(k) || !ON_TOPIC.test(k)) return;
+    if (!relevant(k)) return;
     const e = scores.get(k) ?? { score: 0, sources: new Set(), seen: 0 };
     e.score += 10 - Math.min(i, 9); // first suggestion is the most searched
     e.sources.add(source); e.seen++;
@@ -78,10 +77,10 @@ function add(list, source) {
 }
 
 const qs = queries();
-console.log(`Asking Google and Bing for ${qs.length} phrases…`);
+console.log(`Asking Google and Bing (India and US) for ${qs.length} phrases…`);
 for (const q of qs) {
-  const [g, b] = await Promise.all([google(q), bing(q)]);
-  add(g, "google"); add(b, "bing");
+  const [gIn, gUs, bIn, bUs] = await Promise.all([google(q, "in"), google(q, "us"), bing(q, "en-IN"), bing(q, "en-US")]);
+  add(gIn, "google"); add(gUs, "google"); add(bIn, "bing"); add(bUs, "bing");
   await sleep(120);
 }
 
@@ -119,3 +118,13 @@ writeFileSync(join(ROOT, "seo/keywords.json"), JSON.stringify(out, null, 2) + "\
 console.log(`${scores.size} on-topic phrases, ${topics.length} topics, ${queue.length} not yet covered.`);
 console.log("Top 15:");
 for (const q of queue.slice(0, 15)) console.log(`  ${String(q.score).padStart(4)}  [${q.type}]  ${q.keyword}`);
+
+// Which page type is due (seo/DAILY.md step 2): the one missing longest from the recent articles.
+const published = existsSync(join(ROOT, "seo/published.json")) ? JSON.parse(readFileSync(join(ROOT, "seo/published.json"), "utf8")) : [];
+const BRAND = new RegExp(`\\b(${seeds.brands.join("|")}|galaxy|moto|z fold|z flip)\\b`, "i");
+const typeOf = (p) => p.section === "compare" ? "compare" : p.section === "scenarios" ? "scenario" : BRAND.test(p.keyword || p.slug) ? "brand" : "guide";
+const since = (t) => { const i = [...published].reverse().findIndex((p) => typeOf(p) === t); return i === -1 ? Infinity : i; };
+const due = ["compare", "scenario", "brand"].map((t) => ({ t, n: since(t) })).filter((x) => x.n >= 3).sort((a, b) => b.n - a.n)[0];
+console.log(`\nType due today: ${due ? `${due.t} (none in the last ${due.n === Infinity ? "ever" : due.n} articles)` : "any (rotation is balanced)"}`);
+const pick = queue.filter((q) => !due || (due.t === "brand" ? BRAND.test(q.keyword) : q.type === due.t)).slice(0, 5);
+if (due) console.log(pick.length ? `Best ${due.t} topics:\n${pick.map((q) => `  ${String(q.score).padStart(4)}  ${q.keyword}`).join("\n")}` : `No ${due.t} topic in the queue: write one from seo/DAILY.md step 2 ideas instead.`);

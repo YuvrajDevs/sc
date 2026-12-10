@@ -1,6 +1,6 @@
 // Lists which pages still need translating, per language: `node seo/translation-status.mjs [--json] [lang]`.
 // "missing" = no translation yet; "stale" = the English page changed since it was translated.
-// Order: home and the main pages first (they carry the most traffic), then features, guides, the rest.
+// Order: home and the main pages first, then articles newest first, then features and tools (seo/TRANSLATE.md).
 
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -18,8 +18,11 @@ function walk(dir, top) {
     return e.name.endsWith(".html") && e.name !== "404.html" ? [join(dir, e.name).slice("content/".length)] : [];
   });
 }
-const rank = (r) => (r === "index.html" ? -1 : !r.includes("/") ? 0 : r.endsWith("/index.html") ? 1 : r.startsWith("features/") ? 2 : r.startsWith("tools/") ? 3 : r.startsWith("guides/") ? 4 : 5);
-const english = walk("content", true).sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+// Articles (guides, comparisons, situations) bring most of the search traffic, so they come right after the
+// main pages, newest first; then features and tools.
+const rank = (r) => (r === "index.html" ? -1 : !r.includes("/") ? 0 : r.endsWith("/index.html") ? 1 : /^(guides|compare|scenarios)\//.test(r) ? 2 : r.startsWith("features/") ? 3 : 4);
+const dateOf = (r) => readFileSync(join(ROOT, "content", r), "utf8").match(/"date"\s*:\s*"([\d-]+)"/)?.[1] || "";
+const english = walk("content", true).sort((a, b) => rank(a) - rank(b) || (rank(a) === 2 ? dateOf(b).localeCompare(dateOf(a)) : 0) || a.localeCompare(b));
 const hashOf = (rel) => createHash("sha1").update(readFileSync(join(ROOT, "content", rel))).digest("hex").slice(0, 12);
 
 const out = {};

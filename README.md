@@ -20,6 +20,8 @@ Vercel builds the site on every push (`vercel.json`). Only commit sources: `cont
 
 ## Adding a guide (the SEO routine)
 
+The daily routine the scheduled agent follows is `seo/DAILY.md` (one new article a day, translated into all 10 languages the same day, plus a Sunday refresh of an older page). Translation rules are in `seo/TRANSLATE.md`. The steps below are the short version.
+
 The plan: publish one high-quality article every 1–2 days, each aimed at one keyword people actually search for. Then keep improving the pages that are close to the top.
 
 1. **Pick a keyword.** Check Google Search Console ("Queries") and Google Trends for phrases related to hiding or locking photos, files and apps on Android. Prefer specific phrases with clear intent, like "hide photos on samsung" or "app lock with fingerprint".

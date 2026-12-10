@@ -18,7 +18,10 @@ Statuses:
 - **missing:** no translation yet.
 - **stale:** the English page changed after it was translated. Re-translate it from the current English version.
 
-Work in the order listed: the home page and main pages first, then features, tools, guides and the rest.
+Order of work:
+1. **The article published today** (`seo/DAILY.md` step 8): into all 10 languages, the same day.
+2. **Stale pages:** an English page that changed (for example a Sunday refresh) is re-translated in every language that has it.
+3. **The home page and main pages**, then the newest guides, comparisons and situation pages (the articles bring most of the search traffic), then features and tools.
 
 ## 2. Translate one page
 
@@ -36,6 +39,8 @@ node seo/check-translation.mjs content/<code>/<path>.html
 ## How to translate well
 
 - **Write the way people in that country search and talk.** Don't translate word for word. A Spanish speaker searches "ocultar fotos en Android", not a literal rendering of the English phrase. Make `keyword`, `title` and the headings match real local search wording.
+- **Check the local wording with data.** Run `node seo/local-keywords.mjs <code> "<phrase in that language>"` to see what people there actually type into Google, and use the best match as `keyword`.
+- **Titles: the local keyword first, within about 60 characters** (60 letters in Latin scripts; Japanese, Korean, Bengali and Arabic titles are naturally shorter). Descriptions: up to about 160 characters, with the keyword.
 - **Brazilian Portuguese is not European Portuguese.** Use "celular", "baixar" and "você".
 - **Use the phone's own menu names in that language** where you know them. For example, Samsung Spanish "Carpeta segura", German "Sicherer Ordner", Japanese "セキュリティフォルダ". If you're not sure, keep the English name in quotes after the translated description.
 - **Keep untranslated:**

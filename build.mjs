@@ -100,7 +100,10 @@ function buildPage(lang, out, { meta, body }) {
   const all = SECTIONS.flatMap((s) => lists[s]);
   const art = all.find((a) => a.out === out);
   const url = pageUrl(lang.code, out);
-  const title = meta.title === SITE.name ? meta.title : `${meta.title} · ${SITE.name}`;
+  // Google shows about 60 characters of a title. The keyword-led title matters more than the brand,
+  // so " · Sealcloak" is only added when the whole thing still fits.
+  const branded = `${meta.title} · ${SITE.name}`;
+  const title = meta.title === SITE.name || branded.length > 60 ? meta.title : branded;
 
   const cards = (list) => list.map((g) => `
       <a class="card" href="${link(g.out.replace(/\.html$/, ""))}">
@@ -113,14 +116,18 @@ function buildPage(lang, out, { meta, body }) {
   const ogKey = out.replace(/\.html$/, "");
   const ogLarge = existsSync(`assets/og/${ogKey}.png`);
   const ogImage = ogLarge ? `${SITE.url}/assets/og/${ogKey}.png` : `${SITE.url}/assets/img/logo-512.png`;
+  const logo = `${SITE.url}/assets/img/logo-512.png`;
+  const org = { "@type": "Organization", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url, logo: { "@type": "ImageObject", url: logo, width: 512, height: 512 } };
   const jsonLd = [
-    { "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: SITE.url, logo: `${SITE.url}/assets/img/logo-512.png`,
-      email: SITE.email, sameAs: [SITE.playUrl] },
-    { "@context": "https://schema.org", "@type": "SoftwareApplication", name: SITE.name, operatingSystem: "Android",
-      applicationCategory: "UtilitiesApplication", url: SITE.url, downloadUrl: SITE.playUrl,
-      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } },
+    { "@context": "https://schema.org", ...org, email: SITE.email, ...(SITE.appLive ? { sameAs: [SITE.playUrl] } : {}) },
     ...(meta.jsonLd || []),
   ];
+  // The app itself and the site's name are described once, on the home page of each language.
+  if (out === "index.html") jsonLd.push(
+    { "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: pageUrl(lang.code, out), inLanguage: lang.hreflang, publisher: { "@id": `${SITE.url}/#org` } },
+    { "@context": "https://schema.org", "@type": "MobileApplication", name: SITE.name, operatingSystem: "Android 8.0+",
+      applicationCategory: "SecurityApplication", url: SITE.url, image: logo, ...(SITE.appLive ? { downloadUrl: SITE.playUrl, installUrl: SITE.playUrl } : {}),
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, publisher: { "@id": `${SITE.url}/#org` } });
   if (art) jsonLd.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: ui.sections.home, item: pageUrl(lang.code, "index.html") },
     { "@type": "ListItem", position: 2, name: ui.sections[art.section], item: pageUrl(lang.code, `${art.section}/index.html`) },
@@ -135,8 +142,9 @@ function buildPage(lang, out, { meta, body }) {
     operatingSystem: "Any (runs in a web browser)", browserRequirements: "Requires JavaScript", isAccessibleForFree: true,
     featureList: meta.features || [], provider: { "@type": "Organization", name: SITE.name, url: SITE.url } });
   if (meta.date) jsonLd.push({ "@context": "https://schema.org", "@type": "Article", headline: meta.title, inLanguage: lang.hreflang,
-    description: meta.description, datePublished: meta.date, dateModified: meta.updated || meta.date,
-    author: { "@type": "Organization", name: SITE.name }, mainEntityOfPage: url });
+    description: meta.description, image: [ogImage], datePublished: meta.date, dateModified: meta.updated || meta.date,
+    keywords: [meta.keyword, ...(meta.alsoTargets || [])].filter(Boolean).join(", "),
+    author: { "@type": "Organization", name: SITE.name, url: SITE.url }, publisher: org, mainEntityOfPage: { "@type": "WebPage", "@id": url } });
 
   // A tool page lists the how-to pages filed under it (content/tools/<tool>/…); a how-to links back to its siblings.
   const howTos = (a) => {
@@ -159,6 +167,12 @@ ${meta.faq.map((f) => `      <h3>${esc(f.q)}</h3>\n      <p>${esc(f.a)}</p>`).jo
       .replaceAll("{{play}}", play)
       .replace("{{related}}", `${howTos(art)}<div class="keep-reading"><div class="eyebrow">${esc(ui.keepReading)}</div><div class="cards">${cards(related(all, art))}
         </div></div>`);
+    // A visible date next to the reading time: readers and search engines both favour fresh pages.
+    if (meta.date) {
+      const d = meta.updated || meta.date;
+      const shown = new Intl.DateTimeFormat(lang.hreflang, { dateStyle: "medium", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z"));
+      body = body.replace(/(<div class="meta">)([\s\S]*?)(<\/div>)/, (_, a, b, c) => `${a}${b.trim()} · <time datetime="${d}">${esc(meta.updated ? `${ui.updated || "Updated"} ${shown}` : shown)}</time>${c}`);
+    }
     body += `\n<div class="sticky-cta"><span>${esc(ui.stickyText)}</span><a class="btn btn-primary" href="${play}">${esc(ui.stickyButton)}</a></div>`;
   }
   body = body
