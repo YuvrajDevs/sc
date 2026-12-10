@@ -1,0 +1,23 @@
+{
+  "why": "Pages translated first, in this order, right after the home and main pages: the pillar guide and the articles with the most search demand (seo/published.json scores). seo/translation-status.mjs reads this list. Update it on Sundays when Search Console shows other pages doing better.",
+  "pages": [
+    "guides/how-to-hide-photos-on-android.html",
+    "guides/gallery-lock-android.html",
+    "guides/lock-folder-android.html",
+    "guides/xiaomi-app-lock-forgot-password.html",
+    "guides/hide-videos-on-android.html",
+    "guides/photo-locker-app.html",
+    "guides/photo-vault-password-reset.html",
+    "guides/samsung-hidden-photos.html",
+    "guides/hide-apps-on-android.html",
+    "guides/best-private-photo-storage-app.html",
+    "guides/vivo-app-lock.html",
+    "guides/photo-vault-app-without-account.html",
+    "guides/private-photos-google-photos.html",
+    "compare/sealcloak-vs-samsung-secure-folder.html",
+    "compare/sealcloak-vs-google-photos-locked-folder.html",
+    "guides/motorola-app-lock.html",
+    "guides/pixel-app-lock.html",
+    "guides/realme-app-lock.html"
+  ]
+}

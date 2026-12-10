@@ -21,7 +21,7 @@ Statuses:
 Order of work:
 1. **The article published today** (`seo/DAILY.md` step 8): into all 10 languages, the same day.
 2. **Stale pages:** an English page that changed (for example a Sunday refresh) is re-translated in every language that has it.
-3. **The home page and main pages**, then the newest guides, comparisons and situation pages (the articles bring most of the search traffic), then features and tools.
+3. **The home page, then the priority pages** in `seo/priority.json` (the pillar guide and the articles with the most search demand), in that order, then the other main pages, then the newest guides, comparisons and situation pages, then features and tools. `node seo/translation-status.mjs` already lists pages in this order. On Sundays, update `seo/priority.json` if Search Console shows other pages getting more clicks or impressions.
 
 ## 2. Translate one page
 

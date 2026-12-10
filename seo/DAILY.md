@@ -96,7 +96,7 @@ Translate the new article into all 10 site languages today: es, pt-br, id, bn, a
 
 Then run `node build.mjs`, commit the 10 files with the message `Translate (all): <section>/<slug>`, and push to `main`. If some languages are still failing at the end, commit and push the ones that pass, and report the rest.
 
-If there is time left, translate the next pages from `node seo/translation-status.mjs`, newest articles first (see `seo/TRANSLATE.md`).
+If there is time left, translate the next pages from `node seo/translation-status.mjs`: the home page first, then the priority pages in `seo/priority.json`, then the newest articles (see `seo/TRANSLATE.md`).
 
 ## 9. Tell search engines
 

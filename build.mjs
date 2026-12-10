@@ -103,7 +103,9 @@ function buildPage(lang, out, { meta, body }) {
   // Google shows about 60 characters of a title. The keyword-led title matters more than the brand,
   // so " · Sealcloak" is only added when the whole thing still fits.
   const branded = `${meta.title} · ${SITE.name}`;
-  const title = meta.title === SITE.name || branded.length > 60 ? meta.title : branded;
+  // Wide scripts (Chinese, Japanese, Korean) take about twice the room of Latin letters in results.
+  const width = (t) => [...t].reduce((n, ch) => n + (/[\u1100-\u11ff\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff\uff00-\uffef]/.test(ch) ? 2 : 1), 0);
+  const title = meta.title.includes(SITE.name) || width(branded) > 60 ? meta.title : branded;
 
   const cards = (list) => list.map((g) => `
       <a class="card" href="${link(g.out.replace(/\.html$/, ""))}">
