@@ -25,6 +25,9 @@ Order of work:
 
 ## 2. Translate one page
 
+**Out-of-date pages: use `seo/translate.py`.** `python3 seo/translate.py todo <code> <page> out.json` lists the page's text blocks with the existing translation already filled in for every block whose English hasn't changed; write only the blocks marked `"tr": null` (and any meta field whose English changed: compare `meta_english` with `meta`), then `python3 seo/translate.py apply <code> <page> out.json` and run the check. It keeps all markup, links and placeholders from the English page, so a refresh after a small English edit takes minutes. It works for new pages too: every block starts empty. Writing the whole file by hand, as below, is fine as well.
+
+
 1. Read the English page in full.
 2. Write the translation to `content/<code>/<same path>`. Then:
    - **Translate:** every visible word, including `title`, `navTitle`, `description`, `keyword`, `alsoTargets`, `summary`, every `faq` question and answer, and every `steps` item.
