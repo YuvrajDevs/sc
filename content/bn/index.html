@@ -2,23 +2,74 @@
   "title": "Sealcloak: Android-এ ছবি ও ভিডিও লুকানোর অ্যাপ",
   "description": "Android-এ ছবি, ভিডিও ও ফাইল লুকিয়ে রাখুন এমন এনক্রিপ্টেড ভল্টে, যা শুধু আপনার প্যাটার্নেই খোলে। কোনো অ্যাকাউন্ট নেই, ক্লাউড নেই, ইন্টারনেটের অনুমতি নেই।",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sealcloak কি আমার ছবি কোথাও আপলোড করে?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "না। অ্যাপটির ইন্টারনেটের অনুমতি নেই, তাই কিছুই আপলোড করতে পারে না। আপনার ফাইল এনক্রিপ্টেড থাকে এবং আপনার ফোনেই থাকে।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "প্যাটার্ন ভুলে গেলে কী হবে?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "প্যাটার্ন আর রিকভারি ফ্রেজ দুটোই হারালে কী হবে?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "তাহলে কেউই সেই ভল্ট খুলতে পারবে না, আমরাও না। কোনো পেছনের দরজা নেই। ফ্রেজটি কাগজে লিখে নিরাপদ জায়গায় রাখুন।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "নতুন ফোনে ভল্ট কিভাবে সরাব?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sealcloak কি iPhone-এ পাওয়া যায়?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "এখনো না। Sealcloak একটি Android অ্যাপ।"
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
-    <div class="eyebrow">Android-এর জন্য প্রাইভেট ভল্ট</div>
-    <h1>যে ছবি আর কারও দেখার কথা নয়, <br>সেগুলো তালাবন্ধ করে রাখুন।</h1>
-    <p class="lead">Sealcloak আপনার ফোনেই ছবি, ভিডিও ও ফাইল এনক্রিপ্ট করে। কোনো অ্যাকাউন্ট নেই, ক্লাউড নেই, আর অ্যাপটি ইন্টারনেটেও যেতে পারে না।</p>
+    <div class="eyebrow">Android-এর জন্য ব্যক্তিগত ভল্ট</div>
+    <h1>যে ছবি আর কারও দেখা উচিত নয়, <br>সেগুলো তালাবন্ধ করে রাখুন।</h1>
+    <p class="lead">Sealcloak আপনার ফোনেই ছবি, ভিডিও আর ফাইল এনক্রিপ্ট করে। কোনো অ্যাকাউন্ট নেই, ক্লাউড নেই, আর অ্যাপটি ইন্টারনেটেও যেতে পারে না।</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Google Play থেকে নিন</a>
-      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">কীভাবে কাজ করে দেখুন</a>
+      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">কিভাবে কাজ করে দেখুন</a>
     </div>
-    <div class="trust"><span>শুরু করা ফ্রি</span><span>অ্যাকাউন্ট লাগে না</span><span>ইন্টারনেটের অনুমতি নেই</span></div>
+    <div class="trust"><span>শুরু করা বিনামূল্যে</span><span>অ্যাকাউন্ট লাগে না</span><span>ইন্টারনেটের অনুমতি নেই</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -27,7 +78,7 @@
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">এটি কী করে</div>
-      <h2>একটি ভল্ট।<br>সব ব্যক্তিগত জিনিস এর ভেতরেই থাকে।</h2>
+      <h2>একটি ভল্ট।<br>ব্যক্তিগত সবকিছু এর ভেতরেই থাকে।</h2>
     </div>
     <div class="tree reveal">
       <div class="tree-root"><img src="{{root}}assets/img/logo-512.png" alt=""></div>
@@ -36,8 +87,8 @@
       </svg>
       <div class="tree-tags"><span class="tag">লুকান</span><span class="tag">সুরক্ষিত রাখুন</span><span class="tag">ফিরিয়ে আনুন</span></div>
       <div class="cards">
-        <div class="card"><h3>ফাইল লুকিয়ে রাখুন</h3><p>ছবি, ভিডিও, ডকুমেন্ট, অডিও, নোট ও স্ক্যান এনক্রিপ্ট হয়ে ভল্টে যায়। তারপর গ্যালারি থেকে আসল ফাইলগুলো মুছে দিন।</p></div>
-        <div class="card"><h3>সুরক্ষিত রাখুন</h3><p>প্রতিটি ফাইল আপনার ফোনেই এনক্রিপ্ট হয়। প্যাটার্ন, ফিঙ্গারপ্রিন্ট আর অনুপ্রবেশকারীর ছবি দরজা পাহারা দেয়।</p></div>
+        <div class="card"><h3>আপনার ফাইল লুকান</h3><p>ছবি, ভিডিও, ডকুমেন্ট, অডিও, নোট আর স্ক্যান এনক্রিপ্ট হয়ে ভল্টে যায়। তারপর গ্যালারি থেকে মূল ফাইল মুছে দিন।</p></div>
+        <div class="card"><h3>সুরক্ষিত রাখুন সব</h3><p>প্রতিটি ফাইল আপনার ফোনেই এনক্রিপ্ট হয়। প্যাটার্ন, আঙুলের ছাপ আর অনুপ্রবেশকারীর ছবি দরজা পাহারা দেয়।</p></div>
         <div class="card"><h3>কখনো হারাবেন না</h3><p>রিকভারি ফ্রেজ আর এনক্রিপ্টেড ব্যাকআপ সবকিছু ফিরিয়ে আনে, এমনকি নতুন ফোনেও।</p></div>
       </div>
     </div>
@@ -50,11 +101,11 @@
       <div>
         <div class="eyebrow">শুরু থেকেই অফলাইন</div>
         <h2 style="margin-top:16px">আপনার ফাইল কখনো ফোনের বাইরে যায় না।</h2>
-        <p class="lead" style="margin-top:16px">বেশিরভাগ ভল্ট অ্যাপ অ্যাকাউন্ট চায় আর নিজেদের ক্লাউডে সিঙ্ক করে। Sealcloak-এর কোনো অ্যাকাউন্ট, ক্লাউড বা ইন্টারনেটের অনুমতিই নেই, তাই হ্যাক করার মতো কোনো সার্ভার নেই, ফাঁস হওয়ার মতোও কিছু নেই।</p>
+        <p class="lead" style="margin-top:16px">বেশিরভাগ ভল্ট অ্যাপ অ্যাকাউন্ট চায় এবং তাদের ক্লাউডে সিঙ্ক করে। Sealcloak-এর কোনো অ্যাকাউন্ট, ক্লাউড বা ইন্টারনেটের অনুমতিই নেই, তাই হ্যাক করার মতো কোনো সার্ভার নেই, ফাঁস হওয়ার মতো কিছুও নেই।</p>
         <ul class="checks">
           <li>কিছু সেভ হওয়ার আগেই AES-256 দিয়ে এনক্রিপ্ট হয়</li>
-          <li>আপনার প্যাটার্নই চাবি। আমরা কখনো তা দেখি না, রিসেটও করতে পারি না।</li>
-          <li>অ্যাপের ভেতরে স্ক্রিনশট ও স্ক্রিন রেকর্ডিং বন্ধ থাকে</li>
+          <li>আপনার প্যাটার্নই চাবি। আমরা কখনো তা দেখি না এবং রিসেটও করতে পারি না।</li>
+          <li>অ্যাপের ভেতরে স্ক্রিনশট আর স্ক্রিন রেকর্ডিং বন্ধ থাকে</li>
         </ul>
       </div>
       <div class="visual" aria-hidden="true">
@@ -70,15 +121,15 @@
   <div class="panel-inner wrap">
     <div class="section-head reveal">
       <div class="eyebrow">ফিচার</div>
-      <h2>ছোট অ্যাপ। জোরালো সুরক্ষা।</h2>
+      <h2>ছোট অ্যাপ। গুরুতর সুরক্ষা।</h2>
     </div>
     <div class="cards reveal">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>প্যাটার্ন লক</h3><p>5×5 গ্রিডে সাধারণ 3×3-এর চেয়ে অনেক বেশি প্যাটার্ন বানানো যায়।</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>আলাদা ভল্ট</h3><p>তিনটি পর্যন্ত ভল্ট ফ্রি, প্রতিটির নিজের প্যাটার্ন। একটি প্যাটার্ন কখনো অন্য ভল্ট দেখায় না।</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>অন্য অ্যাপের ছদ্মবেশ <span class="pro">PRO</span></h3><p>Sealcloak-কে যেকোনো আইকন ও নাম দিন, যাতে হোম স্ক্রিনে সাধারণ অ্যাপের মতো দেখায়।</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>নিজস্ব প্যাটার্নসহ একটি নিরীহ দ্বিতীয় ভল্ট, যখন কেউ জোর করে আনলক করাতে চায় তখনের জন্য।</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>অনুপ্রবেশকারীর ছবি</h3><p>পরপর তৃতীয় ভুল প্যাটার্ন থেকে, সামনের ক্যামেরা চুপচাপ প্রতিটি চেষ্টার ছবি তোলে, যা পরে আপনি দেখবেন।</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>এনক্রিপ্টেড ব্যাকআপ</h3><p>নিজে হাতে বা সাপ্তাহিক বা মাসিক সময়সূচিতে ব্যাকআপ নিন, আপনার পছন্দের যেকোনো ফোল্ডারে।</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>প্যাটার্ন লক</h3><p>5×5 গ্রিডে সাধারণ 3×3-এর চেয়ে অনেক বেশি সম্ভাব্য প্যাটার্ন হয়।</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>আলাদা ভল্ট</h3><p>বিনামূল্যে তিনটি পর্যন্ত ভল্ট, প্রতিটির নিজস্ব প্যাটার্ন। একটি প্যাটার্ন কখনো অন্য ভল্ট দেখায় না।</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>অন্য অ্যাপের ছদ্মবেশ <span class="pro">PRO</span></h3><p>Sealcloak-কে যেকোনো আইকন আর নাম দিন, যাতে হোম স্ক্রিনে এটি সাধারণ একটি অ্যাপের মতো দেখায়।</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>নিজস্ব প্যাটার্নসহ একটি নিরীহ দ্বিতীয় ভল্ট, যখন কেউ আপনাকে আনলক করতে বাধ্য করে।</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>অনুপ্রবেশকারীর ছবি</h3><p>টানা তৃতীয় ভুল প্যাটার্ন থেকে, সামনের ক্যামেরা চুপচাপ প্রতিটি চেষ্টার ছবি তোলে, যা আপনি পরে দেখতে পারেন।</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>এনক্রিপ্টেড ব্যাকআপ</h3><p>নিজে হাতে অথবা সাপ্তাহিক বা মাসিক সময়সূচিতে, আপনার বাছাই করা যেকোনো ফোল্ডারে ব্যাকআপ নিন।</p></div>
     </div>
     <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">সব ফিচার দেখুন</a></div>
   </div>
@@ -87,13 +138,13 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">কীভাবে কাজ করে</div>
-      <h2>এক মিনিটেই তৈরি।</h2>
+      <div class="eyebrow">কিভাবে কাজ করে</div>
+      <h2>এক মিনিটে সেট আপ।</h2>
     </div>
     <div class="steps reveal">
       <div class="step"><h3>একটি প্যাটার্ন আঁকুন</h3><p>ইমেইল নেই, ফোন নম্বর নেই। আপনার প্যাটার্নই একমাত্র চাবি।</p></div>
-      <div class="step"><h3>ফ্রেজটি লিখে রাখুন</h3><p>নয়টি শব্দ, অথবা আপনার নিজের একটি বাক্য। প্যাটার্ন ভুলে গেলে এটিই আবার ঢোকার পথ।</p></div>
-      <div class="step"><h3>ফাইল যোগ করুন</h3><p>ছবি ও ফাইল বেছে নিন। সেগুলো এনক্রিপ্ট হয়, আর আপনি গ্যালারি থেকে আসলগুলো মুছে দেন।</p></div>
+      <div class="step"><h3>ফ্রেজটি লিখে রাখুন</h3><p>নয়টি শব্দ, অথবা আপনার নিজের একটি বাক্য। প্যাটার্ন ভুলে গেলে এটি দিয়েই আবার ঢুকতে পারবেন।</p></div>
+      <div class="step"><h3>ফাইল যোগ করুন</h3><p>ছবি আর ফাইল বেছে নিন। সেগুলো এনক্রিপ্ট হয়, আর আপনি গ্যালারি থেকে মূল ফাইল মুছে দেন।</p></div>
     </div>
   </div>
 </section>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">গাইড</div>
-      <h2>গোপনীয়তা রক্ষা করতে শিখুন।</h2>
+      <div class="eyebrow">শিখুন</div>
+      <h2>ব্যক্তিগত জিনিস গোপন রাখতে শিখুন।</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">বিনামূল্যের টুল</div>
+      <h2>প্রাইভেসি টুল যা কখনো আপনার ফাইল আপলোড করে না।</h2>
+      <p class="lead" style="margin-top:16px">ব্রাউজারেই ছবি আর পিডিএফ কমপ্রেস, কনভার্ট, সুরক্ষিত আর পরিষ্কার করুন।</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>ছবি কমপ্রেস</h3><p>ফর্ম আর ইমেইলের জন্য কেবি-তে যেকোনো সাইজ।</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>পাসপোর্ট ছবি মেকার</h3><p>35×45 মিমি, 2×2 ইঞ্চি আর 4×6 প্রিন্ট শিট।</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>ছবির লোকেশন মুছুন</h3><p>শেয়ার করার আগে লুকানো জিপিএস মুছে ফেলুন।</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>পিডিএফ মার্জ</h3><p>কয়েকটি পিডিএফ একটি ফাইলে জোড়া দিন।</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>পিডিএফ সুরক্ষা</h3><p>একটি AES-256 পাসওয়ার্ড যোগ করুন।</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>জেপিজি থেকে পিডিএফ</h3><p>ছবি আর স্ক্যান পিডিএফ-এ রূপান্তর করুন।</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">সব বিনামূল্যের টুল দেখুন</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">প্রশ্নোত্তর</div>
+      <h2>প্রশ্নের উত্তর।</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">গোপনীয়তা</h2>
+    <details><summary>Sealcloak কি আমার ছবি কোথাও আপলোড করে?</summary><p>না। অ্যাপটির ইন্টারনেটের অনুমতি নেই, তাই কিছুই আপলোড করতে পারে না। আপনার ফাইল এনক্রিপ্টেড থাকে এবং আপনার ফোনেই থাকে।</p></details>
+    <details><summary>আমার কি অ্যাকাউন্ট লাগবে?</summary><p>না। ইমেইল নেই, ফোন নম্বর নেই, সাইন-ইন নেই। আপনার প্যাটার্নই একমাত্র চাবি।</p></details>
+    <details><summary>আপনারা কি আমার ফাইল দেখতে পান?</summary><p>না। আমাদের কোনো সার্ভার নেই, আপনার ফাইল বা চাবির কোনো কপিও নেই। সবকিছু আপনার ফোনেই এনক্রিপ্ট হয়।</p></details>
+    <details><summary>ছবিগুলো কি আমার গ্যালারিতে থেকে যায়?</summary><p>একটি ছবি যোগ করলে ভল্টে একটি এনক্রিপ্টেড কপি তৈরি হয়। মূল ছবিটি গ্যালারিতে থাকে যতক্ষণ না আপনি সেখান থেকে মুছছেন, তাই আগে ভল্টের কপিটি দেখে নিতে পারেন।</p></details>
+
+    <h2 class="mono dim faq-group">ভেতরে ঢোকা</h2>
+    <details><summary>প্যাটার্ন ভুলে গেলে কী হবে?</summary><p>প্যাটার্ন স্ক্রিনে “রিকভারি ফ্রেজ ব্যবহার করুন”-এ ট্যাপ করে সেট আপের সময় রাখা ফ্রেজটি লিখুন। তারপর নতুন প্যাটার্ন আঁকুন।</p></details>
+    <details><summary>প্যাটার্ন আর রিকভারি ফ্রেজ দুটোই হারালে কী হবে?</summary><p>তাহলে কেউই সেই ভল্ট খুলতে পারবে না, আমরাও না। কোনো পেছনের দরজা নেই। ফ্রেজটি কাগজে লিখে নিরাপদ জায়গায় রাখুন।</p></details>
+    <details><summary>আঙুলের ছাপ ব্যবহার করা যাবে?</summary><p>হ্যাঁ। সেটিংসে আঙুলের ছাপ দিয়ে আনলক চালু করুন। আপনার প্যাটার্নও কাজ করবে।</p></details>
+    <details><summary>Coerce কী?</summary><p>নিজস্ব প্যাটার্নসহ নিরীহ দেখতে একটি দ্বিতীয় ভল্ট। কেউ যদি আপনাকে অ্যাপ আনলক করতে বাধ্য করে, তখন ওই প্যাটার্নটি আঁকুন।</p><p>খোলার সময় এটি আপনার অন্য ভল্টগুলোও মুছে দিতে পারে, তবে তা শুরুতে বন্ধ থাকে এবং চালু করতে PERMIT লিখতে হয়।</p></details>
+
+    <h2 class="mono dim faq-group">ব্যাকআপ ও ফোন</h2>
+    <details><summary>নতুন ফোনে ভল্ট কিভাবে সরাব?</summary><p>পুরনো ফোনে একটি ব্যাকআপ এক্সপোর্ট করুন, ফাইলটি নতুন ফোনে কপি করুন, Sealcloak ইনস্টল করে সেই ভল্টের রিকভারি ফ্রেজ দিয়ে ইমপোর্ট করুন।</p></details>
+    <details><summary>অ্যাপ আনইনস্টল করলে কী হয়?</summary><p>এর ভল্টগুলো ফোন থেকে মুছে যায়। আগে এক্সপোর্ট করা ব্যাকআপ ফাইল থেকে যায় এবং আবার ইমপোর্ট করা যায়।</p></details>
+    <details><summary>ব্যাকআপ কি এনক্রিপ্টেড?</summary><p>হ্যাঁ। সেই ভল্টের রিকভারি ফ্রেজ ছাড়া একটি ব্যাকআপ ফাইল কোনো কাজে আসে না।</p></details>
+    <details><summary>Sealcloak কি iPhone-এ পাওয়া যায়?</summary><p>এখনো না। Sealcloak একটি Android অ্যাপ।</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>Pro কী যোগ করে?</summary><p>সীমাহীন ভল্ট আর ফাইল, সাথে নিজের আইকন ও নাম দিয়ে অ্যাপটিকে অন্য অ্যাপের ছদ্মবেশ দেওয়া।</p></details>
+    <details><summary>টাকা দেওয়া বন্ধ করলে কি ফাইল হারাব?</summary><p>না। সবকিছু থেকে যায় এবং কাজ করে। শুধু বিনামূল্যের সীমার বেশি যোগ করতে পারবেন না।</p></details>
     </div>
   </div>
 </section>
@@ -112,12 +214,12 @@
 <section class="panel final">
   <div class="bars" aria-hidden="true"></div>
   <div class="panel-inner wrap">
-    <div class="eyebrow">শুরু করা ফ্রি</div>
+    <div class="eyebrow">শুরু করা বিনামূল্যে</div>
     <h2 style="margin-top:16px">কেউ দেখার আগেই তালা দিন।</h2>
-    <p class="lead" style="margin-top:16px">তিনটি ভল্ট আর 100টি ছবি ফ্রি। সীমাহীন ব্যবহারের জন্য Pro নিন।</p>
+    <p class="lead" style="margin-top:16px">তিনটি ভল্ট আর 100টি ছবি বিনামূল্যে। সীমাহীন চাইলে Pro নিন।</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Google Play থেকে নিন</a>
-      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">কীভাবে কাজ করে</a>
+      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">কিভাবে কাজ করে</a>
     </div>
   </div>
 </section>

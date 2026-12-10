@@ -2,23 +2,74 @@
   "title": "Sealcloak: Android'de fotoğraf ve video gizleme uygulaması",
   "description": "Android'de fotoğraf, video ve dosyalarını yalnızca senin desenin açabildiği şifreli bir kasada gizle. Hesap yok, bulut yok, internet izni yok.",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sealcloak fotoğraflarımı bir yere yükler mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Uygulamanın internet izni yok, bu yüzden hiçbir şey yükleyemez. Dosyaların şifrelidir ve telefonunda kalır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Desenimi unutursam ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Desenimi ve kurtarma ifademi kaybedersem ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O zaman o kasayı biz dahil kimse açamaz. Arka kapı yok. İfadeni kâğıda yazıp güvenli bir yerde sakla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kasamı yeni bir telefona nasıl taşırım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sealcloak iPhone'da var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Henüz yok. Sealcloak bir Android uygulamasıdır."
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
     <div class="eyebrow">Android için özel kasa</div>
-    <h1>Başkasının görmemesi gereken <br>fotoğrafları kilitle.</h1>
+    <h1>Başkasının görmemesi gereken <br>fotoğrafları kilit altına al.</h1>
     <p class="lead">Sealcloak fotoğraflarını, videolarını ve dosyalarını telefonunda şifreler. Hesap yok, bulut yok ve uygulama internete bile bağlanamaz.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Google Play'den indir</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">Nasıl çalıştığını gör</a>
     </div>
-    <div class="trust"><span>Başlamak ücretsiz</span><span>Hesap yok</span><span>İnternet izni yok</span></div>
+    <div class="trust"><span>Ücretsiz başla</span><span>Hesap yok</span><span>İnternet izni yok</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -27,18 +78,18 @@
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">Ne yapar</div>
-      <h2>Tek kasa.<br>Özel olan her şey içinde kalır.</h2>
+      <h2>Tek bir kasa.<br>Özel olan her şey onun içinde kalır.</h2>
     </div>
     <div class="tree reveal">
       <div class="tree-root"><img src="{{root}}assets/img/logo-512.png" alt=""></div>
       <svg class="lines" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
         <path d="M500 0 V40 C500 70 167 60 167 110"/><path d="M500 0 V110"/><path d="M500 40 C500 70 833 60 833 110"/>
       </svg>
-      <div class="tree-tags"><span class="tag">Gizle</span><span class="tag">Koru</span><span class="tag">Geri getir</span></div>
+      <div class="tree-tags"><span class="tag">Gizle</span><span class="tag">Koru</span><span class="tag">Kurtar</span></div>
       <div class="cards">
-        <div class="card"><h3>Dosyalarını gizle</h3><p>Fotoğraflar, videolar, belgeler, ses kayıtları, notlar ve taramalar kasaya şifreli olarak girer. Sonra orijinallerini galeriden sil.</p></div>
+        <div class="card"><h3>Dosyalarını gizle</h3><p>Fotoğraflar, videolar, belgeler, ses kayıtları, notlar ve taramalar şifrelenerek kasaya girer. Sonra orijinalleri galerinden silersin.</p></div>
         <div class="card"><h3>Onları koru</h3><p>Her dosya telefonunda şifrelenir. Desen, parmak izi ve davetsiz misafir fotoğrafları kapıyı bekler.</p></div>
-        <div class="card"><h3>Asla kaybetme</h3><p>Kurtarma ifadesi ve şifreli yedekler her şeyi geri getirir, yeni bir telefonda bile.</p></div>
+        <div class="card"><h3>Asla kaybetme</h3><p>Bir kurtarma ifadesi ve şifreli yedekler, yeni bir telefonda bile her şeyi geri getirir.</p></div>
       </div>
     </div>
   </div>
@@ -50,10 +101,10 @@
       <div>
         <div class="eyebrow">Tasarımı gereği çevrimdışı</div>
         <h2 style="margin-top:16px">Dosyaların telefonundan hiç çıkmaz.</h2>
-        <p class="lead" style="margin-top:16px">Çoğu kasa uygulaması hesap ister ve kendi bulutuyla eşitler. Sealcloak'ın ne hesabı ne bulutu ne de internet izni var; yani saldırılacak bir sunucu da sızacak bir şey de yok.</p>
+        <p class="lead" style="margin-top:16px">Çoğu kasa uygulaması hesap ister ve kendi bulutuyla senkronize olur. Sealcloak'un hesabı, bulutu ve hiçbir internet izni yok; yani hacklenecek bir sunucu da sızacak bir şey de yok.</p>
         <ul class="checks">
-          <li>Hiçbir şey kaydedilmeden önce AES-256 ile şifrelenir</li>
-          <li>Desenin anahtardır. Onu asla görmeyiz ve sıfırlayamayız.</li>
+          <li>Bir şey kaydedilmeden önce AES-256 ile şifrelenir</li>
+          <li>Anahtar senin desenin. Onu asla görmeyiz ve sıfırlayamayız.</li>
           <li>Uygulama içinde ekran görüntüsü ve ekran kaydı engellenir</li>
         </ul>
       </div>
@@ -74,13 +125,13 @@
     </div>
     <div class="cards reveal">
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Desen kilidi</h3><p>5×5 ızgara, alışılmış 3×3'e göre çok daha fazla olası desen sunar.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Ayrı kasalar</h3><p>Ücretsiz üç kasaya kadar, her birinin kendi deseni var. Bir desen asla başka bir kasayı göstermez.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Başka bir uygulama kılığına sok <span class="pro">PRO</span></h3><p>Sealcloak'a istediğin simgeyi ve adı ver, ana ekranında sıradan bir uygulama gibi görünsün.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Biri seni kilidi açmaya zorladığında kullanman için, kendi deseni olan zararsız ikinci bir kasa.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Davetsiz misafir fotoğrafları</h3><p>Art arda üçüncü yanlış desenden itibaren ön kamera her denemenin sessizce fotoğrafını çeker, sonra görürsün.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Şifreli yedekler</h3><p>Elle ya da haftalık veya aylık bir programla, seçtiğin herhangi bir klasöre yedekle.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Ayrı kasalar</h3><p>Ücretsiz üç kasaya kadar, her birinin kendi deseni var. Bir desen asla başka bir kasayı ele vermez.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Başka bir uygulama gibi gizle <span class="pro">PRO</span></h3><p>Sealcloak'a istediğin simgeyi ve adı ver, ana ekranında sıradan bir uygulama gibi görünsün.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Biri seni kilidi açmaya zorladığında kullanman için kendi deseni olan zararsız ikinci bir kasa.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Davetsiz misafir fotoğrafları</h3><p>Art arda üçüncü yanlış desenden itibaren ön kamera her denemenin fotoğrafını sessizce çeker, sen de sonra görürsün.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Şifreli yedekler</h3><p>Elle ya da haftalık veya aylık bir takvimle, seçtiğin herhangi bir klasöre yedekle.</p></div>
     </div>
-    <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Tüm özellikler</a></div>
+    <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Tüm özellikleri gör</a></div>
   </div>
 </section>
 
@@ -91,9 +142,9 @@
       <h2>Bir dakikada hazır.</h2>
     </div>
     <div class="steps reveal">
-      <div class="step"><h3>Bir desen çiz</h3><p>E-posta yok, telefon numarası yok. Desenin tek anahtardır.</p></div>
-      <div class="step"><h3>İfadeni not et</h3><p>Dokuz kelime ya da kendi yazdığın bir cümle. Deseni unutursan seni yeniden içeri alır.</p></div>
-      <div class="step"><h3>Dosyalarını ekle</h3><p>Fotoğraf ve dosyaları seç. Şifrelenirler, sen de orijinallerini galeriden silersin.</p></div>
+      <div class="step"><h3>Bir desen çiz</h3><p>E-posta yok, telefon numarası yok. Tek anahtar senin desenin.</p></div>
+      <div class="step"><h3>İfadeni not al</h3><p>Dokuz kelime ya da kendi cümlen. Deseni unutursan tekrar girmeni sağlar.</p></div>
+      <div class="step"><h3>Dosyalarını ekle</h3><p>Fotoğraf ve dosyaları seç. Şifrelenirler, sen de orijinalleri galerinden silersin.</p></div>
     </div>
   </div>
 </section>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">Rehberler</div>
-      <h2>Gizliliğini korumayı öğren.</h2>
+      <div class="eyebrow">Öğren</div>
+      <h2>Özel olanı özel tutmayı öğren.</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Ücretsiz araçlar</div>
+      <h2>Dosyalarını asla yüklemeyen gizlilik araçları.</h2>
+      <p class="lead" style="margin-top:16px">Fotoğrafları ve PDF'leri doğrudan tarayıcında sıkıştır, dönüştür, koru ve temizle.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>Resim sıkıştır</h3><p>Formlar ve e-posta için KB cinsinden istediğin boyut.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>Vesikalık fotoğraf oluşturucu</h3><p>35×45 mm, 2×2 in ve 4×6 baskı sayfası.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>Fotoğraf konumunu kaldır</h3><p>Paylaşmadan önce gizli GPS'i sil.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>PDF birleştir</h3><p>PDF'leri tek dosyada birleştir.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>PDF koru</h3><p>AES-256 şifresi ekle.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPG'den PDF'e</h3><p>Fotoğrafları ve taramaları PDF'e dönüştür.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">Tüm ücretsiz araçları gör</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">SSS</div>
+      <h2>Sorular, cevaplar.</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">Gizlilik</h2>
+    <details><summary>Sealcloak fotoğraflarımı bir yere yükler mi?</summary><p>Hayır. Uygulamanın internet izni yok, bu yüzden hiçbir şey yükleyemez. Dosyaların şifrelidir ve telefonunda kalır.</p></details>
+    <details><summary>Hesaba ihtiyacım var mı?</summary><p>Hayır. E-posta yok, telefon numarası yok, giriş yok. Tek anahtar senin desenin.</p></details>
+    <details><summary>Dosyalarımı görebilir misiniz?</summary><p>Hayır. Sunucumuz yok, dosyalarının veya anahtarlarının bir kopyası da yok. Her şey telefonunda şifrelenir.</p></details>
+    <details><summary>Fotoğraflar galerimde kalır mı?</summary><p>Bir fotoğraf eklemek kasada şifreli bir kopya oluşturur. Orijinal, sen orada silene kadar galerinde kalır; böylece önce kasadaki kopyayı kontrol edebilirsin.</p></details>
+
+    <h2 class="mono dim faq-group">İçeri girmek</h2>
+    <details><summary>Desenimi unutursam ne olur?</summary><p>Desen ekranında “Kurtarma ifadesini kullan”a dokun ve kurulumda kaydettiğin ifadeyi yaz. Sonra yeni bir desen çiz.</p></details>
+    <details><summary>Desenimi ve kurtarma ifademi kaybedersem ne olur?</summary><p>O zaman o kasayı biz dahil kimse açamaz. Arka kapı yok. İfadeni kâğıda yazıp güvenli bir yerde sakla.</p></details>
+    <details><summary>Parmak izimi kullanabilir miyim?</summary><p>Evet. Ayarlar'dan parmak iziyle kilit açmayı etkinleştir. Desenin de çalışmaya devam eder.</p></details>
+    <details><summary>Coerce nedir?</summary><p>Kendi deseni olan, zararsız görünen ikinci bir kasa. Biri seni uygulamanın kilidini açmaya zorlarsa, onun yerine bu deseni çiz.</p><p>Açıldığında diğer kasalarını silebilir de, ama bu varsayılan olarak kapalıdır ve açmak için PERMIT yazman gerekir.</p></details>
+
+    <h2 class="mono dim faq-group">Yedekler ve telefonlar</h2>
+    <details><summary>Kasamı yeni bir telefona nasıl taşırım?</summary><p>Eski telefonda bir yedek dışa aktar, dosyayı yeni telefona kopyala, Sealcloak'u yükle ve o kasanın kurtarma ifadesiyle içe aktar.</p></details>
+    <details><summary>Uygulamayı kaldırırsam ne olur?</summary><p>Kasaları telefondan silinir. Daha önce dışa aktardığın yedek dosyaları kalır ve yeniden içe aktarılabilir.</p></details>
+    <details><summary>Yedekler şifreli mi?</summary><p>Evet. Bir yedek dosyası, o kasanın kurtarma ifadesi olmadan işe yaramaz.</p></details>
+    <details><summary>Sealcloak iPhone'da var mı?</summary><p>Henüz yok. Sealcloak bir Android uygulamasıdır.</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>Pro ne ekler?</summary><p>Sınırsız kasa ve dosya, ayrıca uygulamayı kendi simgen ve adınla başka bir uygulama gibi gizleme.</p></details>
+    <details><summary>Ödemeyi bırakırsam dosyalarımı kaybeder miyim?</summary><p>Hayır. Her şey kalır ve çalışmaya devam eder. Sadece ücretsiz sınırların ötesinde ekleme yapamazsın.</p></details>
     </div>
   </div>
 </section>
@@ -112,7 +214,7 @@
 <section class="panel final">
   <div class="bars" aria-hidden="true"></div>
   <div class="panel-inner wrap">
-    <div class="eyebrow">Başlamak ücretsiz</div>
+    <div class="eyebrow">Ücretsiz başla</div>
     <h2 style="margin-top:16px">Biri bakmadan kilitle.</h2>
     <p class="lead" style="margin-top:16px">Üç kasa ve 100 fotoğraf ücretsiz. Sınırsız için Pro'ya geç.</p>
     <div class="cta-row">

@@ -2,23 +2,74 @@
   "title": "Sealcloak: Android 사진·동영상 숨기기 금고 앱",
   "description": "Android에서 사진, 동영상, 파일을 내 패턴으로만 열리는 암호화된 금고에 숨기세요. 계정 없음, 클라우드 없음, 인터넷 권한 없음.",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sealcloak이 제 사진을 어딘가에 업로드하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 앱에 인터넷 권한이 없어서 아무것도 업로드할 수 없어요. 파일은 암호화되어 휴대폰에 그대로 있어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "패턴을 잊어버리면 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "패턴과 복구 문구를 모두 잃어버리면요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "그러면 저희를 포함해 아무도 그 금고를 열 수 없어요. 뒷문은 없어요. 복구 문구를 종이에 적어 안전한 곳에 보관하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "새 휴대폰으로 금고를 옮기려면 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone에서도 Sealcloak을 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아직은 아니에요. Sealcloak은 Android 앱이에요."
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
-    <div class="eyebrow">Android용 개인 금고</div>
-    <h1>남에게 보여선 안 될 사진을 <br>잠가 두세요.</h1>
-    <p class="lead">Sealcloak은 사진, 동영상, 파일을 휴대폰에서 직접 암호화합니다. 계정도 클라우드도 없고, 앱은 인터넷에 접속조차 할 수 없어요.</p>
+    <div class="eyebrow">Android를 위한 개인 금고</div>
+    <h1>다른 사람이 보면 안 되는 사진, <br>단단히 잠가 두세요.</h1>
+    <p class="lead">Sealcloak은 휴대폰 안에서 사진, 동영상, 파일을 암호화해요. 계정도 클라우드도 없고, 앱은 인터넷에 접속조차 할 수 없어요.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Google Play에서 받기</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">작동 방식 보기</a>
     </div>
     <div class="trust"><span>무료로 시작</span><span>계정 없음</span><span>인터넷 권한 없음</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -27,7 +78,7 @@
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">하는 일</div>
-      <h2>하나의 금고.<br>사적인 모든 것이 그 안에 머뭅니다.</h2>
+      <h2>금고 하나.<br>개인적인 건 모두 그 안에.</h2>
     </div>
     <div class="tree reveal">
       <div class="tree-root"><img src="{{root}}assets/img/logo-512.png" alt=""></div>
@@ -36,9 +87,9 @@
       </svg>
       <div class="tree-tags"><span class="tag">숨기기</span><span class="tag">보호하기</span><span class="tag">복구하기</span></div>
       <div class="cards">
-        <div class="card"><h3>파일 숨기기</h3><p>사진, 동영상, 문서, 오디오, 메모, 스캔이 암호화되어 금고에 들어갑니다. 그다음 갤러리에서 원본을 삭제하세요.</p></div>
-        <div class="card"><h3>안전하게 보호</h3><p>모든 파일은 휴대폰에서 암호화됩니다. 패턴, 지문, 침입자 사진이 문을 지켜요.</p></div>
-        <div class="card"><h3>잃어버리지 않기</h3><p>복구 문구와 암호화된 백업으로 새 휴대폰에서도 모든 것을 되찾을 수 있어요.</p></div>
+        <div class="card"><h3>파일 숨기기</h3><p>사진, 동영상, 문서, 오디오, 메모, 스캔본이 암호화되어 금고로 들어가요. 그다음 갤러리에서 원본을 지우세요.</p></div>
+        <div class="card"><h3>안전하게 보호</h3><p>모든 파일은 휴대폰 안에서 암호화돼요. 패턴, 지문, 침입자 사진이 문을 지켜요.</p></div>
+        <div class="card"><h3>절대 잃지 않게</h3><p>복구 문구와 암호화 백업으로 새 휴대폰에서도 모든 걸 되찾을 수 있어요.</p></div>
       </div>
     </div>
   </div>
@@ -49,12 +100,12 @@
     <div class="split reveal">
       <div>
         <div class="eyebrow">처음부터 오프라인</div>
-        <h2 style="margin-top:16px">파일은 절대 휴대폰 밖으로 나가지 않아요.</h2>
-        <p class="lead" style="margin-top:16px">대부분의 금고 앱은 계정을 요구하고 자사 클라우드에 동기화합니다. Sealcloak은 계정도, 클라우드도, 인터넷 권한도 전혀 없어서 해킹할 서버도, 유출될 것도 없어요.</p>
+        <h2 style="margin-top:16px">파일이 휴대폰 밖으로 나가지 않아요.</h2>
+        <p class="lead" style="margin-top:16px">대부분의 금고 앱은 계정을 요구하고 자사 클라우드와 동기화해요. Sealcloak은 계정도, 클라우드도, 인터넷 권한도 전혀 없어서 해킹할 서버도, 유출될 것도 없어요.</p>
         <ul class="checks">
-          <li>저장하기 전에 AES-256으로 암호화</li>
-          <li>패턴이 곧 열쇠입니다. 저희는 패턴을 볼 수 없고 재설정할 수도 없어요.</li>
-          <li>앱 안에서는 스크린샷과 화면 녹화가 차단됩니다</li>
+          <li>저장되기 전에 AES-256으로 암호화</li>
+          <li>패턴이 곧 열쇠예요. 저희는 절대 볼 수 없고 재설정할 수도 없어요.</li>
+          <li>앱 안에서는 스크린샷과 화면 녹화가 차단돼요</li>
         </ul>
       </div>
       <div class="visual" aria-hidden="true">
@@ -73,12 +124,12 @@
       <h2>작은 앱. 확실한 보호.</h2>
     </div>
     <div class="cards reveal">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>패턴 잠금</h3><p>5×5 그리드는 일반적인 3×3보다 훨씬 많은 패턴을 만들 수 있어요.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>분리된 금고</h3><p>금고를 최대 세 개까지 무료로, 각각 고유한 패턴으로 만들 수 있어요. 한 패턴으로 다른 금고가 드러나는 일은 없습니다.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>패턴 잠금</h3><p>5×5 격자는 일반적인 3×3보다 훨씬 많은 패턴을 만들 수 있어요.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>분리된 금고</h3><p>최대 3개의 금고를 무료로, 각각 다른 패턴으로. 한 패턴이 다른 금고를 드러내지 않아요.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>다른 앱으로 위장 <span class="pro">PRO</span></h3><p>Sealcloak에 원하는 아이콘과 이름을 붙여 홈 화면에서 평범한 앱처럼 보이게 하세요.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>누군가 잠금 해제를 강요할 때를 위한, 고유한 패턴을 가진 무해한 두 번째 금고입니다.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>침입자 사진</h3><p>세 번째 연속으로 패턴이 틀리면 그때부터 전면 카메라가 시도할 때마다 조용히 사진을 찍어 두어 나중에 확인할 수 있어요.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>암호화된 백업</h3><p>직접 또는 매주나 매월 일정에 맞춰 원하는 폴더에 백업하세요.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>누군가 잠금 해제를 강요할 때를 위한, 자체 패턴이 있는 무해한 두 번째 금고.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>침입자 사진</h3><p>연속 세 번째 잘못된 패턴부터 전면 카메라가 시도할 때마다 조용히 사진을 찍어 두고, 나중에 확인할 수 있어요.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>암호화 백업</h3><p>직접 또는 매주나 매월 일정에 맞춰, 원하는 폴더에 백업하세요.</p></div>
     </div>
     <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">모든 기능 보기</a></div>
   </div>
@@ -91,9 +142,9 @@
       <h2>1분이면 설정 끝.</h2>
     </div>
     <div class="steps reveal">
-      <div class="step"><h3>패턴 그리기</h3><p>이메일도 전화번호도 필요 없어요. 패턴이 유일한 열쇠입니다.</p></div>
-      <div class="step"><h3>문구 적어 두기</h3><p>단어 아홉 개, 또는 직접 만든 문장. 패턴을 잊었을 때 다시 들어갈 수 있게 해 줘요.</p></div>
-      <div class="step"><h3>파일 추가</h3><p>사진과 파일을 고르세요. 암호화된 뒤, 갤러리에 있는 원본은 직접 삭제하면 됩니다.</p></div>
+      <div class="step"><h3>패턴 그리기</h3><p>이메일도 전화번호도 필요 없어요. 패턴이 유일한 열쇠예요.</p></div>
+      <div class="step"><h3>복구 문구 적어 두기</h3><p>단어 9개, 또는 직접 정한 문장. 패턴을 잊었을 때 다시 들어갈 수 있게 해 줘요.</p></div>
+      <div class="step"><h3>파일 추가하기</h3><p>사진과 파일을 고르세요. 암호화된 뒤 갤러리에서 원본을 지우면 돼요.</p></div>
     </div>
   </div>
 </section>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">가이드</div>
-      <h2>사생활을 지키는 법을 알아보세요.</h2>
+      <div class="eyebrow">배우기</div>
+      <h2>사생활 지키는 법을 배워 보세요.</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">무료 도구</div>
+      <h2>파일을 절대 업로드하지 않는 개인정보 보호 도구.</h2>
+      <p class="lead" style="margin-top:16px">브라우저에서 바로 사진과 PDF를 압축, 변환, 보호, 정리하세요.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>이미지 압축</h3><p>양식과 이메일에 맞게 원하는 KB 크기로.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>여권 사진 만들기</h3><p>35×45 mm, 2×2 in, 4×6 인화 시트.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>사진 위치 정보 삭제</h3><p>공유하기 전에 숨은 GPS 정보를 지우세요.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>PDF 합치기</h3><p>여러 PDF를 하나의 파일로.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>PDF 보호</h3><p>AES-256 비밀번호를 추가하세요.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPG를 PDF로</h3><p>사진과 스캔본을 PDF로 바꾸세요.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">모든 무료 도구 보기</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>질문과 답변.</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">개인정보</h2>
+    <details><summary>Sealcloak이 제 사진을 어딘가에 업로드하나요?</summary><p>아니요. 앱에 인터넷 권한이 없어서 아무것도 업로드할 수 없어요. 파일은 암호화되어 휴대폰에 그대로 있어요.</p></details>
+    <details><summary>계정이 필요한가요?</summary><p>아니요. 이메일도, 전화번호도, 로그인도 없어요. 패턴이 유일한 열쇠예요.</p></details>
+    <details><summary>제 파일을 볼 수 있나요?</summary><p>아니요. 저희는 서버도 없고 파일이나 키의 사본도 없어요. 모든 건 휴대폰 안에서 암호화돼요.</p></details>
+    <details><summary>사진이 갤러리에 남아 있나요?</summary><p>사진을 추가하면 금고에 암호화된 사본이 만들어져요. 원본은 갤러리에서 직접 지울 때까지 남아 있어서, 먼저 금고 사본을 확인할 수 있어요.</p></details>
+
+    <h2 class="mono dim faq-group">들어가기</h2>
+    <details><summary>패턴을 잊어버리면 어떻게 하나요?</summary><p>패턴 화면에서 “복구 문구 사용”을 누르고 설정할 때 저장한 문구를 입력하세요. 그다음 새 패턴을 그리면 돼요.</p></details>
+    <details><summary>패턴과 복구 문구를 모두 잃어버리면요?</summary><p>그러면 저희를 포함해 아무도 그 금고를 열 수 없어요. 뒷문은 없어요. 복구 문구를 종이에 적어 안전한 곳에 보관하세요.</p></details>
+    <details><summary>지문을 사용할 수 있나요?</summary><p>네. 설정에서 지문 잠금 해제를 켜세요. 패턴도 계속 사용할 수 있어요.</p></details>
+    <details><summary>Coerce는 무엇인가요?</summary><p>자체 패턴이 있는, 무해해 보이는 두 번째 금고예요. 누군가 앱 잠금 해제를 강요하면 그 패턴을 대신 그리세요.</p><p>열릴 때 다른 금고를 지우게 할 수도 있지만, 기본으로 꺼져 있고 켜려면 PERMIT을 입력해야 해요.</p></details>
+
+    <h2 class="mono dim faq-group">백업 & 휴대폰</h2>
+    <details><summary>새 휴대폰으로 금고를 옮기려면 어떻게 하나요?</summary><p>이전 휴대폰에서 백업을 내보내고, 파일을 새 휴대폰으로 복사한 뒤, Sealcloak을 설치하고 그 금고의 복구 문구로 가져오세요.</p></details>
+    <details><summary>앱을 삭제하면 어떻게 되나요?</summary><p>앱의 금고가 휴대폰에서 삭제돼요. 이전에 내보낸 백업 파일은 남아 있어서 다시 가져올 수 있어요.</p></details>
+    <details><summary>백업은 암호화되나요?</summary><p>네. 백업 파일은 그 금고의 복구 문구 없이는 쓸모가 없어요.</p></details>
+    <details><summary>iPhone에서도 Sealcloak을 쓸 수 있나요?</summary><p>아직은 아니에요. Sealcloak은 Android 앱이에요.</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>Pro는 무엇을 더해 주나요?</summary><p>무제한 금고와 파일, 그리고 원하는 아이콘과 이름으로 앱을 다른 앱처럼 위장하는 기능이요.</p></details>
+    <details><summary>결제를 멈추면 파일이 사라지나요?</summary><p>아니요. 모든 게 그대로 남고 계속 작동해요. 무료 한도를 넘어 더 추가할 수만 없을 뿐이에요.</p></details>
     </div>
   </div>
 </section>
@@ -114,7 +216,7 @@
   <div class="panel-inner wrap">
     <div class="eyebrow">무료로 시작</div>
     <h2 style="margin-top:16px">누가 보기 전에 잠그세요.</h2>
-    <p class="lead" style="margin-top:16px">금고 세 개와 사진 100장은 무료. Pro로 제한 없이 쓰세요.</p>
+    <p class="lead" style="margin-top:16px">금고 3개와 사진 100장까지 무료. 무제한은 Pro로.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Google Play에서 받기</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">작동 방식</a>

@@ -2,23 +2,74 @@
   "title": "Sealcloak: Foto-Tresor, um Fotos auf Android zu verstecken",
   "description": "Verstecke Fotos, Videos und Dateien auf Android in einem verschlüsselten Tresor, den nur dein Muster öffnet. Kein Konto, keine Cloud, keine Internetberechtigung.",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Lädt Sealcloak meine Fotos irgendwohin hoch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Die App hat keine Internetberechtigung und kann deshalb nichts hochladen. Deine Dateien sind verschlüsselt und bleiben auf deinem Handy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was, wenn ich mein Muster vergesse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was, wenn ich Muster und Wiederherstellungsphrase verliere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dann kann niemand diesen Tresor öffnen, auch wir nicht. Es gibt keine Hintertür. Bewahre deine Phrase auf Papier an einem sicheren Ort auf."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie ziehe ich meinen Tresor auf ein neues Handy um?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es Sealcloak für das iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Noch nicht. Sealcloak ist eine Android-App."
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
     <div class="eyebrow">Privater Tresor für Android</div>
-    <h1>Sperr die Fotos weg, <br>die sonst niemand sehen soll.</h1>
+    <h1>Schließ die Fotos weg, <br>die sonst niemand sehen soll.</h1>
     <p class="lead">Sealcloak verschlüsselt deine Fotos, Videos und Dateien auf deinem Handy. Kein Konto, keine Cloud, und die App kann nicht einmal ins Internet.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Bei Google Play holen</a>
-      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">So funktioniert's</a>
+      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">So funktioniert es</a>
     </div>
     <div class="trust"><span>Kostenlos starten</span><span>Kein Konto</span><span>Keine Internetberechtigung</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -26,7 +77,7 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
-      <div class="eyebrow">Was es macht</div>
+      <div class="eyebrow">Was sie macht</div>
       <h2>Ein Tresor.<br>Alles Private bleibt darin.</h2>
     </div>
     <div class="tree reveal">
@@ -36,9 +87,9 @@
       </svg>
       <div class="tree-tags"><span class="tag">Verstecken</span><span class="tag">Schützen</span><span class="tag">Wiederherstellen</span></div>
       <div class="cards">
-        <div class="card"><h3>Dateien verstecken</h3><p>Fotos, Videos, Dokumente, Audio, Notizen und Scans landen verschlüsselt im Tresor. Danach löschst du die Originale aus deiner Galerie.</p></div>
-        <div class="card"><h3>Schützen</h3><p>Jede Datei wird auf deinem Handy verschlüsselt. Muster, Fingerabdruck und Eindringlingsfotos bewachen die Tür.</p></div>
-        <div class="card"><h3>Nie verlieren</h3><p>Eine Wiederherstellungsphrase und verschlüsselte Backups holen alles zurück, auch auf einem neuen Handy.</p></div>
+        <div class="card"><h3>Verstecke deine Dateien</h3><p>Fotos, Videos, Dokumente, Audio, Notizen und Scans kommen verschlüsselt in den Tresor. Danach löschst du die Originale aus der Galerie.</p></div>
+        <div class="card"><h3>Schütze sie</h3><p>Jede Datei wird auf deinem Handy verschlüsselt. Muster, Fingerabdruck und Eindringlingsfotos bewachen die Tür.</p></div>
+        <div class="card"><h3>Verlier sie nie</h3><p>Eine Wiederherstellungsphrase und verschlüsselte Sicherungen holen alles zurück, auch auf einem neuen Handy.</p></div>
       </div>
     </div>
   </div>
@@ -50,7 +101,7 @@
       <div>
         <div class="eyebrow">Offline von Grund auf</div>
         <h2 style="margin-top:16px">Deine Dateien verlassen nie dein Handy.</h2>
-        <p class="lead" style="margin-top:16px">Die meisten Tresor-Apps wollen ein Konto und synchronisieren mit ihrer Cloud. Sealcloak hat weder Konto noch Cloud noch Internetberechtigung. Es gibt also keinen Server, den man hacken könnte, und nichts, was durchsickern kann.</p>
+        <p class="lead" style="margin-top:16px">Die meisten Tresor-Apps wollen ein Konto und synchronisieren mit ihrer Cloud. Sealcloak hat kein Konto, keine Cloud und überhaupt keine Internetberechtigung. Es gibt also keinen Server zum Hacken und nichts, was durchsickern kann.</p>
         <ul class="checks">
           <li>Mit AES-256 verschlüsselt, bevor irgendetwas gespeichert wird</li>
           <li>Dein Muster ist der Schlüssel. Wir sehen es nie und können es nicht zurücksetzen.</li>
@@ -75,25 +126,25 @@
     <div class="cards reveal">
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Mustersperre</h3><p>Ein 5×5-Raster bietet weit mehr mögliche Muster als das übliche 3×3.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Getrennte Tresore</h3><p>Bis zu drei Tresore kostenlos, jeder mit eigenem Muster. Ein Muster verrät nie einen anderen Tresor.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Als andere App tarnen <span class="pro">PRO</span></h3><p>Gib Sealcloak ein beliebiges Symbol und einen Namen, damit es auf deinem Startbildschirm wie eine normale App aussieht.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Als andere App tarnen <span class="pro">PRO</span></h3><p>Gib Sealcloak ein beliebiges Symbol und einen beliebigen Namen, damit es auf deinem Startbildschirm wie eine gewöhnliche App aussieht.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Ein harmloser zweiter Tresor mit eigenem Muster, für den Fall, dass dich jemand zum Entsperren zwingt.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Eindringlingsfotos</h3><p>Ab dem dritten falschen Muster in Folge fotografiert die Frontkamera unbemerkt jeden Versuch, damit du ihn später siehst.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Verschlüsselte Backups</h3><p>Sichere von Hand oder wöchentlich oder monatlich nach Zeitplan, in einen Ordner deiner Wahl.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Eindringlingsfotos</h3><p>Ab dem dritten falschen Muster in Folge fotografiert die Frontkamera still jeden Versuch, damit du ihn später sehen kannst.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Verschlüsselte Sicherungen</h3><p>Sichere von Hand oder wöchentlich oder monatlich nach Zeitplan, in einen Ordner deiner Wahl.</p></div>
     </div>
-    <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Alle Funktionen</a></div>
+    <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Alle Funktionen ansehen</a></div>
   </div>
 </section>
 
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">So funktioniert's</div>
+      <div class="eyebrow">So funktioniert es</div>
       <h2>In einer Minute eingerichtet.</h2>
     </div>
     <div class="steps reveal">
-      <div class="step"><h3>Muster zeichnen</h3><p>Keine E-Mail, keine Telefonnummer. Dein Muster ist der einzige Schlüssel.</p></div>
-      <div class="step"><h3>Phrase aufschreiben</h3><p>Neun Wörter oder ein eigener Satz. Damit kommst du wieder rein, wenn du das Muster vergisst.</p></div>
-      <div class="step"><h3>Dateien hinzufügen</h3><p>Wähle Fotos und Dateien aus. Sie werden verschlüsselt, und du löschst die Originale aus deiner Galerie.</p></div>
+      <div class="step"><h3>Zeichne ein Muster</h3><p>Keine E-Mail, keine Telefonnummer. Dein Muster ist der einzige Schlüssel.</p></div>
+      <div class="step"><h3>Schreib deine Phrase auf</h3><p>Neun Wörter oder ein eigener Satz. Damit kommst du wieder hinein, wenn du das Muster vergisst.</p></div>
+      <div class="step"><h3>Füge deine Dateien hinzu</h3><p>Wähl Fotos und Dateien aus. Sie werden verschlüsselt, und du löschst die Originale aus deiner Galerie.</p></div>
     </div>
   </div>
 </section>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">Ratgeber</div>
+      <div class="eyebrow">Wissen</div>
       <h2>Lerne, Privates privat zu halten.</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Kostenlose Tools</div>
+      <h2>Datenschutz-Tools, die deine Dateien nie hochladen.</h2>
+      <p class="lead" style="margin-top:16px">Komprimiere, konvertiere, schütze und bereinige Fotos und PDFs direkt im Browser.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>Bild komprimieren</h3><p>Jede Größe in KB, für Formulare und E-Mails.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>Passfoto erstellen</h3><p>35×45 mm, 2×2 in und ein 4×6-Druckbogen.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>Fotostandort entfernen</h3><p>Entferne verstecktes GPS, bevor du teilst.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>PDF zusammenfügen</h3><p>Mehrere PDFs zu einer Datei verbinden.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>PDF schützen</h3><p>Ein AES-256-Passwort hinzufügen.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPG in PDF</h3><p>Fotos und Scans in ein PDF umwandeln.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">Alle kostenlosen Tools ansehen</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Häufige Fragen</div>
+      <h2>Fragen, beantwortet.</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">Datenschutz</h2>
+    <details><summary>Lädt Sealcloak meine Fotos irgendwohin hoch?</summary><p>Nein. Die App hat keine Internetberechtigung und kann deshalb nichts hochladen. Deine Dateien sind verschlüsselt und bleiben auf deinem Handy.</p></details>
+    <details><summary>Brauche ich ein Konto?</summary><p>Nein. Keine E-Mail, keine Telefonnummer, keine Anmeldung. Dein Muster ist der einzige Schlüssel.</p></details>
+    <details><summary>Könnt ihr meine Dateien sehen?</summary><p>Nein. Wir haben keine Server und keine Kopie deiner Dateien oder Schlüssel. Alles wird auf deinem Handy verschlüsselt.</p></details>
+    <details><summary>Bleiben die Fotos in meiner Galerie?</summary><p>Beim Hinzufügen entsteht eine verschlüsselte Kopie im Tresor. Das Original bleibt in deiner Galerie, bis du es dort löschst, sodass du die Kopie im Tresor erst prüfen kannst.</p></details>
+
+    <h2 class="mono dim faq-group">Hineinkommen</h2>
+    <details><summary>Was, wenn ich mein Muster vergesse?</summary><p>Tipp auf dem Musterbildschirm auf „Wiederherstellungsphrase verwenden“ und gib die Phrase ein, die du bei der Einrichtung gespeichert hast. Dann zeichnest du ein neues Muster.</p></details>
+    <details><summary>Was, wenn ich Muster und Wiederherstellungsphrase verliere?</summary><p>Dann kann niemand diesen Tresor öffnen, auch wir nicht. Es gibt keine Hintertür. Bewahre deine Phrase auf Papier an einem sicheren Ort auf.</p></details>
+    <details><summary>Kann ich meinen Fingerabdruck nutzen?</summary><p>Ja. Schalte die Entsperrung per Fingerabdruck in den Einstellungen ein. Dein Muster funktioniert weiterhin.</p></details>
+    <details><summary>Was ist Coerce?</summary><p>Ein zweiter, harmlos wirkender Tresor mit eigenem Muster. Wenn dich jemand zwingt, die App zu entsperren, zeichnest du stattdessen dieses Muster.</p><p>Er kann beim Öffnen auch deine anderen Tresore löschen, aber das ist standardmäßig aus und erfordert, dass du PERMIT eintippst.</p></details>
+
+    <h2 class="mono dim faq-group">Sicherungen & Handys</h2>
+    <details><summary>Wie ziehe ich meinen Tresor auf ein neues Handy um?</summary><p>Exportiere auf dem alten Handy eine Sicherung, kopiere die Datei aufs neue Handy, installiere Sealcloak und importiere sie mit der Wiederherstellungsphrase dieses Tresors.</p></details>
+    <details><summary>Was passiert, wenn ich die App deinstalliere?</summary><p>Ihre Tresore werden vom Handy gelöscht. Sicherungsdateien, die du vorher exportiert hast, bleiben erhalten und lassen sich wieder importieren.</p></details>
+    <details><summary>Sind Sicherungen verschlüsselt?</summary><p>Ja. Eine Sicherungsdatei ist ohne die Wiederherstellungsphrase dieses Tresors nutzlos.</p></details>
+    <details><summary>Gibt es Sealcloak für das iPhone?</summary><p>Noch nicht. Sealcloak ist eine Android-App.</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>Was bringt Pro?</summary><p>Unbegrenzte Tresore und Dateien, dazu die Tarnung der App als andere App mit eigenem Symbol und Namen.</p></details>
+    <details><summary>Verliere ich Dateien, wenn ich nicht mehr zahle?</summary><p>Nein. Alles bleibt und funktioniert weiter. Du kannst nur nichts mehr über die kostenlosen Grenzen hinaus hinzufügen.</p></details>
     </div>
   </div>
 </section>
@@ -113,11 +215,11 @@
   <div class="bars" aria-hidden="true"></div>
   <div class="panel-inner wrap">
     <div class="eyebrow">Kostenlos starten</div>
-    <h2 style="margin-top:16px">Sperr es ab, bevor jemand hinschaut.</h2>
-    <p class="lead" style="margin-top:16px">Drei Tresore und 100 Fotos kostenlos. Mit Pro ohne Limits.</p>
+    <h2 style="margin-top:16px">Schließ es weg, bevor jemand hinschaut.</h2>
+    <p class="lead" style="margin-top:16px">Drei Tresore und 100 Fotos kostenlos. Mit Pro unbegrenzt.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Bei Google Play holen</a>
-      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">So funktioniert's</a>
+      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">So funktioniert es</a>
     </div>
   </div>
 </section>

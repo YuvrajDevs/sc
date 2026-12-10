@@ -2,23 +2,74 @@
   "title": "Sealcloak: تطبيق لإخفاء الصور والفيديوهات على Android",
   "description": "أخفِ الصور والفيديوهات والملفات على Android في خزنة مشفّرة لا يفتحها إلا نمطك. بلا حساب، بلا سحابة، بلا إذن إنترنت.",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل يرفع Sealcloak صوري إلى أي مكان؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. لا يملك التطبيق إذن الإنترنت، فلا يستطيع رفع أي شيء. ملفاتك مشفّرة وتبقى على هاتفك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا لو نسيت نمطي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا لو فقدت نمطي وعبارة الاسترداد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "عندها لا يستطيع أحد فتح تلك الخزنة، ولا نحن. لا يوجد باب خلفي. احتفظ بعبارتك على ورقة في مكان آمن."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أنقل خزنتي إلى هاتف جديد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل Sealcloak متاح على iPhone؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ليس بعد. Sealcloak تطبيق لنظام Android."
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
-    <div class="eyebrow">خزنة خاصة لـ Android</div>
+    <div class="eyebrow">خزنة خاصة لأجهزة Android</div>
     <h1>اقفل على الصور <br>التي لا يجب أن يراها أحد غيرك.</h1>
-    <p class="lead">يشفّر Sealcloak صورك ومقاطع الفيديو وملفاتك على هاتفك. بلا حساب، بلا سحابة، والتطبيق لا يستطيع حتى الوصول إلى الإنترنت.</p>
+    <p class="lead">يشفّر Sealcloak صورك وفيديوهاتك وملفاتك على هاتفك. بلا حساب، بلا سحابة، والتطبيق لا يستطيع حتى الاتصال بالإنترنت.</p>
     <div class="cta-row">
-      <a class="btn btn-primary btn-lg" href="{{play}}">حمّله من Google Play</a>
+      <a class="btn btn-primary btn-lg" href="{{play}}">نزّله من Google Play</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">شاهد طريقة العمل</a>
     </div>
     <div class="trust"><span>مجاني للبدء</span><span>بلا حساب</span><span>بلا إذن إنترنت</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -27,7 +78,7 @@
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">ماذا يفعل</div>
-      <h2>خزنة واحدة.<br>كل ما هو خاص يبقى داخلها.</h2>
+      <h2>خزنة واحدة.<br>كل ما هو خاص يبقى فيها.</h2>
     </div>
     <div class="tree reveal">
       <div class="tree-root"><img src="{{root}}assets/img/logo-512.png" alt=""></div>
@@ -36,8 +87,8 @@
       </svg>
       <div class="tree-tags"><span class="tag">إخفاء</span><span class="tag">حماية</span><span class="tag">استعادة</span></div>
       <div class="cards">
-        <div class="card"><h3>أخفِ ملفاتك</h3><p>الصور والفيديوهات والمستندات والصوتيات والملاحظات والمستندات الممسوحة تدخل الخزنة مشفّرة. ثم احذف النسخ الأصلية من معرض الصور.</p></div>
-        <div class="card"><h3>احمِها</h3><p>يُشفَّر كل ملف على هاتفك. النمط والبصمة وصور المتطفلين تحرس الباب.</p></div>
+        <div class="card"><h3>أخفِ ملفاتك</h3><p>الصور والفيديوهات والمستندات والمقاطع الصوتية والملاحظات والمستندات الممسوحة تدخل الخزنة مشفّرة. ثم احذف الأصول من المعرض.</p></div>
+        <div class="card"><h3>احمِها</h3><p>كل ملف يُشفَّر على هاتفك. النمط والبصمة وصور المتطفلين تحرس الباب.</p></div>
         <div class="card"><h3>لا تفقدها أبدًا</h3><p>عبارة الاسترداد والنسخ الاحتياطية المشفّرة تعيد كل شيء، حتى على هاتف جديد.</p></div>
       </div>
     </div>
@@ -48,12 +99,12 @@
   <div class="panel-inner wrap">
     <div class="split reveal">
       <div>
-        <div class="eyebrow">دون اتصال منذ التصميم</div>
+        <div class="eyebrow">بدون اتصال من الأساس</div>
         <h2 style="margin-top:16px">ملفاتك لا تغادر هاتفك أبدًا.</h2>
-        <p class="lead" style="margin-top:16px">معظم تطبيقات الخزنة تطلب حسابًا وتزامن مع سحابتها. أما Sealcloak فليس فيه حساب ولا سحابة ولا إذن إنترنت أصلًا، فلا يوجد خادم يمكن اختراقه، ولا شيء يمكن أن يتسرّب.</p>
+        <p class="lead" style="margin-top:16px">معظم تطبيقات الخزنة تطلب حسابًا وتزامن مع سحابتها. أما Sealcloak فلا حساب له ولا سحابة ولا إذن إنترنت على الإطلاق، فلا يوجد خادم يمكن اختراقه ولا شيء يمكن أن يتسرّب.</p>
         <ul class="checks">
           <li>مشفّر بـ AES-256 قبل حفظ أي شيء</li>
-          <li>نمطك هو المفتاح. لا نراه أبدًا ولا يمكننا إعادة تعيينه.</li>
+          <li>نمطك هو المفتاح. لا نراه أبدًا ولا نستطيع إعادة تعيينه.</li>
           <li>لقطات الشاشة وتسجيل الشاشة محظورة داخل التطبيق</li>
         </ul>
       </div>
@@ -74,13 +125,13 @@
     </div>
     <div class="cards reveal">
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>قفل بالنمط</h3><p>شبكة 5×5 تتيح أنماطًا ممكنة أكثر بكثير من شبكة 3×3 المعتادة.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>خزائن منفصلة</h3><p>حتى ثلاث خزائن مجانًا، لكل منها نمطها الخاص. نمط واحد لا يكشف خزنة أخرى أبدًا.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>تنكّر في هيئة تطبيق آخر <span class="pro">PRO</span></h3><p>امنح Sealcloak أي أيقونة واسم، ليبدو كتطبيق عادي على شاشتك الرئيسية.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>خزنة ثانية غير ضارة بنمط خاص بها، لحين يجبرك أحدهم على فتح القفل.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>خزائن منفصلة</h3><p>حتى ثلاث خزائن مجانًا، لكل منها نمطها الخاص. لا يكشف نمط واحد خزنة أخرى أبدًا.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>التنكّر كتطبيق آخر <span class="pro">PRO</span></h3><p>امنح Sealcloak أي أيقونة واسم، ليبدو كتطبيق عادي على شاشتك الرئيسية.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>خزنة ثانية غير مؤذية لها نمطها الخاص، لحين يجبرك أحدهم على فتح القفل.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>صور المتطفلين</h3><p>ابتداءً من النمط الخاطئ الثالث على التوالي، تلتقط الكاميرا الأمامية بهدوء صورة لكل محاولة لتراها لاحقًا.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>نسخ احتياطية مشفّرة</h3><p>انسخ احتياطيًا يدويًا أو وفق جدول أسبوعي أو شهري، إلى أي مجلد تختاره.</p></div>
     </div>
-    <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">كل الميزات</a></div>
+    <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">عرض كل الميزات</a></div>
   </div>
 </section>
 
@@ -91,9 +142,9 @@
       <h2>جاهز في دقيقة.</h2>
     </div>
     <div class="steps reveal">
-      <div class="step"><h3>ارسم نمطًا</h3><p>بلا بريد إلكتروني ولا رقم هاتف. نمطك هو المفتاح الوحيد.</p></div>
-      <div class="step"><h3>دوّن عبارتك</h3><p>تسع كلمات، أو جملة من تأليفك. تعيدك إلى الداخل إذا نسيت النمط.</p></div>
-      <div class="step"><h3>أضف ملفاتك</h3><p>اختر الصور والملفات. تُشفَّر، ثم تحذف أنت النسخ الأصلية من معرض الصور.</p></div>
+      <div class="step"><h3>ارسم نمطًا</h3><p>بلا بريد إلكتروني، بلا رقم هاتف. نمطك هو المفتاح الوحيد.</p></div>
+      <div class="step"><h3>اكتب عبارتك</h3><p>تسع كلمات، أو جملة من اختيارك. تعيدك إلى الداخل إذا نسيت النمط.</p></div>
+      <div class="step"><h3>أضف ملفاتك</h3><p>اختر الصور والملفات. تُشفَّر، ثم تحذف الأصول من المعرض.</p></div>
     </div>
   </div>
 </section>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">أدلة</div>
+      <div class="eyebrow">تعلّم</div>
       <h2>تعلّم كيف تحافظ على خصوصيتك.</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">أدوات مجانية</div>
+      <h2>أدوات خصوصية لا ترفع ملفاتك أبدًا.</h2>
+      <p class="lead" style="margin-top:16px">اضغط الصور وملفات PDF وحوّلها واحمِها ونظّفها داخل متصفحك مباشرة.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>ضغط الصور</h3><p>أي حجم بالكيلوبايت KB، للنماذج والبريد.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>صانع صور جواز السفر</h3><p>35×45 مم، 2×2 بوصة وورقة طباعة 4×6.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>إزالة موقع الصورة</h3><p>احذف بيانات GPS المخفية قبل المشاركة.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>دمج PDF</h3><p>اجمع عدة ملفات PDF في ملف واحد.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>حماية PDF</h3><p>أضف كلمة مرور AES-256.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>تحويل JPG إلى PDF</h3><p>حوّل الصور والمستندات الممسوحة إلى PDF.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">عرض كل الأدوات المجانية</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">الأسئلة الشائعة</div>
+      <h2>أسئلة وأجوبتها.</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">الخصوصية</h2>
+    <details><summary>هل يرفع Sealcloak صوري إلى أي مكان؟</summary><p>لا. لا يملك التطبيق إذن الإنترنت، فلا يستطيع رفع أي شيء. ملفاتك مشفّرة وتبقى على هاتفك.</p></details>
+    <details><summary>هل أحتاج إلى حساب؟</summary><p>لا. بلا بريد إلكتروني، بلا رقم هاتف، بلا تسجيل دخول. نمطك هو المفتاح الوحيد.</p></details>
+    <details><summary>هل يمكنكم رؤية ملفاتي؟</summary><p>لا. ليست لدينا خوادم ولا نسخة من ملفاتك أو مفاتيحك. كل شيء يُشفَّر على هاتفك.</p></details>
+    <details><summary>هل تبقى الصور في معرضي؟</summary><p>إضافة صورة تنشئ نسخة مشفّرة في الخزنة. يبقى الأصل في معرضك حتى تحذفه من هناك، لتتمكن من التحقق من نسخة الخزنة أولًا.</p></details>
+
+    <h2 class="mono dim faq-group">الدخول</h2>
+    <details><summary>ماذا لو نسيت نمطي؟</summary><p>اضغط على “استخدام عبارة الاسترداد” في شاشة النمط واكتب العبارة التي حفظتها عند الإعداد. ثم ارسم نمطًا جديدًا.</p></details>
+    <details><summary>ماذا لو فقدت نمطي وعبارة الاسترداد؟</summary><p>عندها لا يستطيع أحد فتح تلك الخزنة، ولا نحن. لا يوجد باب خلفي. احتفظ بعبارتك على ورقة في مكان آمن.</p></details>
+    <details><summary>هل يمكنني استخدام بصمتي؟</summary><p>نعم. فعّل فتح القفل بالبصمة من الإعدادات. ويبقى نمطك يعمل أيضًا.</p></details>
+    <details><summary>ما هو Coerce؟</summary><p>خزنة ثانية تبدو غير مؤذية ولها نمطها الخاص. إذا أجبرك أحدهم على فتح التطبيق، ارسم هذا النمط بدلًا من نمطك.</p><p>ويمكنها أيضًا مسح خزائنك الأخرى عند فتحها، لكن هذا مُعطّل افتراضيًا ويتطلب منك كتابة PERMIT.</p></details>
+
+    <h2 class="mono dim faq-group">النسخ الاحتياطي والهواتف</h2>
+    <details><summary>كيف أنقل خزنتي إلى هاتف جديد؟</summary><p>صدّر نسخة احتياطية على الهاتف القديم، وانسخ الملف إلى الهاتف الجديد، وثبّت Sealcloak واستوردها بعبارة الاسترداد الخاصة بتلك الخزنة.</p></details>
+    <details><summary>ماذا يحدث إذا أزلت التطبيق؟</summary><p>تُحذف خزائنه من الهاتف. أما ملفات النسخ الاحتياطي التي صدّرتها من قبل فتبقى ويمكن استيرادها مجددًا.</p></details>
+    <details><summary>هل النسخ الاحتياطية مشفّرة؟</summary><p>نعم. ملف النسخة الاحتياطية بلا فائدة دون عبارة الاسترداد الخاصة بتلك الخزنة.</p></details>
+    <details><summary>هل Sealcloak متاح على iPhone؟</summary><p>ليس بعد. Sealcloak تطبيق لنظام Android.</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>ماذا تضيف نسخة Pro؟</summary><p>خزائن وملفات بلا حدود، إضافة إلى تمويه التطبيق كتطبيق آخر بأيقونتك واسمك.</p></details>
+    <details><summary>هل أفقد ملفاتي إذا توقفت عن الدفع؟</summary><p>لا. يبقى كل شيء ويستمر في العمل. فقط لا يمكنك إضافة المزيد بعد الحدود المجانية.</p></details>
     </div>
   </div>
 </section>
@@ -113,10 +215,10 @@
   <div class="bars" aria-hidden="true"></div>
   <div class="panel-inner wrap">
     <div class="eyebrow">مجاني للبدء</div>
-    <h2 style="margin-top:16px">اقفلها قبل أن ينظر أحد.</h2>
-    <p class="lead" style="margin-top:16px">ثلاث خزائن و100 صورة مجانًا. اشترك في Pro بلا حدود.</p>
+    <h2 style="margin-top:16px">اقفل عليها قبل أن ينظر أحد.</h2>
+    <p class="lead" style="margin-top:16px">ثلاث خزائن و100 صورة مجانًا. انتقل إلى Pro بلا حدود.</p>
     <div class="cta-row">
-      <a class="btn btn-primary btn-lg" href="{{play}}">حمّله من Google Play</a>
+      <a class="btn btn-primary btn-lg" href="{{play}}">نزّله من Google Play</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">طريقة العمل</a>
     </div>
   </div>

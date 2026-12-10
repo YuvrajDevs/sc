@@ -2,23 +2,74 @@
   "title": "Sealcloak：Androidで写真・動画を隠す金庫アプリ",
   "description": "Androidの写真・動画・ファイルを、あなたのパターンでしか開かない暗号化された金庫に隠せます。アカウント不要、クラウドなし、インターネット権限なし。",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sealcloakは写真をどこかにアップロードしますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。アプリにインターネット権限がないので、何もアップロードできません。ファイルは暗号化され、スマホの中に残ります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "パターンを忘れたら？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "パターンと復元フレーズの両方をなくしたら？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "その金庫は私たちを含め誰にも開けられません。裏口はありません。フレーズは紙に書いて安全な場所に保管してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "金庫を新しいスマホに移すには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SealcloakはiPhoneで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "まだ使えません。SealcloakはAndroidアプリです。"
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
-    <div class="eyebrow">Android向けのプライベート金庫</div>
-    <h1>誰にも見せたくない写真を、<br>鍵をかけてしまっておこう。</h1>
-    <p class="lead">Sealcloakは写真・動画・ファイルをスマホの中で暗号化します。アカウントもクラウドも不要で、アプリはインターネットに接続することさえできません。</p>
+    <div class="eyebrow">Androidのためのプライベート金庫</div>
+    <h1>誰にも見られたくない写真を、 <br>しっかり鍵をかけてしまっておこう。</h1>
+    <p class="lead">Sealcloakは、写真・動画・ファイルをスマホの中で暗号化します。アカウントもクラウドもなく、アプリはインターネットにすら接続できません。</p>
     <div class="cta-row">
-      <a class="btn btn-primary btn-lg" href="{{play}}">Google Playで入手</a>
-      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">使い方を見る</a>
+      <a class="btn btn-primary btn-lg" href="{{play}}">Google Playで手に入れよう</a>
+      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">しくみを見る</a>
     </div>
     <div class="trust"><span>無料で始められる</span><span>アカウント不要</span><span>インターネット権限なし</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -36,9 +87,9 @@
       </svg>
       <div class="tree-tags"><span class="tag">隠す</span><span class="tag">守る</span><span class="tag">取り戻す</span></div>
       <div class="cards">
-        <div class="card"><h3>ファイルを隠す</h3><p>写真、動画、書類、音声、メモ、スキャンが暗号化されて金庫に入ります。そのあとギャラリーから元のファイルを削除しましょう。</p></div>
-        <div class="card"><h3>しっかり守る</h3><p>すべてのファイルはスマホの中で暗号化されます。パターン、指紋、侵入者の写真が入口を見張ります。</p></div>
-        <div class="card"><h3>なくさない</h3><p>リカバリーフレーズと暗号化バックアップで、新しいスマホでもすべてを取り戻せます。</p></div>
+        <div class="card"><h3>ファイルを隠す</h3><p>写真、動画、書類、音声、メモ、スキャンを暗号化して金庫へ。そのあとギャラリーから元のファイルを削除します。</p></div>
+        <div class="card"><h3>しっかり守る</h3><p>すべてのファイルはスマホの中で暗号化されます。パターン、指紋、侵入者の撮影が入り口を見張ります。</p></div>
+        <div class="card"><h3>なくさない</h3><p>復元フレーズと暗号化バックアップで、新しいスマホでもすべてを取り戻せます。</p></div>
       </div>
     </div>
   </div>
@@ -48,12 +99,12 @@
   <div class="panel-inner wrap">
     <div class="split reveal">
       <div>
-        <div class="eyebrow">設計からオフライン</div>
+        <div class="eyebrow">最初からオフライン</div>
         <h2 style="margin-top:16px">ファイルがスマホの外に出ることはありません。</h2>
-        <p class="lead" style="margin-top:16px">多くの金庫アプリはアカウントを求め、自社のクラウドに同期します。Sealcloakにはアカウントもクラウドもインターネット権限もないので、狙われるサーバーも、漏れるものもありません。</p>
+        <p class="lead" style="margin-top:16px">ほとんどの金庫アプリはアカウントを求め、自社のクラウドと同期します。Sealcloakにはアカウントもクラウドもインターネット権限もまったくないので、ハッキングされるサーバーも、漏れるものもありません。</p>
         <ul class="checks">
           <li>保存する前にAES-256で暗号化</li>
-          <li>パターンが鍵です。私たちには見えず、リセットもできません。</li>
+          <li>パターンが鍵です。私たちが見ることはなく、リセットもできません。</li>
           <li>アプリ内ではスクリーンショットと画面録画をブロック</li>
         </ul>
       </div>
@@ -70,14 +121,14 @@
   <div class="panel-inner wrap">
     <div class="section-head reveal">
       <div class="eyebrow">機能</div>
-      <h2>小さなアプリで、本格的な保護を。</h2>
+      <h2>小さなアプリ。本格的な保護。</h2>
     </div>
     <div class="cards reveal">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>パターンロック</h3><p>5×5のグリッドなら、よくある3×3よりはるかに多くのパターンが作れます。</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>別々の金庫</h3><p>金庫は無料で3つまで、それぞれ専用のパターン付き。あるパターンで別の金庫が見えることはありません。</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>別のアプリに偽装 <span class="pro">PRO</span></h3><p>Sealcloakに好きなアイコンと名前を付けて、ホーム画面でふつうのアプリに見せられます。</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>誰かにロック解除を強要されたときのための、専用パターンで開く無害な2つ目の金庫です。</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>侵入者の写真</h3><p>3回続けてパターンを間違えると、それ以降は試行ごとにインカメラがこっそり撮影し、あとで確認できます。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>パターンロック</h3><p>5×5のグリッドなら、一般的な3×3よりはるかに多くのパターンを作れます。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>独立した金庫</h3><p>無料で最大3つの金庫を、それぞれ別のパターンで。あるパターンから別の金庫がばれることはありません。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>別のアプリに偽装 <span class="pro">PRO</span></h3><p>Sealcloakに好きなアイコンと名前をつけて、ホーム画面でふつうのアプリのように見せられます。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>誰かにロック解除を強要されたときのための、独自パターンを持つ無害な2つ目の金庫。</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>侵入者の撮影</h3><p>3回連続でパターンを間違えると、それ以降は前面カメラが試行のたびにこっそり撮影し、あとで確認できます。</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>暗号化バックアップ</h3><p>手動で、または毎週・毎月のスケジュールで、好きなフォルダにバックアップできます。</p></div>
     </div>
     <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">すべての機能を見る</a></div>
@@ -87,13 +138,13 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">使い方</div>
+      <div class="eyebrow">しくみ</div>
       <h2>1分で準備完了。</h2>
     </div>
     <div class="steps reveal">
-      <div class="step"><h3>パターンを描く</h3><p>メールアドレスも電話番号も不要。パターンだけが鍵です。</p></div>
-      <div class="step"><h3>フレーズを書き留める</h3><p>9つの単語、または自分で考えた文。パターンを忘れても、これで戻れます。</p></div>
-      <div class="step"><h3>ファイルを追加</h3><p>写真やファイルを選ぶと暗号化されます。ギャラリーの元ファイルはご自身で削除してください。</p></div>
+      <div class="step"><h3>パターンを描く</h3><p>メールアドレスも電話番号も不要。パターンが唯一の鍵です。</p></div>
+      <div class="step"><h3>フレーズを書き留める</h3><p>9つの単語、または自分で決めた文。パターンを忘れても、これで中に戻れます。</p></div>
+      <div class="step"><h3>ファイルを追加する</h3><p>写真やファイルを選ぶと暗号化されます。あとはギャラリーから元のファイルを削除するだけ。</p></div>
     </div>
   </div>
 </section>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">ガイド</div>
-      <h2>プライバシーを守るコツ。</h2>
+      <div class="eyebrow">学ぶ</div>
+      <h2>プライバシーを守る方法を学ぼう。</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">無料ツール</div>
+      <h2>ファイルを一切アップロードしないプライバシーツール。</h2>
+      <p class="lead" style="margin-top:16px">写真やPDFの圧縮・変換・保護・クリーンアップをブラウザだけで。</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>画像を圧縮</h3><p>フォームやメール用に、好きなKBサイズに。</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>パスポート写真メーカー</h3><p>35×45 mm、2×2 inと4×6の印刷シート。</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>写真の位置情報を削除</h3><p>共有する前に隠れたGPS情報を消します。</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>PDFを結合</h3><p>複数のPDFを1つのファイルに。</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>PDFを保護</h3><p>AES-256のパスワードを追加。</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPGをPDFに</h3><p>写真やスキャンをPDFに変換。</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">無料ツールをすべて見る</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">よくある質問</div>
+      <h2>質問にお答えします。</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">プライバシー</h2>
+    <details><summary>Sealcloakは写真をどこかにアップロードしますか？</summary><p>いいえ。アプリにインターネット権限がないので、何もアップロードできません。ファイルは暗号化され、スマホの中に残ります。</p></details>
+    <details><summary>アカウントは必要ですか？</summary><p>いいえ。メールアドレスも電話番号もログインも不要です。パターンが唯一の鍵です。</p></details>
+    <details><summary>運営側にファイルは見えますか？</summary><p>いいえ。私たちにはサーバーがなく、ファイルや鍵のコピーも持っていません。すべてスマホの中で暗号化されます。</p></details>
+    <details><summary>写真はギャラリーに残りますか？</summary><p>写真を追加すると、金庫に暗号化されたコピーが作られます。元の写真はギャラリーで削除するまで残るので、先に金庫のコピーを確認できます。</p></details>
+
+    <h2 class="mono dim faq-group">中に入る</h2>
+    <details><summary>パターンを忘れたら？</summary><p>パターン画面で「復元フレーズを使う」をタップし、設定時に保存したフレーズを入力します。そのあと新しいパターンを描きます。</p></details>
+    <details><summary>パターンと復元フレーズの両方をなくしたら？</summary><p>その金庫は私たちを含め誰にも開けられません。裏口はありません。フレーズは紙に書いて安全な場所に保管してください。</p></details>
+    <details><summary>指紋は使えますか？</summary><p>はい。設定で指紋によるロック解除をオンにしてください。パターンも引き続き使えます。</p></details>
+    <details><summary>Coerceとは？</summary><p>独自のパターンを持つ、無害に見える2つ目の金庫です。誰かにアプリのロック解除を強要されたら、代わりにそのパターンを描きます。</p><p>開いたときにほかの金庫を消去させることもできますが、初期設定ではオフで、オンにするにはPERMITと入力する必要があります。</p></details>
+
+    <h2 class="mono dim faq-group">バックアップとスマホ</h2>
+    <details><summary>金庫を新しいスマホに移すには？</summary><p>古いスマホでバックアップを書き出し、ファイルを新しいスマホにコピーして、Sealcloakをインストールし、その金庫の復元フレーズで読み込みます。</p></details>
+    <details><summary>アプリをアンインストールするとどうなりますか？</summary><p>そのアプリの金庫はスマホから削除されます。以前に書き出したバックアップファイルは残り、再び読み込めます。</p></details>
+    <details><summary>バックアップは暗号化されていますか？</summary><p>はい。バックアップファイルは、その金庫の復元フレーズがなければ役に立ちません。</p></details>
+    <details><summary>SealcloakはiPhoneで使えますか？</summary><p>まだ使えません。SealcloakはAndroidアプリです。</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>Proで何が増えますか？</summary><p>金庫とファイルが無制限になり、好きなアイコンと名前でアプリを別のアプリに偽装できます。</p></details>
+    <details><summary>支払いをやめたらファイルは消えますか？</summary><p>いいえ。すべて残り、そのまま使えます。無料の上限を超えて追加できなくなるだけです。</p></details>
     </div>
   </div>
 </section>
@@ -113,11 +215,11 @@
   <div class="bars" aria-hidden="true"></div>
   <div class="panel-inner wrap">
     <div class="eyebrow">無料で始められる</div>
-    <h2 style="margin-top:16px">誰かに見られる前に、鍵を。</h2>
-    <p class="lead" style="margin-top:16px">金庫3つと写真100枚まで無料。Proなら無制限。</p>
+    <h2 style="margin-top:16px">誰かに見られる前に、鍵をかけよう。</h2>
+    <p class="lead" style="margin-top:16px">金庫3つと写真100枚まで無料。無制限ならProへ。</p>
     <div class="cta-row">
-      <a class="btn btn-primary btn-lg" href="{{play}}">Google Playで入手</a>
-      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">使い方</a>
+      <a class="btn btn-primary btn-lg" href="{{play}}">Google Playで手に入れよう</a>
+      <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">しくみ</a>
     </div>
   </div>
 </section>

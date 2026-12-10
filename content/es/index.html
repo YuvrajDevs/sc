@@ -2,7 +2,6 @@
   "title": "Sealcloak: bóveda para ocultar fotos y videos en Android",
   "description": "Oculta fotos, videos y archivos en Android dentro de una bóveda cifrada que solo abre tu patrón. Sin cuenta, sin nube, sin permiso de internet.",
   "nav": "home",
-  "sourceHash": "c1c27c3ebe11",
   "jsonLd": [
     {
       "@context": "https://schema.org",
@@ -10,7 +9,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "¿Sealcloak sube mis fotos a algún lado?",
+          "name": "¿Sealcloak sube mis fotos a algún sitio?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. La app no tiene permiso de internet, así que no puede subir nada. Tus archivos están cifrados y se quedan en tu teléfono."
@@ -18,15 +17,15 @@
         },
         {
           "@type": "Question",
-          "name": "¿Qué pasa si olvido mi patrón?",
+          "name": "¿Y si olvido mi patrón?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Toca Usar frase de recuperación en la pantalla del patrón y escribe la frase que guardaste al configurar la app. Luego dibuja un patrón nuevo."
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Qué pasa si pierdo mi patrón y mi frase de recuperación?",
+          "name": "¿Y si pierdo mi patrón y mi frase de recuperación?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Entonces nadie puede abrir esa bóveda, ni siquiera nosotros. No hay puerta trasera. Guarda tu frase en papel en un lugar seguro."
@@ -37,7 +36,7 @@
           "name": "¿Cómo paso mi bóveda a un teléfono nuevo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Exporta una copia de seguridad en el teléfono anterior, copia el archivo al teléfono nuevo, instala Sealcloak e impórtala con la frase de recuperación de esa bóveda."
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
           }
         },
         {
@@ -50,7 +49,8 @@
         }
       ]
     }
-  ]
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
@@ -69,7 +69,7 @@
       <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
         <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
       <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
-        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Cifrado ✓</text></g></svg></div></figure>
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -78,16 +78,16 @@
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">Qué hace</div>
-      <h2>Una bóveda.<br>Todo lo privado se queda dentro.</h2>
+      <h2>Una bóveda.<br>Todo lo privado se queda en ella.</h2>
     </div>
     <div class="tree reveal">
       <div class="tree-root"><img src="{{root}}assets/img/logo-512.png" alt=""></div>
       <svg class="lines" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
         <path d="M500 0 V40 C500 70 167 60 167 110"/><path d="M500 0 V110"/><path d="M500 40 C500 70 833 60 833 110"/>
       </svg>
-      <div class="tree-tags"><span class="tag">Ocultar</span><span class="tag">Proteger</span><span class="tag">Recuperar</span></div>
+      <div class="tree-tags"><span class="tag">Oculta</span><span class="tag">Protege</span><span class="tag">Recupera</span></div>
       <div class="cards">
-        <div class="card"><h3>Oculta tus archivos</h3><p>Fotos, videos, documentos, audios, notas y escaneos entran cifrados a la bóveda. Después borra los originales de tu galería.</p></div>
+        <div class="card"><h3>Oculta tus archivos</h3><p>Fotos, videos, documentos, audios, notas y escaneos entran cifrados en la bóveda. Después borras los originales de tu galería.</p></div>
         <div class="card"><h3>Protégelos</h3><p>Cada archivo se cifra en tu teléfono. El patrón, la huella y las fotos de intrusos vigilan la puerta.</p></div>
         <div class="card"><h3>Nunca los pierdas</h3><p>Una frase de recuperación y copias de seguridad cifradas lo recuperan todo, incluso en un teléfono nuevo.</p></div>
       </div>
@@ -105,7 +105,7 @@
         <ul class="checks">
           <li>Cifrado con AES-256 antes de guardar nada</li>
           <li>Tu patrón es la llave. Nunca lo vemos y no podemos restablecerlo.</li>
-          <li>Las capturas y la grabación de pantalla están bloqueadas dentro de la app</li>
+          <li>Las capturas y grabaciones de pantalla están bloqueadas dentro de la app</li>
         </ul>
       </div>
       <div class="visual" aria-hidden="true">
@@ -124,12 +124,12 @@
       <h2>App pequeña. Protección seria.</h2>
     </div>
     <div class="cards reveal">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Bloqueo con patrón</h3><p>Una cuadrícula de 5×5 ofrece muchísimos más patrones posibles que la típica de 3×3.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Bloqueo con patrón</h3><p>Una cuadrícula de 5×5 ofrece muchísimos más patrones posibles que la habitual de 3×3.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Bóvedas separadas</h3><p>Hasta tres bóvedas gratis, cada una con su propio patrón. Un patrón nunca revela otra bóveda.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Disfrázala de otra app <span class="pro">PRO</span></h3><p>Dale a Sealcloak cualquier icono y nombre para que parezca una app normal en tu pantalla de inicio.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Disfrázala de otra app <span class="pro">PRO</span></h3><p>Dale a Sealcloak cualquier icono y nombre, para que parezca una app común en tu pantalla de inicio.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Una segunda bóveda inofensiva con su propio patrón, para cuando alguien te obliga a desbloquear.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Fotos de intrusos</h3><p>A partir del tercer patrón incorrecto seguido, la cámara frontal fotografía en silencio cada intento para que lo veas después.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Copias de seguridad cifradas</h3><p>Haz copias a mano o con una programación semanal o mensual, en la carpeta que elijas.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Copias de seguridad cifradas</h3><p>Haz copias a mano o con un calendario semanal o mensual, en la carpeta que elijas.</p></div>
     </div>
     <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Ver todas las funciones</a></div>
   </div>
@@ -160,34 +160,53 @@
   </div>
 </section>
 
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Herramientas gratis</div>
+      <h2>Herramientas de privacidad que nunca suben tus archivos.</h2>
+      <p class="lead" style="margin-top:16px">Comprime, convierte, protege y limpia fotos y PDF directamente en tu navegador.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>Comprimir imagen</h3><p>Cualquier tamaño en KB, para formularios y correo.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>Foto para pasaporte</h3><p>35×45 mm, 2×2 in y una hoja de impresión de 4×6.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>Quitar ubicación de fotos</h3><p>Elimina el GPS oculto antes de compartir.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>Unir PDF</h3><p>Combina varios PDF en un solo archivo.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>Proteger PDF</h3><p>Añade una contraseña AES-256.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPG a PDF</h3><p>Convierte fotos y escaneos en un PDF.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">Ver todas las herramientas gratis</a></p>
+  </div>
+</section>
+
 <section class="panel" id="faq">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Preguntas frecuentes</div>
-      <h2>Tus preguntas, respondidas.</h2>
+      <h2>Preguntas, respondidas.</h2>
     </div>
     <div class="faq reveal">
     <h2 class="mono dim faq-group">Privacidad</h2>
-    <details><summary>¿Sealcloak sube mis fotos a algún lado?</summary><p>No. La app no tiene permiso de internet, así que no puede subir nada. Tus archivos están cifrados y se quedan en tu teléfono.</p></details>
-    <details><summary>¿Necesito una cuenta?</summary><p>No. Sin correo, sin número de teléfono, sin iniciar sesión. Tu patrón es la única llave.</p></details>
-    <details><summary>¿Ustedes pueden ver mis archivos?</summary><p>No. No tenemos servidores ni ninguna copia de tus archivos o llaves. Todo se cifra en tu teléfono.</p></details>
-    <details><summary>¿Las fotos se quedan en mi galería?</summary><p>Al añadir una foto se crea una copia cifrada en la bóveda. El original sigue en tu galería hasta que lo borres ahí, así puedes revisar primero la copia de la bóveda.</p></details>
+    <details><summary>¿Sealcloak sube mis fotos a algún sitio?</summary><p>No. La app no tiene permiso de internet, así que no puede subir nada. Tus archivos están cifrados y se quedan en tu teléfono.</p></details>
+    <details><summary>¿Necesito una cuenta?</summary><p>No. Sin correo, sin número de teléfono, sin inicio de sesión. Tu patrón es la única llave.</p></details>
+    <details><summary>¿Pueden ver mis archivos?</summary><p>No. No tenemos servidores ni copia de tus archivos o llaves. Todo se cifra en tu teléfono.</p></details>
+    <details><summary>¿Las fotos se quedan en mi galería?</summary><p>Al añadir una foto se crea una copia cifrada en la bóveda. El original sigue en tu galería hasta que lo borres allí, así puedes revisar antes la copia de la bóveda.</p></details>
 
     <h2 class="mono dim faq-group">Cómo entrar</h2>
-    <details><summary>¿Qué pasa si olvido mi patrón?</summary><p>Toca “Usar frase de recuperación” en la pantalla del patrón y escribe la frase que guardaste al configurar la app. Luego dibuja un patrón nuevo.</p></details>
-    <details><summary>¿Qué pasa si pierdo mi patrón y mi frase de recuperación?</summary><p>Entonces nadie puede abrir esa bóveda, ni siquiera nosotros. No hay puerta trasera. Guarda tu frase en papel en un lugar seguro.</p></details>
-    <details><summary>¿Puedo usar mi huella digital?</summary><p>Sí. Activa el desbloqueo con huella en Ajustes. Tu patrón también sigue funcionando.</p></details>
-    <details><summary>¿Qué es Coerce?</summary><p>Una segunda bóveda de apariencia inofensiva con su propio patrón. Si alguien te obliga a desbloquear la app, dibuja ese patrón.</p><p>También puede borrar tus otras bóvedas al abrirse, pero eso viene desactivado y necesitas escribir PERMIT para activarlo.</p></details>
+    <details><summary>¿Y si olvido mi patrón?</summary><p>Toca “Usar frase de recuperación” en la pantalla del patrón y escribe la frase que guardaste al configurar la app. Luego dibuja un patrón nuevo.</p></details>
+    <details><summary>¿Y si pierdo mi patrón y mi frase de recuperación?</summary><p>Entonces nadie puede abrir esa bóveda, ni siquiera nosotros. No hay puerta trasera. Guarda tu frase en papel en un lugar seguro.</p></details>
+    <details><summary>¿Puedo usar mi huella?</summary><p>Sí. Activa el desbloqueo con huella en Ajustes. Tu patrón también sigue funcionando.</p></details>
+    <details><summary>¿Qué es Coerce?</summary><p>Una segunda bóveda de aspecto inofensivo con su propio patrón. Si alguien te obliga a desbloquear la app, dibuja ese patrón.</p><p>También puede borrar tus otras bóvedas al abrirse, pero viene desactivado y para activarlo tienes que escribir PERMIT.</p></details>
 
-    <h2 class="mono dim faq-group">Copias de seguridad y teléfonos</h2>
-    <details><summary>¿Cómo paso mi bóveda a un teléfono nuevo?</summary><p>Exporta una copia de seguridad en el teléfono anterior, copia el archivo al teléfono nuevo, instala Sealcloak e impórtala con la frase de recuperación de esa bóveda.</p></details>
-    <details><summary>¿Qué pasa si desinstalo la app?</summary><p>Sus bóvedas se borran del teléfono. Las copias de seguridad que exportaste antes se conservan y puedes volver a importarlas.</p></details>
-    <details><summary>¿Las copias de seguridad están cifradas?</summary><p>Sí. Un archivo de copia de seguridad no sirve de nada sin la frase de recuperación de esa bóveda.</p></details>
+    <h2 class="mono dim faq-group">Copias y teléfonos</h2>
+    <details><summary>¿Cómo paso mi bóveda a un teléfono nuevo?</summary><p>Exporta una copia de seguridad en el teléfono viejo, copia el archivo al nuevo, instala Sealcloak e impórtala con la frase de recuperación de esa bóveda.</p></details>
+    <details><summary>¿Qué pasa si desinstalo la app?</summary><p>Sus bóvedas se borran del teléfono. Las copias de seguridad que exportaste antes se conservan y se pueden importar de nuevo.</p></details>
+    <details><summary>¿Las copias de seguridad están cifradas?</summary><p>Sí. Un archivo de copia no sirve de nada sin la frase de recuperación de esa bóveda.</p></details>
     <details><summary>¿Sealcloak está disponible para iPhone?</summary><p>Todavía no. Sealcloak es una app para Android.</p></details>
 
     <h2 class="mono dim faq-group">Pro</h2>
-    <details><summary>¿Qué añade Pro?</summary><p>Bóvedas y archivos ilimitados, además de disfrazar la app como otra app con tu propio icono y nombre.</p></details>
-    <details><summary>¿Pierdo mis archivos si dejo de pagar?</summary><p>No. Todo se queda y sigue funcionando. Solo no puedes añadir más allá de los límites gratuitos.</p></details>
+    <details><summary>¿Qué añade Pro?</summary><p>Bóvedas y archivos ilimitados, y además disfrazar la app de otra app con tu propio icono y nombre.</p></details>
+    <details><summary>¿Pierdo archivos si dejo de pagar?</summary><p>No. Todo se queda y sigue funcionando. Solo no puedes añadir más allá de los límites gratuitos.</p></details>
     </div>
   </div>
 </section>
@@ -196,7 +215,7 @@
   <div class="bars" aria-hidden="true"></div>
   <div class="panel-inner wrap">
     <div class="eyebrow">Gratis para empezar</div>
-    <h2 style="margin-top:16px">Ciérrala antes de que alguien mire.</h2>
+    <h2 style="margin-top:16px">Guárdalo bajo llave antes de que alguien mire.</h2>
     <p class="lead" style="margin-top:16px">Tres bóvedas y 100 fotos gratis. Hazte Pro para no tener límites.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Descárgala en Google Play</a>

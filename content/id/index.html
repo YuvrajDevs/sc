@@ -2,23 +2,74 @@
   "title": "Sealcloak: aplikasi penyembunyi foto dan video di Android",
   "description": "Sembunyikan foto, video, dan file di Android dalam brankas terenkripsi yang hanya bisa dibuka pola Anda. Tanpa akun, tanpa cloud, tanpa izin internet.",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah Sealcloak mengunggah foto saya ke mana pun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak. Aplikasi ini tidak punya izin internet, jadi tidak bisa mengunggah apa pun. File Anda terenkripsi dan tetap di ponsel Anda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana jika saya lupa pola?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana jika saya kehilangan pola dan frasa pemulihan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maka tidak ada yang bisa membuka brankas itu, termasuk kami. Tidak ada pintu belakang. Simpan frasa Anda di kertas di tempat yang aman."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara memindahkan brankas ke ponsel baru?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah Sealcloak tersedia untuk iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Belum. Sealcloak adalah aplikasi Android."
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
     <div class="eyebrow">Brankas pribadi untuk Android</div>
-    <h1>Kunci foto-foto <br>yang tak boleh dilihat orang lain.</h1>
-    <p class="lead">Sealcloak mengenkripsi foto, video, dan file Anda di ponsel. Tanpa akun, tanpa cloud, dan aplikasinya bahkan tidak bisa mengakses internet.</p>
+    <h1>Kunci rapat foto-foto <br>yang tak boleh dilihat orang lain.</h1>
+    <p class="lead">Sealcloak mengenkripsi foto, video, dan file di ponsel Anda. Tanpa akun, tanpa cloud, dan aplikasinya bahkan tidak bisa terhubung ke internet.</p>
     <div class="cta-row">
-      <a class="btn btn-primary btn-lg" href="{{play}}">Unduh di Google Play</a>
+      <a class="btn btn-primary btn-lg" href="{{play}}">Dapatkan di Google Play</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">Lihat cara kerjanya</a>
     </div>
     <div class="trust"><span>Gratis untuk mulai</span><span>Tanpa akun</span><span>Tanpa izin internet</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -27,7 +78,7 @@
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">Fungsinya</div>
-      <h2>Satu brankas.<br>Semua yang pribadi tersimpan di sana.</h2>
+      <h2>Satu brankas.<br>Semua yang pribadi tersimpan di dalamnya.</h2>
     </div>
     <div class="tree reveal">
       <div class="tree-root"><img src="{{root}}assets/img/logo-512.png" alt=""></div>
@@ -36,9 +87,9 @@
       </svg>
       <div class="tree-tags"><span class="tag">Sembunyikan</span><span class="tag">Lindungi</span><span class="tag">Pulihkan</span></div>
       <div class="cards">
-        <div class="card"><h3>Sembunyikan file Anda</h3><p>Foto, video, dokumen, audio, catatan, dan hasil pindaian masuk ke brankas dalam keadaan terenkripsi. Lalu hapus file aslinya dari galeri.</p></div>
+        <div class="card"><h3>Sembunyikan file Anda</h3><p>Foto, video, dokumen, audio, catatan, dan hasil pindaian masuk ke brankas dalam keadaan terenkripsi. Lalu hapus aslinya dari galeri.</p></div>
         <div class="card"><h3>Lindungi semuanya</h3><p>Setiap file dienkripsi di ponsel Anda. Pola, sidik jari, dan foto penyusup menjaga pintunya.</p></div>
-        <div class="card"><h3>Jangan sampai hilang</h3><p>Frasa pemulihan dan cadangan terenkripsi mengembalikan semuanya, bahkan di ponsel baru.</p></div>
+        <div class="card"><h3>Tak akan hilang</h3><p>Frasa pemulihan dan cadangan terenkripsi mengembalikan semuanya, bahkan di ponsel baru.</p></div>
       </div>
     </div>
   </div>
@@ -49,12 +100,12 @@
     <div class="split reveal">
       <div>
         <div class="eyebrow">Offline sejak awal</div>
-        <h2 style="margin-top:16px">File Anda tidak pernah keluar dari ponsel.</h2>
-        <p class="lead" style="margin-top:16px">Kebanyakan aplikasi brankas meminta akun dan menyinkronkan ke cloud mereka. Sealcloak tidak punya akun, cloud, maupun izin internet, jadi tidak ada server yang bisa diretas dan tidak ada yang bisa bocor.</p>
+        <h2 style="margin-top:16px">File Anda tidak pernah meninggalkan ponsel.</h2>
+        <p class="lead" style="margin-top:16px">Kebanyakan aplikasi brankas meminta akun dan menyinkronkan ke cloud mereka. Sealcloak tidak punya akun, cloud, atau izin internet sama sekali, jadi tidak ada server yang bisa dibobol dan tidak ada yang bisa bocor.</p>
         <ul class="checks">
           <li>Dienkripsi dengan AES-256 sebelum apa pun disimpan</li>
           <li>Pola Anda adalah kuncinya. Kami tidak pernah melihatnya dan tidak bisa meresetnya.</li>
-          <li>Tangkapan layar dan rekam layar diblokir di dalam aplikasi</li>
+          <li>Tangkapan layar dan perekaman layar diblokir di dalam aplikasi</li>
         </ul>
       </div>
       <div class="visual" aria-hidden="true">
@@ -73,12 +124,12 @@
       <h2>Aplikasi kecil. Perlindungan serius.</h2>
     </div>
     <div class="cards reveal">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Kunci pola</h3><p>Kisi 5×5 memberi jauh lebih banyak kemungkinan pola dibanding kisi 3×3 yang biasa.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Kunci pola</h3><p>Kisi 5×5 memberi jauh lebih banyak kemungkinan pola daripada 3×3 yang biasa.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Brankas terpisah</h3><p>Hingga tiga brankas gratis, masing-masing dengan polanya sendiri. Satu pola tidak pernah membuka brankas lain.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Samarkan jadi aplikasi lain <span class="pro">PRO</span></h3><p>Beri Sealcloak ikon dan nama apa saja, agar terlihat seperti aplikasi biasa di layar utama.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Brankas kedua yang tidak berbahaya dengan pola sendiri, untuk saat seseorang memaksa Anda membuka kunci.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Samarkan sebagai aplikasi lain <span class="pro">PRO</span></h3><p>Beri Sealcloak ikon dan nama apa saja, agar terlihat seperti aplikasi biasa di layar utama.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Brankas kedua yang tidak berbahaya dengan polanya sendiri, untuk saat seseorang memaksa Anda membuka kunci.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Foto penyusup</h3><p>Mulai dari pola salah ketiga berturut-turut, kamera depan diam-diam memotret setiap percobaan untuk Anda lihat nanti.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Cadangan terenkripsi</h3><p>Cadangkan secara manual atau terjadwal mingguan atau bulanan, ke folder mana pun yang Anda pilih.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Cadangan terenkripsi</h3><p>Cadangkan secara manual atau dengan jadwal mingguan atau bulanan, ke folder mana pun yang Anda pilih.</p></div>
     </div>
     <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Lihat semua fitur</a></div>
   </div>
@@ -88,12 +139,12 @@
   <div class="panel-inner wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Cara kerja</div>
-      <h2>Siap dalam satu menit.</h2>
+      <h2>Siap dalam semenit.</h2>
     </div>
     <div class="steps reveal">
-      <div class="step"><h3>Buat pola</h3><p>Tanpa email, tanpa nomor telepon. Pola Anda satu-satunya kunci.</p></div>
-      <div class="step"><h3>Catat frasa Anda</h3><p>Sembilan kata, atau kalimat buatan sendiri. Ini cara masuk kembali jika Anda lupa pola.</p></div>
-      <div class="step"><h3>Tambahkan file</h3><p>Pilih foto dan file. Semuanya dienkripsi, lalu Anda menghapus file aslinya dari galeri.</p></div>
+      <div class="step"><h3>Gambar pola</h3><p>Tanpa email, tanpa nomor telepon. Pola Anda adalah satu-satunya kunci.</p></div>
+      <div class="step"><h3>Catat frasa Anda</h3><p>Sembilan kata, atau kalimat Anda sendiri. Frasa ini membuat Anda bisa masuk lagi jika lupa pola.</p></div>
+      <div class="step"><h3>Tambahkan file</h3><p>Pilih foto dan file. Semuanya dienkripsi, lalu Anda hapus aslinya dari galeri.</p></div>
     </div>
   </div>
 </section>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">Panduan</div>
+      <div class="eyebrow">Belajar</div>
       <h2>Belajar menjaga privasi.</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Alat gratis</div>
+      <h2>Alat privasi yang tidak pernah mengunggah file Anda.</h2>
+      <p class="lead" style="margin-top:16px">Kompres, ubah, lindungi, dan bersihkan foto serta PDF langsung di browser.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>Kompres gambar</h3><p>Ukuran berapa pun dalam KB, untuk formulir dan email.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>Pembuat pas foto</h3><p>35×45 mm, 2×2 in, dan lembar cetak 4×6.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>Hapus lokasi foto</h3><p>Hapus GPS tersembunyi sebelum berbagi.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>Gabungkan PDF</h3><p>Satukan beberapa PDF menjadi satu file.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>Lindungi PDF</h3><p>Tambahkan kata sandi AES-256.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPG ke PDF</h3><p>Ubah foto dan hasil pindaian menjadi PDF.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">Lihat semua alat gratis</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Tanya jawab</div>
+      <h2>Pertanyaan, terjawab.</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">Privasi</h2>
+    <details><summary>Apakah Sealcloak mengunggah foto saya ke mana pun?</summary><p>Tidak. Aplikasi ini tidak punya izin internet, jadi tidak bisa mengunggah apa pun. File Anda terenkripsi dan tetap di ponsel Anda.</p></details>
+    <details><summary>Apakah saya perlu akun?</summary><p>Tidak. Tanpa email, tanpa nomor telepon, tanpa masuk. Pola Anda adalah satu-satunya kunci.</p></details>
+    <details><summary>Bisakah kalian melihat file saya?</summary><p>Tidak. Kami tidak punya server dan tidak punya salinan file atau kunci Anda. Semuanya dienkripsi di ponsel Anda.</p></details>
+    <details><summary>Apakah foto tetap ada di galeri?</summary><p>Menambahkan foto membuat salinan terenkripsi di brankas. Aslinya tetap di galeri sampai Anda menghapusnya di sana, jadi Anda bisa memeriksa salinan di brankas lebih dulu.</p></details>
+
+    <h2 class="mono dim faq-group">Cara masuk</h2>
+    <details><summary>Bagaimana jika saya lupa pola?</summary><p>Ketuk “Gunakan frasa pemulihan” di layar pola dan ketik frasa yang Anda simpan saat penyiapan. Lalu gambar pola baru.</p></details>
+    <details><summary>Bagaimana jika saya kehilangan pola dan frasa pemulihan?</summary><p>Maka tidak ada yang bisa membuka brankas itu, termasuk kami. Tidak ada pintu belakang. Simpan frasa Anda di kertas di tempat yang aman.</p></details>
+    <details><summary>Bisakah saya memakai sidik jari?</summary><p>Bisa. Aktifkan buka kunci dengan sidik jari di Pengaturan. Pola Anda juga tetap berfungsi.</p></details>
+    <details><summary>Apa itu Coerce?</summary><p>Brankas kedua yang tampak tidak berbahaya dengan polanya sendiri. Jika seseorang memaksa Anda membuka aplikasi, gambar pola itu.</p><p>Coerce juga bisa menghapus brankas Anda yang lain saat dibuka, tetapi itu mati secara bawaan dan Anda harus mengetik PERMIT untuk menyalakannya.</p></details>
+
+    <h2 class="mono dim faq-group">Cadangan & ponsel</h2>
+    <details><summary>Bagaimana cara memindahkan brankas ke ponsel baru?</summary><p>Ekspor cadangan di ponsel lama, salin filenya ke ponsel baru, pasang Sealcloak, lalu impor dengan frasa pemulihan brankas itu.</p></details>
+    <details><summary>Apa yang terjadi jika saya mencopot aplikasi?</summary><p>Brankasnya terhapus dari ponsel. File cadangan yang Anda ekspor sebelumnya tetap ada dan bisa diimpor lagi.</p></details>
+    <details><summary>Apakah cadangan terenkripsi?</summary><p>Ya. File cadangan tidak berguna tanpa frasa pemulihan brankas itu.</p></details>
+    <details><summary>Apakah Sealcloak tersedia untuk iPhone?</summary><p>Belum. Sealcloak adalah aplikasi Android.</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>Apa tambahan Pro?</summary><p>Brankas dan file tanpa batas, plus menyamarkan aplikasi sebagai aplikasi lain dengan ikon dan nama Anda sendiri.</p></details>
+    <details><summary>Apakah file saya hilang jika berhenti membayar?</summary><p>Tidak. Semuanya tetap ada dan berfungsi. Anda hanya tidak bisa menambah lebih dari batas gratis.</p></details>
     </div>
   </div>
 </section>
@@ -114,9 +216,9 @@
   <div class="panel-inner wrap">
     <div class="eyebrow">Gratis untuk mulai</div>
     <h2 style="margin-top:16px">Kunci sebelum ada yang melihat.</h2>
-    <p class="lead" style="margin-top:16px">Tiga brankas dan 100 foto gratis. Upgrade ke Pro untuk tanpa batas.</p>
+    <p class="lead" style="margin-top:16px">Tiga brankas dan 100 foto gratis. Pakai Pro untuk tanpa batas.</p>
     <div class="cta-row">
-      <a class="btn btn-primary btn-lg" href="{{play}}">Unduh di Google Play</a>
+      <a class="btn btn-primary btn-lg" href="{{play}}">Dapatkan di Google Play</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">Cara kerja</a>
     </div>
   </div>

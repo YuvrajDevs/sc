@@ -2,7 +2,6 @@
   "title": "Sealcloak: cofre para esconder fotos e vídeos no Android",
   "description": "Esconda fotos, vídeos e arquivos no Android em um cofre criptografado que só o seu padrão abre. Sem conta, sem nuvem, sem permissão de internet.",
   "nav": "home",
-  "sourceHash": "c1c27c3ebe11",
   "jsonLd": [
     {
       "@context": "https://schema.org",
@@ -13,7 +12,7 @@
           "name": "O Sealcloak envia minhas fotos para algum lugar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Não. O app não tem permissão de internet, então não consegue enviar nada. Seus arquivos são criptografados e ficam no seu celular."
+            "text": "Não. O app não tem permissão de internet, então não pode enviar nada. Seus arquivos são criptografados e ficam no seu celular."
           }
         },
         {
@@ -21,7 +20,7 @@
           "name": "E se eu esquecer meu padrão?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Toque em Usar frase de recuperação na tela do padrão e digite a frase que você guardou na configuração. Depois desenhe um padrão novo."
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
           }
         },
         {
@@ -29,15 +28,15 @@
           "name": "E se eu perder meu padrão e minha frase de recuperação?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Aí ninguém consegue abrir esse cofre, nem nós. Não existe porta dos fundos. Guarde sua frase no papel, em um lugar seguro."
+            "text": "Aí ninguém consegue abrir aquele cofre, nem nós. Não existe porta dos fundos. Guarde sua frase no papel, em um lugar seguro."
           }
         },
         {
           "@type": "Question",
-          "name": "Como passo meu cofre para um celular novo?",
+          "name": "Como levo meu cofre para um celular novo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Exporte um backup no celular antigo, copie o arquivo para o celular novo, instale o Sealcloak e importe o backup com a frase de recuperação desse cofre."
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
           }
         },
         {
@@ -50,13 +49,14 @@
         }
       ]
     }
-  ]
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
     <div class="eyebrow">Cofre privado para Android</div>
-    <h1>Tranque as fotos <br>que ninguém mais deve ver.</h1>
+    <h1>Tranque as fotos <br>que mais ninguém deve ver.</h1>
     <p class="lead">O Sealcloak criptografa suas fotos, vídeos e arquivos no seu celular. Sem conta, sem nuvem, e o app nem consegue acessar a internet.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Baixe no Google Play</a>
@@ -69,7 +69,7 @@
       <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
         <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
       <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
-        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Criptografado ✓</text></g></svg></div></figure>
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -78,7 +78,7 @@
   <div class="panel-inner wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">O que ele faz</div>
-      <h2>Um cofre.<br>Tudo que é privado fica nele.</h2>
+      <h2>Um cofre.<br>Tudo o que é privado fica nele.</h2>
     </div>
     <div class="tree reveal">
       <div class="tree-root"><img src="{{root}}assets/img/logo-512.png" alt=""></div>
@@ -87,9 +87,9 @@
       </svg>
       <div class="tree-tags"><span class="tag">Esconder</span><span class="tag">Proteger</span><span class="tag">Recuperar</span></div>
       <div class="cards">
-        <div class="card"><h3>Esconda seus arquivos</h3><p>Fotos, vídeos, documentos, áudios, notas e digitalizações vão para o cofre, criptografados. Depois apague os originais da galeria.</p></div>
+        <div class="card"><h3>Esconda seus arquivos</h3><p>Fotos, vídeos, documentos, áudios, notas e digitalizações entram no cofre, criptografados. Depois, apague os originais da galeria.</p></div>
         <div class="card"><h3>Proteja tudo</h3><p>Cada arquivo é criptografado no seu celular. Padrão, digital e fotos de intrusos vigiam a porta.</p></div>
-        <div class="card"><h3>Nunca perca nada</h3><p>Uma frase de recuperação e backups criptografados trazem tudo de volta, mesmo em um celular novo.</p></div>
+        <div class="card"><h3>Nunca perca nada</h3><p>Uma frase de recuperação e backups criptografados trazem tudo de volta, até em um celular novo.</p></div>
       </div>
     </div>
   </div>
@@ -99,13 +99,13 @@
   <div class="panel-inner wrap">
     <div class="split reveal">
       <div>
-        <div class="eyebrow">Offline por natureza</div>
+        <div class="eyebrow">Offline por design</div>
         <h2 style="margin-top:16px">Seus arquivos nunca saem do seu celular.</h2>
-        <p class="lead" style="margin-top:16px">A maioria dos apps de cofre exige uma conta e sincroniza com a nuvem deles. O Sealcloak não tem conta, nem nuvem, nem permissão de internet, então não há servidor para hackear nem nada para vazar.</p>
+        <p class="lead" style="margin-top:16px">A maioria dos apps de cofre pede uma conta e sincroniza com a nuvem deles. O Sealcloak não tem conta, nem nuvem, nem permissão de internet, então não há servidor para hackear nem nada para vazar.</p>
         <ul class="checks">
           <li>Criptografado com AES-256 antes de qualquer coisa ser salva</li>
           <li>Seu padrão é a chave. Nunca o vemos e não podemos redefini-lo.</li>
-          <li>Capturas e gravação de tela são bloqueadas dentro do app</li>
+          <li>Capturas e gravações de tela são bloqueadas dentro do app</li>
         </ul>
       </div>
       <div class="visual" aria-hidden="true">
@@ -124,12 +124,12 @@
       <h2>App pequeno. Proteção séria.</h2>
     </div>
     <div class="cards reveal">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Bloqueio por padrão</h3><p>Uma grade 5×5 oferece muito mais padrões possíveis do que a tradicional 3×3.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Bloqueio por padrão</h3><p>Uma grade 5×5 oferece muito mais padrões possíveis que a 3×3 comum.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Cofres separados</h3><p>Até três cofres grátis, cada um com seu próprio padrão. Um padrão nunca revela outro cofre.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Disfarce de outro app <span class="pro">PRO</span></h3><p>Dê ao Sealcloak qualquer ícone e nome, para ele parecer um app comum na sua tela inicial.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Um segundo cofre inofensivo, com padrão próprio, para quando alguém obrigar você a desbloquear.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Disfarce como outro app <span class="pro">PRO</span></h3><p>Dê ao Sealcloak qualquer ícone e nome, para ele parecer um app comum na sua tela inicial.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Um segundo cofre inofensivo com seu próprio padrão, para quando alguém obriga você a desbloquear.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Fotos de intrusos</h3><p>A partir do terceiro padrão errado seguido, a câmera frontal fotografa cada tentativa em silêncio para você ver depois.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Backups criptografados</h3><p>Faça backup manualmente ou de forma programada, semanal ou mensal, na pasta que você escolher.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Backups criptografados</h3><p>Faça backup manualmente ou com agenda semanal ou mensal, em qualquer pasta que você escolher.</p></div>
     </div>
     <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Ver todos os recursos</a></div>
   </div>
@@ -143,7 +143,7 @@
     </div>
     <div class="steps reveal">
       <div class="step"><h3>Desenhe um padrão</h3><p>Sem e-mail, sem número de telefone. Seu padrão é a única chave.</p></div>
-      <div class="step"><h3>Anote sua frase</h3><p>Nove palavras, ou uma frase sua. Ela te deixa entrar de novo se você esquecer o padrão.</p></div>
+      <div class="step"><h3>Anote sua frase</h3><p>Nove palavras, ou uma frase sua. Ela devolve o acesso se você esquecer o padrão.</p></div>
       <div class="step"><h3>Adicione seus arquivos</h3><p>Escolha fotos e arquivos. Eles são criptografados, e você apaga os originais da galeria.</p></div>
     </div>
   </div>
@@ -153,10 +153,29 @@
   <div class="panel-inner wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Aprenda</div>
-      <h2>Aprenda a manter tudo privado.</h2>
+      <h2>Aprenda a manter suas coisas privadas.</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
     </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Ferramentas grátis</div>
+      <h2>Ferramentas de privacidade que nunca enviam seus arquivos.</h2>
+      <p class="lead" style="margin-top:16px">Comprima, converta, proteja e limpe fotos e PDFs direto no navegador.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>Comprimir imagem</h3><p>Qualquer tamanho em KB, para formulários e e-mail.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>Foto para passaporte</h3><p>35×45 mm, 2×2 in e uma folha de impressão 4×6.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>Remover localização da foto</h3><p>Tire o GPS oculto antes de compartilhar.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>Juntar PDF</h3><p>Combine PDFs em um só arquivo.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>Proteger PDF</h3><p>Adicione uma senha AES-256.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPG para PDF</h3><p>Transforme fotos e digitalizações em PDF.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">Ver todas as ferramentas grátis</a></p>
   </div>
 </section>
 
@@ -164,30 +183,30 @@
   <div class="panel-inner wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Perguntas frequentes</div>
-      <h2>Suas dúvidas, respondidas.</h2>
+      <h2>Perguntas respondidas.</h2>
     </div>
     <div class="faq reveal">
     <h2 class="mono dim faq-group">Privacidade</h2>
-    <details><summary>O Sealcloak envia minhas fotos para algum lugar?</summary><p>Não. O app não tem permissão de internet, então não consegue enviar nada. Seus arquivos são criptografados e ficam no seu celular.</p></details>
-    <details><summary>Preciso criar uma conta?</summary><p>Não. Sem e-mail, sem número de telefone, sem login. Seu padrão é a única chave.</p></details>
+    <details><summary>O Sealcloak envia minhas fotos para algum lugar?</summary><p>Não. O app não tem permissão de internet, então não pode enviar nada. Seus arquivos são criptografados e ficam no seu celular.</p></details>
+    <details><summary>Preciso de uma conta?</summary><p>Não. Sem e-mail, sem número de telefone, sem login. Seu padrão é a única chave.</p></details>
     <details><summary>Vocês conseguem ver meus arquivos?</summary><p>Não. Não temos servidores nem cópia dos seus arquivos ou chaves. Tudo é criptografado no seu celular.</p></details>
-    <details><summary>As fotos continuam na minha galeria?</summary><p>Ao adicionar uma foto, o app cria uma cópia criptografada no cofre. A original continua na sua galeria até você apagá-la por lá, então dá para conferir a cópia no cofre antes.</p></details>
+    <details><summary>As fotos continuam na minha galeria?</summary><p>Adicionar uma foto cria uma cópia criptografada no cofre. O original continua na galeria até você apagá-lo lá, então você pode conferir a cópia do cofre antes.</p></details>
 
     <h2 class="mono dim faq-group">Como entrar</h2>
-    <details><summary>E se eu esquecer meu padrão?</summary><p>Toque em “Usar frase de recuperação” na tela do padrão e digite a frase que você guardou na configuração. Depois desenhe um padrão novo.</p></details>
-    <details><summary>E se eu perder meu padrão e minha frase de recuperação?</summary><p>Aí ninguém consegue abrir esse cofre, nem nós. Não existe porta dos fundos. Guarde sua frase no papel, em um lugar seguro.</p></details>
-    <details><summary>Posso usar minha digital?</summary><p>Sim. Ative o desbloqueio por digital nas Configurações. Seu padrão continua funcionando também.</p></details>
-    <details><summary>O que é o Coerce?</summary><p>Um segundo cofre, de aparência inofensiva, com padrão próprio. Se alguém obrigar você a desbloquear o app, desenhe esse padrão no lugar do verdadeiro.</p><p>Ele também pode apagar seus outros cofres quando é aberto, mas isso vem desativado e exige que você digite PERMIT.</p></details>
+    <details><summary>E se eu esquecer meu padrão?</summary><p>Toque em “Usar frase de recuperação” na tela do padrão e digite a frase que você guardou na configuração. Depois desenhe um novo padrão.</p></details>
+    <details><summary>E se eu perder meu padrão e minha frase de recuperação?</summary><p>Aí ninguém consegue abrir aquele cofre, nem nós. Não existe porta dos fundos. Guarde sua frase no papel, em um lugar seguro.</p></details>
+    <details><summary>Posso usar minha digital?</summary><p>Sim. Ative o desbloqueio por digital nas Configurações. Seu padrão também continua funcionando.</p></details>
+    <details><summary>O que é o Coerce?</summary><p>Um segundo cofre de aparência inofensiva com seu próprio padrão. Se alguém obrigar você a desbloquear o app, desenhe esse padrão.</p><p>Ele também pode apagar seus outros cofres ao ser aberto, mas isso vem desligado e exige que você digite PERMIT.</p></details>
 
     <h2 class="mono dim faq-group">Backups e celulares</h2>
-    <details><summary>Como passo meu cofre para um celular novo?</summary><p>Exporte um backup no celular antigo, copie o arquivo para o celular novo, instale o Sealcloak e importe o backup com a frase de recuperação desse cofre.</p></details>
+    <details><summary>Como levo meu cofre para um celular novo?</summary><p>Exporte um backup no celular antigo, copie o arquivo para o novo, instale o Sealcloak e importe com a frase de recuperação daquele cofre.</p></details>
     <details><summary>O que acontece se eu desinstalar o app?</summary><p>Os cofres dele são apagados do celular. Os arquivos de backup que você exportou antes continuam guardados e podem ser importados de novo.</p></details>
     <details><summary>Os backups são criptografados?</summary><p>Sim. Um arquivo de backup não serve para nada sem a frase de recuperação daquele cofre.</p></details>
     <details><summary>O Sealcloak está disponível para iPhone?</summary><p>Ainda não. O Sealcloak é um app para Android.</p></details>
 
     <h2 class="mono dim faq-group">Pro</h2>
-    <details><summary>O que o Pro acrescenta?</summary><p>Cofres e arquivos ilimitados, além de disfarçar o app como outro app, com ícone e nome à sua escolha.</p></details>
-    <details><summary>Perco meus arquivos se parar de pagar?</summary><p>Não. Tudo continua lá e funcionando. Você só não consegue adicionar mais coisas além dos limites gratuitos.</p></details>
+    <details><summary>O que o Pro adiciona?</summary><p>Cofres e arquivos ilimitados, além de disfarçar o app como outro app com seu próprio ícone e nome.</p></details>
+    <details><summary>Perco arquivos se parar de pagar?</summary><p>Não. Tudo continua lá e funcionando. Você só não pode adicionar além dos limites grátis.</p></details>
     </div>
   </div>
 </section>
@@ -197,7 +216,7 @@
   <div class="panel-inner wrap">
     <div class="eyebrow">Grátis para começar</div>
     <h2 style="margin-top:16px">Tranque antes que alguém olhe.</h2>
-    <p class="lead" style="margin-top:16px">Três cofres e 100 fotos grátis. Assine o Pro para não ter limites.</p>
+    <p class="lead" style="margin-top:16px">Três cofres e 100 fotos grátis. Vire Pro para não ter limites.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Baixe no Google Play</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">Como funciona</a>

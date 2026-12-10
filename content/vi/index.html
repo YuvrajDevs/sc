@@ -2,23 +2,74 @@
   "title": "Sealcloak: ứng dụng ẩn ảnh và video trên Android",
   "description": "Ẩn ảnh, video và tệp trên Android trong một két sắt được mã hóa mà chỉ hình mở khóa của bạn mới mở được. Không tài khoản, không đám mây, không quyền internet.",
   "nav": "home",
-  "sourceHash": "885cab6bb186"
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sealcloak có tải ảnh của tôi lên đâu không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Ứng dụng không có quyền Internet nên không thể tải lên gì cả. Tệp của bạn được mã hóa và ở lại trên điện thoại."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nếu tôi quên hình mở khóa thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tap Use recovery phrase on the pattern screen and type the phrase you saved at setup. Then draw a new pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nếu tôi mất cả hình mở khóa lẫn cụm từ khôi phục thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Khi đó không ai mở được két đó, kể cả chúng tôi. Không có cửa sau. Hãy giữ cụm từ trên giấy ở nơi an toàn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Làm sao chuyển két sang điện thoại mới?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export a backup on the old phone, copy the file to the new phone, install Sealcloak and import it with that vault's recovery phrase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sealcloak có trên iPhone không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chưa. Sealcloak là ứng dụng Android."
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHash": "27e124f2df7b"
 } -->
 <section class="panel hero">
   <div class="bars" aria-hidden="true"></div>
   <div class="wrap hero-center">
-    <div class="eyebrow">Két sắt riêng tư cho Android</div>
-    <h1>Khóa kín những bức ảnh <br>không ai khác được xem.</h1>
-    <p class="lead">Sealcloak mã hóa ảnh, video và tệp ngay trên điện thoại của bạn. Không tài khoản, không đám mây, và ứng dụng thậm chí không thể kết nối internet.</p>
+    <div class="eyebrow">Két riêng tư cho Android</div>
+    <h1>Khóa chặt những bức ảnh <br>không ai khác được xem.</h1>
+    <p class="lead">Sealcloak mã hóa ảnh, video và tệp ngay trên điện thoại của bạn. Không tài khoản, không đám mây, và ứng dụng thậm chí không thể kết nối Internet.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Tải trên Google Play</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">Xem cách hoạt động</a>
     </div>
-    <div class="trust"><span>Bắt đầu miễn phí</span><span>Không cần tài khoản</span><span>Không có quyền internet</span></div>
+    <div class="trust"><span>Miễn phí để bắt đầu</span><span>Không tài khoản</span><span>Không quyền Internet</span></div>
     <div class="mock-trio" aria-hidden="true">
-      <figure class="mock side"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000"></figure>
-      <figure class="mock side"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000"></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/unlock.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-unlock" viewBox="0 0 405 900"><polyline class="fx-line" points="59,332 131,332 202,332 202,404 202,475 274,547 345,618"/><circle class="fx-dot" style="--d:0" cx="59" cy="332" r="13"/><circle class="fx-dot" style="--d:1" cx="131" cy="332" r="13"/><circle class="fx-dot" style="--d:2" cx="202" cy="332" r="13"/><circle class="fx-dot" style="--d:3" cx="202" cy="404" r="13"/><circle class="fx-dot" style="--d:4" cx="202" cy="475" r="13"/><circle class="fx-dot" style="--d:5" cx="274" cy="547" r="13"/><circle class="fx-dot" style="--d:6" cx="345" cy="618" r="13"/><circle class="fx-finger" r="18"/><rect class="fx-ok" x="0" y="0" width="405" height="900"/></svg></div></figure>
+      <figure class="mock"><div class="mock-screen"><img src="{{root}}assets/screens/home.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-home" viewBox="0 0 405 900"><rect class="fx-press" x="24" y="216" width="170" height="170" rx="30"/><circle class="fx-tap fx-tap1" cx="109" cy="300" r="22"/><rect class="fx-press fx-press2" x="323" y="794" width="60" height="60" rx="30"/><circle class="fx-tap fx-tap2" cx="352" cy="824" r="22"/></svg></div></figure>
+      <figure class="mock side"><div class="mock-screen"><img src="{{root}}assets/screens/images.jpg" alt="" loading="eager" width="450" height="1000">
+        <svg class="mock-fx fx-images" viewBox="0 0 405 900"><rect class="fx-cover" style="--i:0" x="26" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:1" x="146" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:2" x="265" y="190" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:3" x="26" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:4" x="146" y="310" width="114" height="114" rx="10"/><rect class="fx-cover" style="--i:5" x="265" y="310" width="114" height="114" rx="10"/><g class="fx-badge"><rect x="122" y="440" width="160" height="40" rx="20"/><text x="202" y="466" text-anchor="middle">Encrypted ✓</text></g></svg></div></figure>
     </div>
   </div>
 </section>
@@ -36,8 +87,8 @@
       </svg>
       <div class="tree-tags"><span class="tag">Ẩn</span><span class="tag">Bảo vệ</span><span class="tag">Khôi phục</span></div>
       <div class="cards">
-        <div class="card"><h3>Ẩn tệp của bạn</h3><p>Ảnh, video, tài liệu, âm thanh, ghi chú và bản quét được mã hóa và đưa vào két sắt. Sau đó hãy xóa bản gốc khỏi thư viện ảnh.</p></div>
-        <div class="card"><h3>Bảo vệ chúng</h3><p>Mọi tệp đều được mã hóa trên điện thoại. Hình mở khóa, vân tay và ảnh kẻ xâm nhập canh giữ cửa.</p></div>
+        <div class="card"><h3>Ẩn tệp của bạn</h3><p>Ảnh, video, tài liệu, âm thanh, ghi chú và bản quét được mã hóa khi vào két. Sau đó bạn xóa bản gốc khỏi thư viện ảnh.</p></div>
+        <div class="card"><h3>Bảo vệ chúng</h3><p>Mỗi tệp đều được mã hóa trên điện thoại. Hình mở khóa, vân tay và ảnh kẻ xâm nhập canh giữ cửa.</p></div>
         <div class="card"><h3>Không bao giờ mất</h3><p>Cụm từ khôi phục và bản sao lưu mã hóa đưa mọi thứ trở lại, kể cả trên điện thoại mới.</p></div>
       </div>
     </div>
@@ -50,10 +101,10 @@
       <div>
         <div class="eyebrow">Ngoại tuyến từ thiết kế</div>
         <h2 style="margin-top:16px">Tệp của bạn không bao giờ rời khỏi điện thoại.</h2>
-        <p class="lead" style="margin-top:16px">Hầu hết ứng dụng két sắt đều đòi tài khoản và đồng bộ lên đám mây của họ. Sealcloak không có tài khoản, không có đám mây và hoàn toàn không có quyền internet, nên không có máy chủ nào để tấn công, cũng không có gì để rò rỉ.</p>
+        <p class="lead" style="margin-top:16px">Hầu hết ứng dụng két ảnh đòi tài khoản và đồng bộ lên đám mây của họ. Sealcloak không có tài khoản, không đám mây và hoàn toàn không có quyền Internet, nên không có máy chủ nào để tấn công và không có gì để rò rỉ.</p>
         <ul class="checks">
-          <li>Mã hóa bằng AES-256 trước khi bất cứ thứ gì được lưu</li>
-          <li>Hình mở khóa của bạn là chìa khóa. Chúng tôi không bao giờ thấy và không thể đặt lại nó.</li>
+          <li>Mã hóa bằng AES-256 trước khi lưu bất cứ thứ gì</li>
+          <li>Hình mở khóa là chìa khóa. Chúng tôi không bao giờ thấy nó và không thể đặt lại.</li>
           <li>Chụp màn hình và quay màn hình bị chặn trong ứng dụng</li>
         </ul>
       </div>
@@ -73,12 +124,12 @@
       <h2>Ứng dụng nhỏ. Bảo vệ nghiêm túc.</h2>
     </div>
     <div class="cards reveal">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Khóa bằng hình vẽ</h3><p>Lưới 5×5 cho nhiều hình vẽ khả dĩ hơn hẳn so với lưới 3×3 thông thường.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Két sắt riêng biệt</h3><p>Tối đa ba két sắt miễn phí, mỗi két có hình mở khóa riêng. Một hình không bao giờ để lộ két khác.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l4 4M13.5 13.5l4 4"/></svg></div><h3>Khóa hình</h3><p>Lưới 5×5 cho nhiều hình mở khóa hơn hẳn lưới 3×3 thông thường.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></div><h3>Két riêng biệt</h3><p>Tối đa ba két miễn phí, mỗi két có hình mở khóa riêng. Một hình không bao giờ để lộ két khác.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg></div><h3>Ngụy trang thành ứng dụng khác <span class="pro">PRO</span></h3><p>Đặt cho Sealcloak bất kỳ biểu tượng và tên nào, để nó trông như một ứng dụng bình thường trên màn hình chính.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Một két sắt thứ hai vô hại với hình mở khóa riêng, dành cho lúc có người ép bạn mở khóa.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Ảnh kẻ xâm nhập</h3><p>Từ lần vẽ sai thứ ba liên tiếp, camera trước lặng lẽ chụp lại mỗi lần thử để bạn xem sau.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Sao lưu mã hóa</h3><p>Sao lưu thủ công hoặc theo lịch hằng tuần hay hằng tháng, vào bất kỳ thư mục nào bạn chọn.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg></div><h3>Coerce</h3><p>Một két thứ hai vô hại với hình mở khóa riêng, dùng khi ai đó ép bạn mở khóa.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V6a2 2 0 0 1 2-2h2M17 4h2a2 2 0 0 1 2 2v2M21 16v2a2 2 0 0 1-2 2h-2M7 20H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Ảnh kẻ xâm nhập</h3><p>Từ lần nhập sai hình thứ ba liên tiếp, camera trước lặng lẽ chụp lại mỗi lần thử để bạn xem sau.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M12 4v11M7 10l5 5 5-5"/></svg></div><h3>Sao lưu mã hóa</h3><p>Sao lưu thủ công hoặc theo lịch hằng tuần, hằng tháng, vào bất kỳ thư mục nào bạn chọn.</p></div>
     </div>
     <div class="cta-row reveal" style="margin-top:32px"><a class="btn btn-ghost" href="{{root}}features">Xem tất cả tính năng</a></div>
   </div>
@@ -92,7 +143,7 @@
     </div>
     <div class="steps reveal">
       <div class="step"><h3>Vẽ hình mở khóa</h3><p>Không email, không số điện thoại. Hình mở khóa là chìa khóa duy nhất.</p></div>
-      <div class="step"><h3>Ghi lại cụm từ</h3><p>Chín từ, hoặc một câu do bạn tự đặt. Nó giúp bạn vào lại nếu quên hình mở khóa.</p></div>
+      <div class="step"><h3>Ghi lại cụm từ</h3><p>Chín từ, hoặc một câu của riêng bạn. Nó giúp bạn vào lại nếu quên hình mở khóa.</p></div>
       <div class="step"><h3>Thêm tệp</h3><p>Chọn ảnh và tệp. Chúng được mã hóa, rồi bạn xóa bản gốc khỏi thư viện ảnh.</p></div>
     </div>
   </div>
@@ -101,10 +152,61 @@
 <section class="panel">
   <div class="panel-inner wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">Hướng dẫn</div>
-      <h2>Học cách giữ riêng tư.</h2>
+      <div class="eyebrow">Tìm hiểu</div>
+      <h2>Học cách giữ những điều riêng tư.</h2>
     </div>
     <div class="cards reveal">{{latestGuides}}
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Công cụ miễn phí</div>
+      <h2>Công cụ bảo mật không bao giờ tải tệp của bạn lên.</h2>
+      <p class="lead" style="margin-top:16px">Nén, chuyển đổi, bảo vệ và làm sạch ảnh, PDF ngay trong trình duyệt.</p>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="{{root}}tools/compress-image"><h3>Nén ảnh</h3><p>Mọi kích thước tính bằng KB, cho biểu mẫu và email.</p></a>
+      <a class="card" href="{{root}}tools/passport-photo-maker"><h3>Tạo ảnh hộ chiếu</h3><p>35×45 mm, 2×2 in và tờ in 4×6.</p></a>
+      <a class="card" href="{{root}}tools/remove-photo-location"><h3>Xóa vị trí trong ảnh</h3><p>Xóa GPS ẩn trước khi chia sẻ.</p></a>
+      <a class="card" href="{{root}}tools/merge-pdf"><h3>Gộp PDF</h3><p>Gộp nhiều PDF thành một tệp.</p></a>
+      <a class="card" href="{{root}}tools/protect-pdf"><h3>Bảo vệ PDF</h3><p>Thêm mật khẩu AES-256.</p></a>
+      <a class="card" href="{{root}}tools/jpg-to-pdf"><h3>JPG sang PDF</h3><p>Biến ảnh và bản quét thành PDF.</p></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{root}}tools/">Xem tất cả công cụ miễn phí</a></p>
+  </div>
+</section>
+
+<section class="panel" id="faq">
+  <div class="panel-inner wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Câu hỏi thường gặp</div>
+      <h2>Câu hỏi và trả lời.</h2>
+    </div>
+    <div class="faq reveal">
+    <h2 class="mono dim faq-group">Quyền riêng tư</h2>
+    <details><summary>Sealcloak có tải ảnh của tôi lên đâu không?</summary><p>Không. Ứng dụng không có quyền Internet nên không thể tải lên gì cả. Tệp của bạn được mã hóa và ở lại trên điện thoại.</p></details>
+    <details><summary>Tôi có cần tài khoản không?</summary><p>Không. Không email, không số điện thoại, không đăng nhập. Hình mở khóa là chìa khóa duy nhất.</p></details>
+    <details><summary>Các bạn có xem được tệp của tôi không?</summary><p>Không. Chúng tôi không có máy chủ và không có bản sao tệp hay khóa của bạn. Mọi thứ được mã hóa trên điện thoại của bạn.</p></details>
+    <details><summary>Ảnh có còn trong thư viện của tôi không?</summary><p>Thêm ảnh sẽ tạo một bản sao mã hóa trong két. Bản gốc vẫn ở thư viện cho đến khi bạn xóa ở đó, nên bạn có thể kiểm tra bản sao trong két trước.</p></details>
+
+    <h2 class="mono dim faq-group">Vào két</h2>
+    <details><summary>Nếu tôi quên hình mở khóa thì sao?</summary><p>Nhấn “Dùng cụm từ khôi phục” trên màn hình hình mở khóa và nhập cụm từ bạn đã lưu khi thiết lập. Sau đó vẽ hình mở khóa mới.</p></details>
+    <details><summary>Nếu tôi mất cả hình mở khóa lẫn cụm từ khôi phục thì sao?</summary><p>Khi đó không ai mở được két đó, kể cả chúng tôi. Không có cửa sau. Hãy giữ cụm từ trên giấy ở nơi an toàn.</p></details>
+    <details><summary>Tôi có dùng vân tay được không?</summary><p>Có. Bật mở khóa bằng vân tay trong Cài đặt. Hình mở khóa vẫn dùng được.</p></details>
+    <details><summary>Coerce là gì?</summary><p>Một két thứ hai trông vô hại với hình mở khóa riêng. Nếu ai đó ép bạn mở ứng dụng, hãy vẽ hình đó.</p><p>Nó cũng có thể xóa các két khác khi được mở, nhưng tính năng này tắt theo mặc định và bạn phải gõ PERMIT để bật.</p></details>
+
+    <h2 class="mono dim faq-group">Sao lưu & điện thoại</h2>
+    <details><summary>Làm sao chuyển két sang điện thoại mới?</summary><p>Xuất bản sao lưu trên điện thoại cũ, chép tệp sang điện thoại mới, cài Sealcloak rồi nhập bằng cụm từ khôi phục của két đó.</p></details>
+    <details><summary>Nếu tôi gỡ ứng dụng thì sao?</summary><p>Các két của nó bị xóa khỏi điện thoại. Tệp sao lưu bạn đã xuất trước đó vẫn còn và có thể nhập lại.</p></details>
+    <details><summary>Bản sao lưu có được mã hóa không?</summary><p>Có. Tệp sao lưu vô dụng nếu không có cụm từ khôi phục của két đó.</p></details>
+    <details><summary>Sealcloak có trên iPhone không?</summary><p>Chưa. Sealcloak là ứng dụng Android.</p></details>
+
+    <h2 class="mono dim faq-group">Pro</h2>
+    <details><summary>Pro thêm gì?</summary><p>Két và tệp không giới hạn, cùng khả năng ngụy trang ứng dụng thành ứng dụng khác với biểu tượng và tên của riêng bạn.</p></details>
+    <details><summary>Tôi có mất tệp nếu ngừng trả tiền không?</summary><p>Không. Mọi thứ vẫn còn và vẫn hoạt động. Bạn chỉ không thể thêm vượt quá giới hạn miễn phí.</p></details>
     </div>
   </div>
 </section>
@@ -112,9 +214,9 @@
 <section class="panel final">
   <div class="bars" aria-hidden="true"></div>
   <div class="panel-inner wrap">
-    <div class="eyebrow">Bắt đầu miễn phí</div>
+    <div class="eyebrow">Miễn phí để bắt đầu</div>
     <h2 style="margin-top:16px">Khóa lại trước khi ai đó nhìn thấy.</h2>
-    <p class="lead" style="margin-top:16px">Ba két sắt và 100 ảnh miễn phí. Nâng cấp Pro để không giới hạn.</p>
+    <p class="lead" style="margin-top:16px">Ba két và 100 ảnh miễn phí. Lên Pro để không giới hạn.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="{{play}}">Tải trên Google Play</a>
       <a class="btn btn-ghost btn-lg" href="{{root}}how-it-works">Cách hoạt động</a>
