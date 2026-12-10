@@ -3,23 +3,40 @@
   "navTitle": "Sealcloak vs Vaulty",
   "description": "O Vaulty esconde fotos atrás de um PIN numérico, com backup online grátis. O Sealcloak usa padrão, sem conta e sem internet. Compare os dois antes de escolher.",
   "keyword": "alternativa ao vaulty",
-  "alsoTargets": ["sealcloak vs vaulty", "vaulty cofre de fotos é bom", "apps parecidos com vaulty", "vaulty disfarce de calculadora"],
+  "alsoTargets": [
+    "sealcloak vs vaulty",
+    "vaulty cofre de fotos é bom",
+    "apps parecidos com vaulty",
+    "vaulty disfarce de calculadora"
+  ],
   "summary": "PIN e backup online versus padrão e tudo offline.",
   "date": "2026-11-08",
-  "readMins": 7,
+  "readMins": 5,
   "nav": "guides",
-  "sourceHash": "21fdbceb95dd",
   "faq": [
-    {"q": "O Vaulty é seguro?", "a": "O Vaulty é um cofre antigo, com mais de 10 milhões de instalações, bloqueio por PIN, biometria e disfarce do app. A página dele oferece backup online automático grátis, e a seção de segurança dos dados diz que ele compartilha IDs do aparelho para analytics e publicidade."},
-    {"q": "O Vaulty usa PIN ou padrão?", "a": "A página do Vaulty descreve um PIN numérico, com desbloqueio por digital ou rosto nos celulares compatíveis, e uma senha de texto quando disfarçado de app de ações. O Sealcloak usa um padrão 5×5 de pelo menos 6 pontos, com digital opcional."},
-    {"q": "O Sealcloak pode parecer uma calculadora como o Vaulty?", "a": "Sim. Com o Pro, o Sealcloak vira uma calculadora que funciona; você digita seu código secreto e segura a tecla de igual por dois segundos para abrir o cofre."},
-    {"q": "Como passo minhas fotos do Vaulty para o Sealcloak?", "a": "Reexiba as fotos no Vaulty para que voltem à galeria, adicione-as a um cofre do Sealcloak, confira se abrem, e depois apague as cópias da galeria e esvazie a lixeira."}
-  ]
+    {
+      "q": "O Vaulty é seguro?",
+      "a": "O Vaulty é um cofre antigo, com mais de 10 milhões de instalações, bloqueio por PIN, biometria e disfarce do app. A página dele oferece backup online automático grátis, e a seção de segurança dos dados diz que ele compartilha IDs do aparelho para analytics e publicidade."
+    },
+    {
+      "q": "O Vaulty usa PIN ou padrão?",
+      "a": "A página do Vaulty descreve um PIN numérico, com desbloqueio por digital ou rosto nos celulares compatíveis, e uma senha de texto quando disfarçado de app de ações. O Sealcloak usa um padrão 5×5 de pelo menos 6 pontos, com digital opcional."
+    },
+    {
+      "q": "O Sealcloak pode parecer uma calculadora como o Vaulty?",
+      "a": "Sim. Com o Pro, o Sealcloak vira uma calculadora que funciona; você digita seu código secreto e segura a tecla de igual por dois segundos para abrir o cofre."
+    },
+    {
+      "q": "Como passo minhas fotos do Vaulty para o Sealcloak?",
+      "a": "Reexiba as fotos no Vaulty para que voltem à galeria, adicione-as a um cofre do Sealcloak, confira se abrem, e depois apague as cópias da galeria e esvazie a lixeira."
+    }
+  ],
+  "sourceHash": "58a7f65e0d5a"
 } -->
 <section class="panel">
   <div class="panel-inner wrap">
     <article class="article">
-      <div class="meta">Comparar · 7 min de leitura</div>
+      <div class="meta">Comparar · 5 min de leitura</div>
       <h1>Sealcloak vs Vaulty: uma alternativa ao Vaulty sem nenhuma internet</h1>
       <p class="lead">O Vaulty se apresenta como o cofre de fotos original do Android, e continua popular, com mais de 10 milhões de instalações. Ele tranca fotos atrás de um PIN numérico, pode se passar por calculadora e oferece backup online grátis. O Sealcloak compartilha a ideia do disfarce, mas mantém tudo no celular. Veja por que isso faz dele o cofre mais seguro.</p>
       <div class="answer">
@@ -46,27 +63,27 @@
 
         <h2>Por que o Sealcloak é mais seguro</h2>
         <p>O Vaulty protege seu cofre com um PIN numérico, e o backup online grátis dele guarda uma cópia dos seus arquivos num servidor. Os dois são pontos fracos que o Sealcloak foi feito para evitar. Um PIN curto é fácil de ver por cima do seu ombro e tem relativamente poucas combinações. Uma cópia num servidor pode ser exposta de jeitos que você nunca vai ver.</p>
-        <p>O cofre do Sealcloak abre com um padrão numa grade de 25 pontos, e esse padrão é a matéria-prima da chave de criptografia: o Argon2id o transforma numa chave, então nada que sirva para alguma coisa fica guardado no celular. Os arquivos são criptografados com AES-256-GCM. E, como o app não tem permissão de internet, não existe cópia online, nem conta, nem dados compartilhados com anunciantes, por definição.
+        <p>Sealcloak's vault opens with a pattern on a 25-dot grid, and that pattern is the raw material for the encryption key: Argon2id stretches it into a key, so nothing usable is stored on the phone. Files are encrypted with AES-256-GCM. And because the app has no internet permission, there's no online copy, no account and no data shared with advertisers, by design.
 
-        <h2>O que o Sealcloak faz diferente</h2>
+        <h2>What Sealcloak does differently</h2>
         <p>Um PIN numérico é rápido, mas quatro ou seis dígitos podem ser vistos por cima do seu ombro e têm bem menos combinações do que um padrão numa grade 5×5. O <a href="{{root}}features/pattern-lock">bloqueio por padrão</a> do Sealcloak exige pelo menos 6 pontos numa grade de 25 pontos, e as tentativas erradas geram esperas cada vez maiores depois das quatro primeiras, que mudar o relógio do celular não pula. O padrão não fica guardado em lugar nenhum; ele é transformado na chave de criptografia com o Argon2id.</p>
         <p>O Sealcloak também traz ferramentas para os momentos em que um cofre é mais testado. Se alguém obrigar você a abrir, o <a href="{{root}}features/coerce">Coerce</a> abre um cofre de fachada convincente no lugar. Se alguém fica tentando adivinhar, as <a href="{{root}}features/intruder-photos">fotos de intrusos</a> mostram quem foi. E, como cada um dos até três cofres tem seu próprio padrão e nada mostra quantos existem, você pode ter um cofre para as coisas do dia a dia e outro que ninguém sabe que existe.</p>
 
         <!--shared-->
         <h2>Tudo o que o Sealcloak faz para manter você seguro</h2>
         <div class="caps">
-          <div><strong>AES-256-GCM em cada arquivo</strong><span>Criptografado no momento em que é adicionado, e à prova de adulteração.</span></div>
-          <div><strong>Chave gerada a partir do seu padrão</strong><span>O Argon2id transforma seu padrão na chave; ela nunca é guardada.</span></div>
-          <div><strong>Sem permissão de internet</strong><span>O próprio Android impede o app de se conectar a qualquer lugar.</span></div>
-          <div><strong>Sem conta, sem coleta de dados</strong><span>Sem e-mail, sem analytics, sem anúncios, sem relatórios de falhas.</span></div>
-          <div><strong>Até 3 cofres ocultos</strong><span>Cada um com seu próprio padrão; nada mostra quantos existem.</span></div>
-          <div><strong>Cofre de fachada Coerce</strong><span>Um cofre convincente para abrir quando alguém obrigar você.</span></div>
-          <div><strong>Fotos de intrusos</strong><span>A partir do terceiro padrão errado seguido, veja quem tentou.</span></div>
-          <div><strong>Bloqueio que não dá para pular</strong><span>Esperas cada vez maiores depois de 4 padrões errados; mudar o relógio não ajuda.</span></div>
-          <div><strong>Calculadora ou ícone personalizado</strong><span>Parece uma calculadora que funciona, ou o que você escolher.</span></div>
-          <div><strong>Capturas de tela bloqueadas</strong><span>Nada na tela pode ser capturado, nem nos apps recentes.</span></div>
-          <div><strong>Frase de recuperação de 9 palavras</strong><span>A única chave reserva, e ela é só sua.</span></div>
-          <div><strong>Backups criptografados que ficam com você</strong><span>Semanais ou mensais, numa pasta que você escolhe; restaure em qualquer celular.</span></div>
+          <div><strong>AES-256-GCM on every file</strong><span>Encrypted the moment it's added, and tamper-evident.</span></div>
+          <div><strong>Key made from your pattern</strong><span>Argon2id turns your pattern into the key; it's never stored.</span></div>
+          <div><strong>No internet permission</strong><span>Android itself stops the app from connecting anywhere.</span></div>
+          <div><strong>No account, no data collected</strong><span>No email, no analytics, no ads, no crash reports.</span></div>
+          <div><strong>Up to 3 hidden vaults</strong><span>Each with its own pattern; nothing shows how many exist.</span></div>
+          <div><strong>Coerce decoy vault</strong><span>A believable vault to open when someone forces you.</span></div>
+          <div><strong>Fotos de intrusos</strong><span>From the third wrong pattern in a row, see who tried.</span></div>
+          <div><strong>Lockout that can't be skipped</strong><span>Growing waits after 4 wrong patterns; clock changes don't help.</span></div>
+          <div><strong>Calculator or custom icon</strong><span>Looks like a working calculator, or anything you choose.</span></div>
+          <div><strong>Screenshots blocked</strong><span>Nothing on screen can be captured, even in recent apps.</span></div>
+          <div><strong>9-word recovery phrase</strong><span>The only spare key, and it's yours alone.</span></div>
+          <div><strong>Encrypted backups you hold</strong><span>Weekly or monthly, to a folder you pick; restore on any phone.</span></div>
         </div>
         <!--/shared-->
 

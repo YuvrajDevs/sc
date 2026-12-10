@@ -3,24 +3,44 @@
   "navTitle": "Sealcloak vs Keepsafe",
   "description": "O Keepsafe faz backup do cofre na Private Cloud dele. O Sealcloak deixa tudo offline e sem conta. Uma comparação honesta de privacidade, recursos e backups.",
   "keyword": "alternativa ao keepsafe",
-  "alsoTargets": ["sealcloak vs keepsafe", "keepsafe cofre de fotos é bom", "apps parecidos com keepsafe", "keepsafe sem nuvem"],
+  "alsoTargets": [
+    "sealcloak vs keepsafe",
+    "keepsafe cofre de fotos é bom",
+    "apps parecidos com keepsafe",
+    "keepsafe sem nuvem"
+  ],
   "summary": "A comodidade da nuvem versus um cofre que nunca fica online.",
   "date": "2026-11-08",
-  "readMins": 7,
+  "readMins": 5,
   "nav": "guides",
-  "sourceHash": "c90920f6866e",
   "faq": [
-    {"q": "O Keepsafe é seguro?", "a": "O Keepsafe é um cofre antigo e muito usado, com criptografia, bloqueio por PIN ou padrão e alertas de invasão. A principal contrapartida é que suas fotos podem ficar guardadas na Private Cloud dele, então você confia nos servidores dele além do seu celular."},
-    {"q": "Posso passar minhas fotos do Keepsafe para o Sealcloak?", "a": "Sim. Reexiba ou exporte as fotos do Keepsafe de volta para a galeria, adicione-as a um cofre do Sealcloak, confira se abrem, e depois apague as cópias da galeria e do Keepsafe."},
-    {"q": "O Sealcloak tem backup na nuvem como o Keepsafe?", "a": "Não, de propósito. O Sealcloak não tem permissão de internet. Em vez disso, ele cria arquivos de backup criptografados de forma programada, que você pode guardar no celular, num cartão de memória ou num computador, e restaurar com sua frase de recuperação."},
-    {"q": "Qual é mais privado, Keepsafe ou Sealcloak?", "a": "O Sealcloak. Ele não precisa de conta, não coleta dados e não consegue se conectar à internet, então suas fotos nunca saem do seu celular. Backups criptografados programados protegem você caso perca o celular."},
-    {"q": "O Keepsafe tem cofre de fachada?", "a": "Sim. O Keepsafe Premium oferece um PIN falso que abre um cofre de fachada. O equivalente no Sealcloak é o Coerce, um cofre de fachada com padrão próprio."}
-  ]
+    {
+      "q": "O Keepsafe é seguro?",
+      "a": "O Keepsafe é um cofre antigo e muito usado, com criptografia, bloqueio por PIN ou padrão e alertas de invasão. A principal contrapartida é que suas fotos podem ficar guardadas na Private Cloud dele, então você confia nos servidores dele além do seu celular."
+    },
+    {
+      "q": "Posso passar minhas fotos do Keepsafe para o Sealcloak?",
+      "a": "Sim. Reexiba ou exporte as fotos do Keepsafe de volta para a galeria, adicione-as a um cofre do Sealcloak, confira se abrem, e depois apague as cópias da galeria e do Keepsafe."
+    },
+    {
+      "q": "O Sealcloak tem backup na nuvem como o Keepsafe?",
+      "a": "Não, de propósito. O Sealcloak não tem permissão de internet. Em vez disso, ele cria arquivos de backup criptografados de forma programada, que você pode guardar no celular, num cartão de memória ou num computador, e restaurar com sua frase de recuperação."
+    },
+    {
+      "q": "Qual é mais privado, Keepsafe ou Sealcloak?",
+      "a": "O Sealcloak. Ele não precisa de conta, não coleta dados e não consegue se conectar à internet, então suas fotos nunca saem do seu celular. Backups criptografados programados protegem você caso perca o celular."
+    },
+    {
+      "q": "O Keepsafe tem cofre de fachada?",
+      "a": "Sim. O Keepsafe Premium oferece um PIN falso que abre um cofre de fachada. O equivalente no Sealcloak é o Coerce, um cofre de fachada com padrão próprio."
+    }
+  ],
+  "sourceHash": "201de1f515f1"
 } -->
 <section class="panel">
   <div class="panel-inner wrap">
     <article class="article">
-      <div class="meta">Comparar · 7 min de leitura</div>
+      <div class="meta">Comparar · 5 min de leitura</div>
       <h1>Sealcloak vs Keepsafe: a alternativa ao Keepsafe que fica offline</h1>
       <p class="lead">O Keepsafe é um dos cofres de fotos mais conhecidos do Android, com mais de 50 milhões de instalações. Ele gira em torno de uma Private Cloud que faz backup e sincroniza o seu cofre. O Sealcloak vai pelo caminho oposto: sem conta, sem nuvem e sem nenhuma permissão de internet. Veja por que manter o cofre offline é a escolha mais segura.</p>
       <div class="answer">
@@ -49,9 +69,9 @@
 
         <h2>Por que o Sealcloak é a escolha mais segura</h2>
         <p>O recurso principal do Keepsafe é a Private Cloud: uma cópia do seu cofre nos servidores do Keepsafe, ligada a uma conta. É prático, mas cada cópia de uma foto privada é mais um lugar onde ela pode ser exposta, seja por um vazamento, uma conta invadida, uma mudança de dono ou um pedido judicial. O Sealcloak elimina essa categoria inteira de risco. Não existe servidor, nem conta, nem cópia em lugar nenhum além do seu celular e dos backups criptografados que você decidir fazer.</p>
-        <p>A proteção no celular é igualmente rígida. Seu padrão nunca é guardado; o Argon2id o transforma na chave que abre seu cofre, então não há nada para roubar nem para redefinir. Cada cofre tem sua própria chave mestra aleatória, e cada arquivo é lacrado com AES-256-GCM, que também detecta adulteração. Depois de quatro padrões errados, o Sealcloak impõe esperas cada vez maiores que não dá para pular mudando o relógio do celular.
+        <p>Protection on the phone is just as strict. Your pattern is never stored; Argon2id turns it into the key that unlocks your vault, so there's nothing to steal and nothing to reset. Every vault has its own random master key, and every file is sealed with AES-256-GCM, which also detects tampering. After four wrong patterns, Sealcloak forces growing waits that changing the phone's clock can't skip.
 
-        <h2>Onde o Sealcloak é diferente</h2>
+        <h2>Where Sealcloak is different</h2>
         <p>O Sealcloak é construído sobre uma regra: seus arquivos nunca saem do seu celular. O app não tem a permissão de internet do Android, então não consegue enviar, sincronizar nem se comunicar com servidor algum, mesmo que algo dê errado. Não há conta para criar, então não há e-mail nem senha que possam vazar num ataque a outro serviço. E ele não coleta dado nenhum, nem relatórios de falhas.</p>
         <p>Cada arquivo é <a href="{{root}}features/encryption">criptografado com AES-256-GCM</a> assim que você o adiciona, com uma chave gerada do seu padrão usando o Argon2id, um método feito para deixar as tentativas de adivinhar lentas. Cada cofre tem sua própria chave, e você pode ter até três <a href="{{root}}features/hidden-vaults">cofres separados</a> no plano grátis, cada um com seu próprio padrão, sem nada no app que mostre quantos existem.</p>
         <p>Para situações de pressão, o <a href="{{root}}features/coerce">Coerce</a> oferece um cofre de fachada inofensivo para abrir quando alguém exigir ver o que tem dentro. As <a href="{{root}}features/intruder-photos">fotos de intrusos</a> registram quem fica tentando adivinhar seu padrão, e o <a href="{{root}}features/calculator-disguise">disfarce de calculadora</a> faz o app parecer e funcionar como uma calculadora.</p>
@@ -59,18 +79,18 @@
         <!--shared-->
         <h2>Tudo o que o Sealcloak faz para manter você seguro</h2>
         <div class="caps">
-          <div><strong>AES-256-GCM em cada arquivo</strong><span>Criptografado no momento em que é adicionado, e à prova de adulteração.</span></div>
-          <div><strong>Chave gerada a partir do seu padrão</strong><span>O Argon2id transforma seu padrão na chave; ela nunca é guardada.</span></div>
-          <div><strong>Sem permissão de internet</strong><span>O próprio Android impede o app de se conectar a qualquer lugar.</span></div>
-          <div><strong>Sem conta, sem coleta de dados</strong><span>Sem e-mail, sem analytics, sem anúncios, sem relatórios de falhas.</span></div>
-          <div><strong>Até 3 cofres ocultos</strong><span>Cada um com seu próprio padrão; nada mostra quantos existem.</span></div>
-          <div><strong>Cofre de fachada Coerce</strong><span>Um cofre convincente para abrir quando alguém obrigar você.</span></div>
-          <div><strong>Fotos de intrusos</strong><span>A partir do terceiro padrão errado seguido, veja quem tentou.</span></div>
-          <div><strong>Bloqueio que não dá para pular</strong><span>Esperas cada vez maiores depois de 4 padrões errados; mudar o relógio não ajuda.</span></div>
-          <div><strong>Calculadora ou ícone personalizado</strong><span>Parece uma calculadora que funciona, ou o que você escolher.</span></div>
-          <div><strong>Capturas de tela bloqueadas</strong><span>Nada na tela pode ser capturado, nem nos apps recentes.</span></div>
-          <div><strong>Frase de recuperação de 9 palavras</strong><span>A única chave reserva, e ela é só sua.</span></div>
-          <div><strong>Backups criptografados que ficam com você</strong><span>Semanais ou mensais, numa pasta que você escolhe; restaure em qualquer celular.</span></div>
+          <div><strong>AES-256-GCM on every file</strong><span>Encrypted the moment it's added, and tamper-evident.</span></div>
+          <div><strong>Key made from your pattern</strong><span>Argon2id turns your pattern into the key; it's never stored.</span></div>
+          <div><strong>Sem permissão de internet</strong><span>Android itself stops the app from connecting anywhere.</span></div>
+          <div><strong>No account, no data collected</strong><span>No email, no analytics, no ads, no crash reports.</span></div>
+          <div><strong>Up to 3 hidden vaults</strong><span>Each with its own pattern; nothing shows how many exist.</span></div>
+          <div><strong>Coerce decoy vault</strong><span>A believable vault to open when someone forces you.</span></div>
+          <div><strong>Fotos de intrusos</strong><span>From the third wrong pattern in a row, see who tried.</span></div>
+          <div><strong>Lockout that can't be skipped</strong><span>Growing waits after 4 wrong patterns; clock changes don't help.</span></div>
+          <div><strong>Calculator or custom icon</strong><span>Looks like a working calculator, or anything you choose.</span></div>
+          <div><strong>Screenshots blocked</strong><span>Nothing on screen can be captured, even in recent apps.</span></div>
+          <div><strong>9-word recovery phrase</strong><span>The only spare key, and it's yours alone.</span></div>
+          <div><strong>Encrypted backups you hold</strong><span>Weekly or monthly, to a folder you pick; restore on any phone.</span></div>
         </div>
         <!--/shared-->
 

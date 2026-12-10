@@ -3,23 +3,40 @@
   "navTitle": "Sealcloak vs LockMyPix",
   "description": "O LockMyPix e o Sealcloak criptografam suas fotos com AES. A diferença está em contas, anúncios e acesso à internet. Veja por que o Sealcloak é a escolha mais privada.",
   "keyword": "alternativa ao lockmypix",
-  "alsoTargets": ["sealcloak vs lockmypix", "lockmypix é bom", "lockmypix é seguro", "apps parecidos com lockmypix"],
+  "alsoTargets": [
+    "sealcloak vs lockmypix",
+    "lockmypix é bom",
+    "lockmypix é seguro",
+    "apps parecidos com lockmypix"
+  ],
   "summary": "Dois cofres que criptografam; um nunca toca na internet.",
   "date": "2026-11-08",
-  "readMins": 7,
+  "readMins": 5,
   "nav": "guides",
-  "sourceHash": "c9c616f45389",
   "faq": [
-    {"q": "O LockMyPix é criptografado de verdade?", "a": "Sim. A página do LockMyPix diz que ele usa criptografia AES em vez de só esconder os arquivos, e ele tem o selo ePrivacy App Seal. Isso o coloca entre os apps de cofre mais fortes."},
-    {"q": "O LockMyPix precisa de conta?", "a": "A seção de segurança dos dados dele na Play lista o endereço de e-mail como dado opcional coletado para funcionamento do app e gerenciamento de conta, então o e-mail é opcional, não obrigatório."},
-    {"q": "Qual é a principal diferença entre o LockMyPix e o Sealcloak?", "a": "Os dois criptografam os arquivos no celular e oferecem cofres de fachada e detecção de intrusos. O Sealcloak não tem permissão de internet e não coleta dados; a seção de segurança dos dados do LockMyPix diz que ele compartilha IDs do aparelho para publicidade."},
-    {"q": "Posso usar um PIN no Sealcloak como no LockMyPix?", "a": "Não. O Sealcloak desbloqueia com um padrão 5×5, com desbloqueio opcional por digital ou rosto por cima. O LockMyPix oferece PIN, senha, padrão, digital e rosto."}
-  ]
+    {
+      "q": "O LockMyPix é criptografado de verdade?",
+      "a": "Sim. A página do LockMyPix diz que ele usa criptografia AES em vez de só esconder os arquivos, e ele tem o selo ePrivacy App Seal. Isso o coloca entre os apps de cofre mais fortes."
+    },
+    {
+      "q": "O LockMyPix precisa de conta?",
+      "a": "A seção de segurança dos dados dele na Play lista o endereço de e-mail como dado opcional coletado para funcionamento do app e gerenciamento de conta, então o e-mail é opcional, não obrigatório."
+    },
+    {
+      "q": "Qual é a principal diferença entre o LockMyPix e o Sealcloak?",
+      "a": "Os dois criptografam os arquivos no celular e oferecem cofres de fachada e detecção de intrusos. O Sealcloak não tem permissão de internet e não coleta dados; a seção de segurança dos dados do LockMyPix diz que ele compartilha IDs do aparelho para publicidade."
+    },
+    {
+      "q": "Posso usar um PIN no Sealcloak como no LockMyPix?",
+      "a": "Não. O Sealcloak desbloqueia com um padrão 5×5, com desbloqueio opcional por digital ou rosto por cima. O LockMyPix oferece PIN, senha, padrão, digital e rosto."
+    }
+  ],
+  "sourceHash": "f94ebe9f385e"
 } -->
 <section class="panel">
   <div class="panel-inner wrap">
     <article class="article">
-      <div class="meta">Comparar · 7 min de leitura</div>
+      <div class="meta">Comparar · 5 min de leitura</div>
       <h1>Sealcloak vs LockMyPix: qual alternativa ao LockMyPix é mais privada?</h1>
       <p class="lead">O LockMyPix é um dos poucos cofres populares que claramente criptografam seus arquivos em vez de só escondê-los, e ele tem mais de 10 milhões de instalações para provar. O Sealcloak também criptografa. A diferença está em tudo em volta da criptografia: como a chave é gerada, o que o app compartilha e se ele consegue ou não acessar a internet.</p>
       <div class="answer">
@@ -47,27 +64,27 @@
 
         <h2>Por que o Sealcloak vai além</h2>
         <p>A criptografia é o ponto de partida de um cofre de verdade, não a linha de chegada. O que importa depois é tudo em volta dela: como a chave é protegida, o que o app pode enviar e como ele se comporta sob pressão. A página do LockMyPix descreve AES no modo CTR; a seção de segurança dos dados dele na Play lista IDs do aparelho compartilhados para publicidade e um e-mail opcional.</p>
-        <p>O Sealcloak aperta cada um desses pontos. O AES-256-GCM lacra cada arquivo e detecta adulteração. Seu padrão vira a chave por meio do Argon2id e nunca é guardado. Cada cofre tem sua própria chave mestra aleatória, protegida com a ajuda do Android Keystore. Não há permissão de internet, então não há IDs de publicidade, nem analytics, nem e-mail. E, com até três cofres independentes, o cofre de fachada Coerce e as fotos de intrusos, ele é feito para situações da vida real, não só para estranhos.
+        <p>Sealcloak tightens every one of those points. AES-256-GCM seals each file and detects tampering. Your pattern becomes the key through Argon2id and is never stored. Each vault has its own random master key protected with help from the Android Keystore. There's no internet permission, so no advertising IDs, no analytics and no email. And with up to three independent vaults, the Coerce decoy and intruder photos, it's built for real-life situations, not just for strangers.
 
-        <h2>A abordagem do Sealcloak</h2>
+        <h2>Sealcloak's approach</h2>
         <p>O Sealcloak oferece, de propósito, menos portas de entrada. O cofre abre com um padrão numa grade 5×5; o desbloqueio por digital ou rosto pode ser adicionado para agilizar, mas o padrão sempre funciona e é dele que a chave de criptografia é gerada. O Argon2id transforma esse padrão na chave, o que deixa cada tentativa lenta e cara, e depois de quatro tentativas erradas o Sealcloak impõe esperas cada vez maiores que mudar o relógio não pula.</p>
         <p>Onde os apps realmente se separam é na internet. O Sealcloak vem sem a permissão de internet do Android, então não tem anúncios, nem analytics, nem como enviar nada para lugar nenhum. Ele nunca pede e-mail. O <a href="{{root}}features/coerce">cofre de fachada Coerce</a> pode, se você quiser, também apagar seus outros cofres quando for aberto, o que vem desativado e exige que você digite PERMIT para ativar.</p>
 
         <!--shared-->
         <h2>Tudo o que o Sealcloak faz para manter você seguro</h2>
         <div class="caps">
-          <div><strong>AES-256-GCM em cada arquivo</strong><span>Criptografado no momento em que é adicionado, e à prova de adulteração.</span></div>
-          <div><strong>Chave gerada a partir do seu padrão</strong><span>O Argon2id transforma seu padrão na chave; ela nunca é guardada.</span></div>
-          <div><strong>Sem permissão de internet</strong><span>O próprio Android impede o app de se conectar a qualquer lugar.</span></div>
-          <div><strong>Sem conta, sem coleta de dados</strong><span>Sem e-mail, sem analytics, sem anúncios, sem relatórios de falhas.</span></div>
-          <div><strong>Até 3 cofres ocultos</strong><span>Cada um com seu próprio padrão; nada mostra quantos existem.</span></div>
-          <div><strong>Cofre de fachada Coerce</strong><span>Um cofre convincente para abrir quando alguém obrigar você.</span></div>
-          <div><strong>Fotos de intrusos</strong><span>A partir do terceiro padrão errado seguido, veja quem tentou.</span></div>
-          <div><strong>Bloqueio que não dá para pular</strong><span>Esperas cada vez maiores depois de 4 padrões errados; mudar o relógio não ajuda.</span></div>
-          <div><strong>Calculadora ou ícone personalizado</strong><span>Parece uma calculadora que funciona, ou o que você escolher.</span></div>
-          <div><strong>Capturas de tela bloqueadas</strong><span>Nada na tela pode ser capturado, nem nos apps recentes.</span></div>
-          <div><strong>Frase de recuperação de 9 palavras</strong><span>A única chave reserva, e ela é só sua.</span></div>
-          <div><strong>Backups criptografados que ficam com você</strong><span>Semanais ou mensais, numa pasta que você escolhe; restaure em qualquer celular.</span></div>
+          <div><strong>AES-256-GCM on every file</strong><span>Encrypted the moment it's added, and tamper-evident.</span></div>
+          <div><strong>Key made from your pattern</strong><span>Argon2id turns your pattern into the key; it's never stored.</span></div>
+          <div><strong>No internet permission</strong><span>Android itself stops the app from connecting anywhere.</span></div>
+          <div><strong>No account, no data collected</strong><span>No email, no analytics, no ads, no crash reports.</span></div>
+          <div><strong>Up to 3 hidden vaults</strong><span>Each with its own pattern; nothing shows how many exist.</span></div>
+          <div><strong>Coerce decoy vault</strong><span>A believable vault to open when someone forces you.</span></div>
+          <div><strong>Fotos de intrusos</strong><span>From the third wrong pattern in a row, see who tried.</span></div>
+          <div><strong>Lockout that can't be skipped</strong><span>Growing waits after 4 wrong patterns; clock changes don't help.</span></div>
+          <div><strong>Calculator or custom icon</strong><span>Looks like a working calculator, or anything you choose.</span></div>
+          <div><strong>Screenshots blocked</strong><span>Nothing on screen can be captured, even in recent apps.</span></div>
+          <div><strong>9-word recovery phrase</strong><span>The only spare key, and it's yours alone.</span></div>
+          <div><strong>Encrypted backups you hold</strong><span>Weekly or monthly, to a folder you pick; restore on any phone.</span></div>
         </div>
         <!--/shared-->
 

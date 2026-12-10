@@ -68,8 +68,12 @@ for (const brand of ["Sealcloak", "Android", "Google Play", "PERMIT", "AES-256"]
 
 // ---- Actually translated: little English left
 const enWords = new Set(text(src.body).toLowerCase().match(/[a-z]{4,}/g) || []);
-const KEEP = new Set(["sealcloak", "android", "google", "play", "permit", "samsung", "xiaomi", "redmi", "oppo", "realme", "oneplus", "vivo", "pixel", "motorola", "whatsapp", "keepsafe", "drive", "jpeg", "heic", "exif", "argon2id", "keystore", "secure", "folder", "private", "space", "locked", "photos", "files", "safe", "gallery", "album", "settings", "galaxy", "poco", "nothing", "infinix", "tecno", "iqoo", "nova", "gcm", "lockmypix", "vaulty", "calculator"]);
-const trText = text(tr.body) + " " + (tr.meta.faq || []).map((f) => `${f.q} ${f.a}`).join(" ");
+const KEEP = new Set(["sealcloak", "android", "google", "play", "permit", "samsung", "xiaomi", "redmi", "oppo", "realme", "oneplus", "vivo", "pixel", "motorola", "whatsapp", "keepsafe", "drive", "jpeg", "heic", "exif", "argon2id", "keystore", "secure", "folder", "private", "space", "locked", "photos", "files", "safe", "gallery", "album", "settings", "galaxy", "poco", "nothing", "infinix", "tecno", "iqoo", "nova", "gcm", "lockmypix", "vaulty", "calculator", "coerce", "argon",
+  // loanwords that Spanish, Portuguese, Indonesian, Turkish and Vietnamese use as they are
+  "internet", "online", "offline", "backup", "backups", "cloud", "apps"]);
+// Other products' names stay in English (Hide It Pro disguises itself as "Audio Manager"), so they don't count.
+const NAMES = /\b(hide it pro|audio manager|calculator vault|gallery vault|vault hide pics|calculator lock|files by google|find hub|one ui|moto secure)\b/gi;
+const trText = (text(tr.body) + " " + (tr.meta.faq || []).map((f) => `${f.q} ${f.a}`).join(" ")).replace(NAMES, " ");
 const trTokens = trText.toLowerCase().match(/[\p{L}]+/gu) || [];
 const leftover = trTokens.filter((w) => w.length >= 4 && enWords.has(w) && !KEEP.has(w));
 const share = leftover.length / (trTokens.length || 1);

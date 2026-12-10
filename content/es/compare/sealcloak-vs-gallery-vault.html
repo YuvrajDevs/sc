@@ -3,23 +3,40 @@
   "navTitle": "Sealcloak vs Gallery Vault",
   "description": "Gallery Vault incluye un navegador y un descargador de videos junto a su bóveda. Sealcloak es una bóveda enfocada y sin conexión que no comparte datos. Compáralas aquí.",
   "keyword": "alternativa a gallery vault",
-  "alsoTargets": ["sealcloak vs gallery vault", "opiniones de gallery vault", "es segura gallery vault", "apps como gallery vault"],
+  "alsoTargets": [
+    "sealcloak vs gallery vault",
+    "opiniones de gallery vault",
+    "es segura gallery vault",
+    "apps como gallery vault"
+  ],
   "summary": "Una bóveda todo en uno con navegador frente a una bóveda enfocada y sin conexión.",
   "date": "2026-11-08",
-  "readMins": 7,
+  "readMins": 5,
   "nav": "guides",
-  "sourceHash": "2c4915bc1824",
   "faq": [
-    {"q": "¿Es segura Gallery Vault?", "a": "Gallery Vault cifra los archivos ocultos y tiene alertas de intrusión, un código falso y un icono oculto, con más de 50 millones de instalaciones. Su sección de seguridad de los datos en Play dice que recopila la ubicación aproximada y comparte ID del dispositivo e interacciones con la app, incluso para publicidad."},
-    {"q": "¿Gallery Vault tiene un navegador privado?", "a": "Sí. Su ficha incluye un navegador web privado y descargadores de videos de sitios web y apps sociales. Sealcloak no incluye navegador; se enfoca solo en la bóveda."},
-    {"q": "¿Cuál es mejor para un teléfono compartido, Gallery Vault o Sealcloak?", "a": "Ambas pueden ocultar su icono y mostrar contenido señuelo. Sealcloak suma hasta tres bóvedas independientes con patrones distintos y nada que muestre cuántas existen, además de un disfraz de calculadora."},
-    {"q": "¿Puedo pasar mis archivos de Gallery Vault a Sealcloak?", "a": "Sí. Vuelve a mostrar los archivos en Gallery Vault para que se descifren al almacenamiento normal, añádelos a Sealcloak, revísalos y luego borra las copias que queden y vacía la papelera."}
-  ]
+    {
+      "q": "¿Es segura Gallery Vault?",
+      "a": "Gallery Vault cifra los archivos ocultos y tiene alertas de intrusión, un código falso y un icono oculto, con más de 50 millones de instalaciones. Su sección de seguridad de los datos en Play dice que recopila la ubicación aproximada y comparte ID del dispositivo e interacciones con la app, incluso para publicidad."
+    },
+    {
+      "q": "¿Gallery Vault tiene un navegador privado?",
+      "a": "Sí. Su ficha incluye un navegador web privado y descargadores de videos de sitios web y apps sociales. Sealcloak no incluye navegador; se enfoca solo en la bóveda."
+    },
+    {
+      "q": "¿Cuál es mejor para un teléfono compartido, Gallery Vault o Sealcloak?",
+      "a": "Ambas pueden ocultar su icono y mostrar contenido señuelo. Sealcloak suma hasta tres bóvedas independientes con patrones distintos y nada que muestre cuántas existen, además de un disfraz de calculadora."
+    },
+    {
+      "q": "¿Puedo pasar mis archivos de Gallery Vault a Sealcloak?",
+      "a": "Sí. Vuelve a mostrar los archivos en Gallery Vault para que se descifren al almacenamiento normal, añádelos a Sealcloak, revísalos y luego borra las copias que queden y vacía la papelera."
+    }
+  ],
+  "sourceHash": "614cce37d161"
 } -->
 <section class="panel">
   <div class="panel-inner wrap">
     <article class="article">
-      <div class="meta">Comparativa · 7 min de lectura</div>
+      <div class="meta">Comparativa · 5 min de lectura</div>
       <h1>Sealcloak vs Gallery Vault: una alternativa enfocada a Gallery Vault</h1>
       <p class="lead">Gallery Vault, de ThinkYeah, es una de las apps de bóveda más instaladas en Android, con más de 50 millones de descargas. Hace muchas cosas: ocultar con cifrado, un navegador privado, un descargador de videos, soporte para tarjeta SD y alertas de intrusión. Sealcloak hace una sola cosa, mantener tus archivos a salvo, sin nada en línea. Aquí te explicamos por qué eso importa.</p>
       <div class="answer">
@@ -47,27 +64,27 @@
 
         <h2>Por qué enfocarse hace a Sealcloak más segura</h2>
         <p>Gallery Vault combina una bóveda con un navegador web, un descargador de videos y publicidad. Todo eso necesita internet, y su sección de seguridad de los datos en Play indica que recopila o comparte la ubicación aproximada y los ID del dispositivo, incluso para publicidad. Son muchas piezas en movimiento alrededor de tus archivos más privados.</p>
-        <p>Sealcloak hace un solo trabajo y lo hace sin nada añadido. Sin navegador, sin descargador, sin anuncios, sin analíticas y sin permiso de internet, así que el propio Android no deja que la app se conecte. Lo que queda es la bóveda: AES-256-GCM en cada archivo, una llave derivada del patrón, bóvedas separadas con llaves separadas, y protección para los momentos que más importan.
+        <p>Sealcloak does one job and does it with nothing attached. No browser, no downloader, no ads, no analytics and no internet permission, so Android itself won't let the app connect. What remains is the vault: AES-256-GCM on every file, a pattern-derived key, separate vaults with separate keys, and protection for the moments that matter most.
 
-        <h2>Por qué Sealcloak se mantiene pequeña</h2>
+        <h2>Why Sealcloak stays small</h2>
         <p>Cada función que se comunica con internet es también una vía para que los datos salgan del teléfono. Un navegador y un descargador necesitan acceso a la red; los anuncios y las analíticas también. Sealcloak elimina todo eso. Sin el permiso de internet, Android no la deja conectarse a ningún lado, así que el único lugar donde pueden existir tus archivos es cifrados en tu teléfono y en las copias de seguridad que tú mismo hagas.</p>
         <p>Lo que queda es una bóveda hecha con cuidado. Un <a href="{{root}}features/pattern-lock">patrón de 5×5</a> se convierte en tu llave de cifrado mediante Argon2id. Hasta tres <a href="{{root}}features/hidden-vaults">bóvedas independientes</a> tienen cada una su propio patrón y su propia llave, y nada en la app revela cuántas existen. <a href="{{root}}features/coerce">Coerce</a> abre un señuelo cuando te presionan, y <a href="{{root}}features/erase-after-wrong-patterns">borrar tras patrones incorrectos</a> está disponible para quien lo necesite, desactivado por defecto y protegido escribiendo PERMIT.</p>
 
         <!--shared-->
         <h2>Todo lo que hace Sealcloak para protegerte</h2>
         <div class="caps">
-          <div><strong>AES-256-GCM en cada archivo</strong><span>Se cifra en cuanto se añade, y cualquier alteración se detecta.</span></div>
-          <div><strong>Llave creada a partir de tu patrón</strong><span>Argon2id convierte tu patrón en la llave; nunca se guarda.</span></div>
-          <div><strong>Sin permiso de internet</strong><span>El propio Android impide que la app se conecte a cualquier lugar.</span></div>
-          <div><strong>Sin cuenta, sin recopilar datos</strong><span>Sin correo, sin analíticas, sin anuncios, sin reportes de fallos.</span></div>
-          <div><strong>Hasta 3 bóvedas ocultas</strong><span>Cada una con su propio patrón; nada muestra cuántas existen.</span></div>
-          <div><strong>Bóveda señuelo Coerce</strong><span>Una bóveda creíble para abrir cuando alguien te obliga.</span></div>
-          <div><strong>Fotos de intrusos</strong><span>A partir del tercer patrón incorrecto seguido, ve quién lo intentó.</span></div>
-          <div><strong>Bloqueo que no se puede saltar</strong><span>Esperas cada vez más largas tras 4 patrones incorrectos; cambiar la hora no sirve.</span></div>
-          <div><strong>Calculadora o icono personalizado</strong><span>Se ve como una calculadora que funciona, o como lo que tú elijas.</span></div>
-          <div><strong>Capturas de pantalla bloqueadas</strong><span>Nada en pantalla se puede capturar, ni siquiera en apps recientes.</span></div>
-          <div><strong>Frase de recuperación de 9 palabras</strong><span>La única llave de repuesto, y solo tú la tienes.</span></div>
-          <div><strong>Copias de seguridad cifradas que guardas tú</strong><span>Semanales o mensuales, en la carpeta que elijas; restáuralas en cualquier teléfono.</span></div>
+          <div><strong>AES-256-GCM on every file</strong><span>Encrypted the moment it's added, and tamper-evident.</span></div>
+          <div><strong>Key made from your pattern</strong><span>Argon2id turns your pattern into the key; it's never stored.</span></div>
+          <div><strong>Sin permiso de internet</strong><span>Android itself stops the app from connecting anywhere.</span></div>
+          <div><strong>No account, no data collected</strong><span>No email, no analytics, no ads, no crash reports.</span></div>
+          <div><strong>Up to 3 hidden vaults</strong><span>Each with its own pattern; nothing shows how many exist.</span></div>
+          <div><strong>Coerce decoy vault</strong><span>A believable vault to open when someone forces you.</span></div>
+          <div><strong>Fotos de intrusos</strong><span>From the third wrong pattern in a row, see who tried.</span></div>
+          <div><strong>Lockout that can't be skipped</strong><span>Growing waits after 4 wrong patterns; clock changes don't help.</span></div>
+          <div><strong>Calculator or custom icon</strong><span>Looks like a working calculator, or anything you choose.</span></div>
+          <div><strong>Screenshots blocked</strong><span>Nothing on screen can be captured, even in recent apps.</span></div>
+          <div><strong>9-word recovery phrase</strong><span>The only spare key, and it's yours alone.</span></div>
+          <div><strong>Encrypted backups you hold</strong><span>Weekly or monthly, to a folder you pick; restore on any phone.</span></div>
         </div>
         <!--/shared-->
 

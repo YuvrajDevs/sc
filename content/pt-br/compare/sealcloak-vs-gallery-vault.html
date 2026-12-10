@@ -3,23 +3,40 @@
   "navTitle": "Sealcloak vs Gallery Vault",
   "description": "O Gallery Vault junta navegador e baixador de vídeos ao cofre. O Sealcloak é um cofre focado e offline, sem dados compartilhados. Compare os dois com honestidade.",
   "keyword": "alternativa ao gallery vault",
-  "alsoTargets": ["sealcloak vs gallery vault", "gallery vault é confiável", "gallery vault é seguro", "apps parecidos com gallery vault"],
+  "alsoTargets": [
+    "sealcloak vs gallery vault",
+    "gallery vault é confiável",
+    "gallery vault é seguro",
+    "apps parecidos com gallery vault"
+  ],
   "summary": "Um cofre tudo-em-um com navegador versus um cofre focado e offline.",
   "date": "2026-11-08",
-  "readMins": 7,
+  "readMins": 5,
   "nav": "guides",
-  "sourceHash": "2c4915bc1824",
   "faq": [
-    {"q": "O Gallery Vault é seguro?", "a": "O Gallery Vault criptografa os arquivos ocultos e tem alertas de invasão, senha falsa e ícone oculto, com mais de 50 milhões de instalações. A seção de segurança dos dados dele na Play diz que ele coleta a localização aproximada e compartilha IDs do aparelho e interações com o app, inclusive para publicidade."},
-    {"q": "O Gallery Vault tem navegador privado?", "a": "Sim. A página dele inclui um navegador privado e baixadores de vídeos de sites e redes sociais. O Sealcloak não inclui navegador; ele foca só no cofre."},
-    {"q": "Qual é melhor para um celular compartilhado, Gallery Vault ou Sealcloak?", "a": "Os dois podem esconder o ícone e mostrar conteúdo de fachada. O Sealcloak acrescenta até três cofres independentes com padrões separados, sem nada que mostre quantos existem, além de um disfarce de calculadora."},
-    {"q": "Posso passar meus arquivos do Gallery Vault para o Sealcloak?", "a": "Sim. Reexiba os arquivos no Gallery Vault para que sejam descriptografados de volta ao armazenamento normal, adicione ao Sealcloak, confira, e depois apague as cópias que sobraram e esvazie a lixeira."}
-  ]
+    {
+      "q": "O Gallery Vault é seguro?",
+      "a": "O Gallery Vault criptografa os arquivos ocultos e tem alertas de invasão, senha falsa e ícone oculto, com mais de 50 milhões de instalações. A seção de segurança dos dados dele na Play diz que ele coleta a localização aproximada e compartilha IDs do aparelho e interações com o app, inclusive para publicidade."
+    },
+    {
+      "q": "O Gallery Vault tem navegador privado?",
+      "a": "Sim. A página dele inclui um navegador privado e baixadores de vídeos de sites e redes sociais. O Sealcloak não inclui navegador; ele foca só no cofre."
+    },
+    {
+      "q": "Qual é melhor para um celular compartilhado, Gallery Vault ou Sealcloak?",
+      "a": "Os dois podem esconder o ícone e mostrar conteúdo de fachada. O Sealcloak acrescenta até três cofres independentes com padrões separados, sem nada que mostre quantos existem, além de um disfarce de calculadora."
+    },
+    {
+      "q": "Posso passar meus arquivos do Gallery Vault para o Sealcloak?",
+      "a": "Sim. Reexiba os arquivos no Gallery Vault para que sejam descriptografados de volta ao armazenamento normal, adicione ao Sealcloak, confira, e depois apague as cópias que sobraram e esvazie a lixeira."
+    }
+  ],
+  "sourceHash": "614cce37d161"
 } -->
 <section class="panel">
   <div class="panel-inner wrap">
     <article class="article">
-      <div class="meta">Comparar · 7 min de leitura</div>
+      <div class="meta">Comparar · 5 min de leitura</div>
       <h1>Sealcloak vs Gallery Vault: uma alternativa focada ao Gallery Vault</h1>
       <p class="lead">O Gallery Vault, da ThinkYeah, é um dos apps de cofre mais instalados no Android, com mais de 50 milhões de downloads. Ele faz muita coisa: ocultação criptografada, navegador privado, baixador de vídeos, suporte a cartão SD e alertas de invasão. O Sealcloak faz uma coisa só, manter seus arquivos seguros, sem nada online. Veja por que isso importa.</p>
       <div class="answer">
@@ -47,27 +64,27 @@
 
         <h2>Por que o foco deixa o Sealcloak mais seguro</h2>
         <p>O Gallery Vault junta um cofre com um navegador, um baixador de vídeos e publicidade. Cada uma dessas coisas precisa de internet, e a seção de segurança dos dados dele na Play lista a localização aproximada e IDs do aparelho coletados ou compartilhados, inclusive para publicidade. São muitas peças em movimento em volta dos seus arquivos mais privados.</p>
-        <p>O Sealcloak faz um trabalho só, e sem nada pendurado. Sem navegador, sem baixador, sem anúncios, sem analytics e sem permissão de internet, então o próprio Android não deixa o app se conectar. O que sobra é o cofre: AES-256-GCM em cada arquivo, uma chave derivada do padrão, cofres separados com chaves separadas, e proteção para os momentos que mais importam.
+        <p>Sealcloak does one job and does it with nothing attached. No browser, no downloader, no ads, no analytics and no internet permission, so Android itself won't let the app connect. What remains is the vault: AES-256-GCM on every file, a pattern-derived key, separate vaults with separate keys, and protection for the moments that matter most.
 
-        <h2>Por que o Sealcloak continua pequeno</h2>
+        <h2>Why Sealcloak stays small</h2>
         <p>Todo recurso que conversa com a internet também é um caminho para dados saírem do celular. Um navegador e um baixador precisam de acesso à rede; anúncios e analytics também. O Sealcloak tira tudo isso. Sem a permissão de internet, o Android não deixa que ele se conecte a lugar nenhum, então o único lugar onde seus arquivos podem existir é criptografados no seu celular e nos backups que você mesmo faz.</p>
         <p>O que fica é um cofre feito com cuidado. Um <a href="{{root}}features/pattern-lock">padrão 5×5</a> vira sua chave de criptografia por meio do Argon2id. Até três <a href="{{root}}features/hidden-vaults">cofres independentes</a> têm cada um seu próprio padrão e sua chave, e nada no app revela quantos existem. O <a href="{{root}}features/coerce">Coerce</a> abre um cofre de fachada quando você é pressionado, e o recurso de <a href="{{root}}features/erase-after-wrong-patterns">apagar após padrões errados</a> está disponível para quem precisa, desativado por padrão e protegido pela digitação de PERMIT.</p>
 
         <!--shared-->
         <h2>Tudo o que o Sealcloak faz para manter você seguro</h2>
         <div class="caps">
-          <div><strong>AES-256-GCM em cada arquivo</strong><span>Criptografado no momento em que é adicionado, e à prova de adulteração.</span></div>
-          <div><strong>Chave gerada a partir do seu padrão</strong><span>O Argon2id transforma seu padrão na chave; ela nunca é guardada.</span></div>
-          <div><strong>Sem permissão de internet</strong><span>O próprio Android impede o app de se conectar a qualquer lugar.</span></div>
-          <div><strong>Sem conta, sem coleta de dados</strong><span>Sem e-mail, sem analytics, sem anúncios, sem relatórios de falhas.</span></div>
-          <div><strong>Até 3 cofres ocultos</strong><span>Cada um com seu próprio padrão; nada mostra quantos existem.</span></div>
-          <div><strong>Cofre de fachada Coerce</strong><span>Um cofre convincente para abrir quando alguém obrigar você.</span></div>
-          <div><strong>Fotos de intrusos</strong><span>A partir do terceiro padrão errado seguido, veja quem tentou.</span></div>
-          <div><strong>Bloqueio que não dá para pular</strong><span>Esperas cada vez maiores depois de 4 padrões errados; mudar o relógio não ajuda.</span></div>
-          <div><strong>Calculadora ou ícone personalizado</strong><span>Parece uma calculadora que funciona, ou o que você escolher.</span></div>
-          <div><strong>Capturas de tela bloqueadas</strong><span>Nada na tela pode ser capturado, nem nos apps recentes.</span></div>
-          <div><strong>Frase de recuperação de 9 palavras</strong><span>A única chave reserva, e ela é só sua.</span></div>
-          <div><strong>Backups criptografados que ficam com você</strong><span>Semanais ou mensais, numa pasta que você escolhe; restaure em qualquer celular.</span></div>
+          <div><strong>AES-256-GCM on every file</strong><span>Encrypted the moment it's added, and tamper-evident.</span></div>
+          <div><strong>Key made from your pattern</strong><span>Argon2id turns your pattern into the key; it's never stored.</span></div>
+          <div><strong>Sem permissão de internet</strong><span>Android itself stops the app from connecting anywhere.</span></div>
+          <div><strong>No account, no data collected</strong><span>No email, no analytics, no ads, no crash reports.</span></div>
+          <div><strong>Up to 3 hidden vaults</strong><span>Each with its own pattern; nothing shows how many exist.</span></div>
+          <div><strong>Coerce decoy vault</strong><span>A believable vault to open when someone forces you.</span></div>
+          <div><strong>Fotos de intrusos</strong><span>From the third wrong pattern in a row, see who tried.</span></div>
+          <div><strong>Lockout that can't be skipped</strong><span>Growing waits after 4 wrong patterns; clock changes don't help.</span></div>
+          <div><strong>Calculator or custom icon</strong><span>Looks like a working calculator, or anything you choose.</span></div>
+          <div><strong>Screenshots blocked</strong><span>Nothing on screen can be captured, even in recent apps.</span></div>
+          <div><strong>9-word recovery phrase</strong><span>The only spare key, and it's yours alone.</span></div>
+          <div><strong>Encrypted backups you hold</strong><span>Weekly or monthly, to a folder you pick; restore on any phone.</span></div>
         </div>
         <!--/shared-->
 
