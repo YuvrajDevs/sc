@@ -1,0 +1,169 @@
+<!--meta {
+  "title": "Android klasör kilitleme: Gerçekten koruyan 6 yol",
+  "navTitle": "Android'de klasör kilitleme",
+  "description": "Android'de klasör kilitleme: Samsung Güvenli Klasör, Xiaomi gizli dosyalar, Özel alan veya klasör kilitleme uygulaması ve hangilerinin dosyaları gerçekten şifrelediği.",
+  "keyword": "android klasör kilitleme",
+  "alsoTargets": [
+    "klasöre şifre koyma android",
+    "telefonda klasör kilitleme",
+    "klasör kilitleme uygulaması",
+    "android klasör şifreleme",
+    "uygulamasız klasör kilitleme"
+  ],
+  "summary": "Yerleşik güvenli klasörler, Özel alan, .nomedia hilesi ve klasör kilitleme uygulamaları; her birinin açıkta bıraktığı şeyler.",
+  "date": "2026-11-08",
+  "readMins": 8,
+  "nav": "guides",
+  "steps": [
+    "Klasörü sadece gizlemek mi yoksa gerçekten şifrelemek mi istediğine karar ver",
+    "Telefonunda Güvenli Klasör veya gizli dosyalar gibi yerleşik bir güvenli alan olup olmadığına bak",
+    "Klasörü yerinde kilitlemek yerine dosyaları içine taşı",
+    "Telefonunda yerleşik bir seçenek yoksa şifreleme yapan bir klasör kilitleme uygulaması kullan",
+    "Eski klasörün boş olduğunu kontrol et ve şifreli bir yedek al"
+  ],
+  "faq": [
+    {
+      "q": "Android'de uygulama olmadan klasöre şifre koyabilir miyim?",
+      "a": "Normal bir klasöre koyamazsın. Android'de tek bir klasörü olduğu yerde şifreyle korumak için bir ayar yok. Hiçbir şey yüklemeden yapabileceğin şey, telefonunun kendi güvenli alanını (Samsung'da Güvenli Klasör, Xiaomi'de gizli dosyalar, OPPO, realme ve OnePlus'ta Private Safe) veya Android 15'in Özel alanını kullanıp dosyaları oraya taşımak."
+    },
+    {
+      "q": "Klasör adının başına nokta koymak veya .nomedia dosyası klasörü kilitler mi?",
+      "a": "Hayır. Adın başındaki nokta veya bir .nomedia dosyası, sadece galerinin ve bazı dosya yöneticilerinin içeriği göstermesini engeller. Gizli dosyaları gösterme seçeneği açık her dosya yöneticisi ve USB ile bağlanan her bilgisayar onu şifre sormadan açar."
+    },
+    {
+      "q": "Android için en iyi klasör kilitleme uygulaması hangisi?",
+      "a": "Dosyaların kendisini şifreleyen, ekran kilidinden ayrı bir kilit kullanan, hesap istemeyen ve yazıp saklayabileceğin bir kurtarma kodu veren bir uygulama seç. Dosyaları sadece bir şifre ekranının arkasına saklayan uygulamalardan uzak dur, çünkü dosya yöneticisiyle dosyalar okunabilir kalır."
+    },
+    {
+      "q": "Klasör kilitleme uygulamasını kaldırırsam dosyalarıma ne olur?",
+      "a": "Şifreleme yapan bir uygulamada, önceden yedek almadıysan veya dosyaları dışarı çıkarmadıysan dosyalar uygulamayla birlikte gider. Yerleşik güvenli klasörler de fabrika ayarlarına sıfırlamayla silinebilir. Kaldırmadan veya sıfırlamadan önce dosyaları her zaman dışarı çıkar ya da yedekle."
+    },
+    {
+      "q": "Android'de SD karttaki bir klasörü kilitleyebilir miyim?",
+      "a": "Yerleşik güvenli klasörler genelde klasörü SD kartta kilitlemek yerine dosyaları korunan dahili depolamaya kopyalar. Kartta kalan dosyalar her kart okuyucuda okunabilir. Bu yüzden onları şifreli bir kasaya taşı ve karttaki kopyaları sil."
+    }
+  ],
+  "sourceHash": "37b2fa9f342e"
+} -->
+<section class="panel">
+  <div class="panel-inner wrap">
+    <article class="article">
+      <div class="meta">Rehber · 8 dk okuma</div>
+      <h1>Android'de klasör kilitleme</h1>
+      <p class="lead">Taramalar, makbuzlar, sesli notlar veya fotoğraflarla dolu bir klasörün var ve önüne bir kilit istiyorsun. Android bunu olması gerekenden zor yapıyor. Bu rehber, telefonunda zaten olanlarla Android'de bir klasörü nasıl kilitleyeceğini, bir klasör kilitleme uygulamasının neler eklediğini ve hangi yöntemlerin dosyaları hâlâ okunabilir bıraktığını gösteriyor.</p>
+      <div class="answer">
+        <div class="eyebrow">Kısa cevap</div>
+        <p>Android, normal bir klasörü olduğu yerde şifreyle koruyamaz. Bir klasörü kilitlemek için dosyalarını korunan bir alana taşı: Samsung Güvenli Klasör, Xiaomi dosya yöneticisindeki gizli dosyalar, OPPO, realme ve OnePlus'ta Private Safe, Android 15'in Özel alanı veya bir klasör kilitleme uygulaması. Biri telefonun depolamasını bir dosya yöneticisi ya da bilgisayarla açtığında dosyaları okunamaz tutan sadece şifreleme yapan seçeneklerdir.</p>
+      </div>
+      <div class="prose">
+        <h2>Klasörü neden doğrudan kilitleyemiyorsun</h2>
+        <p>Bilgisayarda bir klasöre sağ tıklayıp onu korursun. Android'in ortak depolaması böyle çalışmaz. Dosya erişimi olan her uygulama ve telefonu bağladığın her bilgisayar aynı klasörleri görür. Sistemde klasör başına şifre diye bir şey yok.</p>
+        <p>Bu yüzden aşağıdaki her yöntem iki şeyden birini yapar:</p>
+        <ul>
+          <li><strong>Dosyaları diğer uygulamaların erişemediği bir yere taşır</strong>, bir kilidin arkasına. Güvenli Klasör, gizli dosyalar, Private Safe ve Özel alan bunu yapar.</li>
+          <li><strong>Dosyaları şifreli veriye çevirir</strong>; bu veriyi sadece senin anahtarına sahip bir uygulama okuyabilir. Gerçek bir kasa bunu yapar.</li>
+        </ul>
+        <p>Üçüncü bir hile grubu klasörü sadece <em>gizler</em>. Galeriyi toparlamak için işe yarar ama kilit değildir.</p>
+
+        <h2>Telefonunun yerleşik özellikleriyle klasör kilitleme</h2>
+        <p>Menü adları yazılım sürümleri arasında değişir. Bir adım ekranındakiyle uyuşmazsa Ayarlar'da özelliğin adını ara.</p>
+
+        <h3>Samsung Galaxy: Güvenli Klasör</h3>
+        <ol>
+          <li><strong>Güvenli Klasör</strong>'ü aç ve kilidini kaldır. Kurulu değilse Ayarlar'da "Güvenli Klasör" diye ara. Bir Samsung hesabı ister.</li>
+          <li><strong>Diğer seçenekler (⋮)</strong>'e, sonra <strong>Dosya ekle</strong>'ye dokun.</li>
+          <li>Bir kategori ya da <strong>Dosyalarım</strong>'ı seçerek kilitlemek istediğin klasöre git.</li>
+          <li>Dosyaları seç ve <strong>Kopyala</strong> yerine <strong>Taşı</strong>'yı seç; böylece geride bir şey kalmaz.</li>
+        </ol>
+        <p>Tersinden de yapabilirsin: <strong>Dosyalarım</strong> veya <strong>Galeri</strong>'de öğeleri seç, <strong>Daha fazla</strong>'ya dokun ve <strong>Güvenli Klasöre taşı</strong>'yı seç. Samsung'a göre bu sadece kendi uygulamalarından çalışır. Taşıdıklarını bulmak için Güvenli Klasör'ün içindeki kendi <strong>Dosyalarım</strong> uygulamasını aç.</p>
+
+        <h3>Xiaomi, Redmi ve POCO: gizli dosyalar</h3>
+        <ol>
+          <li><strong>Ayarlar</strong>'da parmak izi ve ekran kilidi bölümünü aç ve bir <strong>gizlilik şifresi</strong> belirle.</li>
+          <li><strong>Dosya yöneticisi</strong>'ni aç, bir dosyaya veya klasöre basılı tut, <strong>Daha fazla</strong>'ya dokun ve <strong>Gizli yap</strong>'ı seç.</li>
+          <li>Tekrar açmak için dosya yöneticisinin ana ekranına git, aşağı çekip bırak ve gizlilik şifreni gir.</li>
+        </ol>
+
+        <h3>OPPO, realme ve OnePlus: Private Safe</h3>
+        <p>ColorOS, realme UI ve OxygenOS'ta <strong>Ayarlar → Güvenlik ve gizlilik</strong> altında <strong>Private Safe</strong> var (tam ifade değişebilir). Bir gizlilik şifresi belirledikten sonra dosya yöneticisinde dosyaları gizli olarak işaretleyebilirsin ve kasaya taşınırlar.</p>
+
+        <h3>Android 15 ve sonrası: Özel alan</h3>
+        <p><strong>Ayarlar → Güvenlik ve gizlilik → Özel alan</strong>, kendi kilidi olan ayrı ve kilitli bir profil oluşturur. İçine bir dosya yöneticisi yükle ve dosyaları orada tut. Alan kilitliyken ana profil onun uygulamalarına ve dosyalarına erişemez. Güçlü bir seçenek ama koca bir ikinci profil ve henüz her telefonda yok.</p>
+
+        <h3>Her telefon: Files by Google Güvenli klasör</h3>
+        <p>Ücretsiz <strong>Files by Google</strong> uygulamasında <strong>Göz at → Koleksiyonlar</strong> altında bir <strong>Güvenli klasör</strong> var. Bir PIN veya desen belirle, dosyaları seç, <strong>Diğer</strong>'e dokun ve <strong>Güvenli klasöre taşı</strong>'yı seç. İçindeki dosyalar başka uygulamalarda görünmez. İki uyarı: Sadece içine taşıdığın dosyaları korur ve Google, uygulamayı kaldırmanın veya verilerini temizlemenin içeriği silebileceği konusunda uyarıyor. O yüzden başka bir yerde bir kopya tut.</p>
+
+        <h2>Uygulamasız klasör kilitleme: gizleme hileleri</h2>
+        <p>"Uygulamasız klasör kilitleme" sık yapılan bir arama. Bu yöntemlerin gerçekte yaptığı şu.</p>
+        <ul>
+          <li><strong>Klasör adının başına nokta koy</strong> (örneğin <code>.receipts</code>). Çoğu dosya yöneticisi "gizli dosyaları göster"i açana kadar onu gizler. Tek dokunuşla geri alınır.</li>
+          <li><strong>Klasöre boş bir <code>.nomedia</code> dosyası koy.</strong> Galeri uygulamaları onu taramayı bırakır. Dosya yöneticileri ve bilgisayarlar fotoğrafları yine normal şekilde açar.</li>
+          <li><strong>Galeride bir albümü gizle.</strong> Albüm kutucuğu kaybolur; dosyalar ne taşınır ne de kilitlenir.</li>
+        </ul>
+        <p>Bu hilelerin hiçbirini geri almak için şifre gerekmez. Hızlı bir bakışı engellerler, o kadar. Derdin özellikle fotoğraflarsa, <a href="{{root}}guides/gallery-lock-android">galeri kilitleme rehberimiz</a> her markanın gizli albümünü anlatıyor.</p>
+
+        <h2>Tüm yöntemlerin karşılaştırması</h2>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Yöntem</th><th>Telefonlar</th><th>Şifre ister</th><th>Dosyalar şifreli</th><th>Ana risk</th></tr></thead>
+          <tbody>
+            <tr><td>Adda nokta veya .nomedia</td><td>Hepsi</td><td>Hayır</td><td>Hayır</td><td>Her dosya yöneticisi gösterir</td></tr>
+            <tr><td>Samsung Güvenli Klasör</td><td>Galaxy</td><td>Evet, ayrı bir tane</td><td>Evet</td><td>Samsung hesabı ister</td></tr>
+            <tr><td>Xiaomi gizli dosyalar</td><td>Xiaomi, Redmi, POCO</td><td>Gizlilik şifresi</td><td>Xiaomi buna şifreleme diyor</td><td>Markaya özel</td></tr>
+            <tr><td>Private Safe</td><td>OPPO, realme, OnePlus</td><td>Gizlilik şifresi</td><td>Sürüme göre değişir</td><td>Markaya özel</td></tr>
+            <tr><td>Özel alan</td><td>Android 15+</td><td>Evet, ayrı bir tane</td><td>Evet</td><td>Sadece yeni telefonlar</td></tr>
+            <tr><td>Files by Google Güvenli klasör</td><td>Hepsi</td><td>PIN veya desen</td><td>Belirtilmemiş</td><td>Kaldırmak veya verileri temizlemek dosyaları silebilir</td></tr>
+            <tr><td>Klasör kilitleme uygulaması</td><td>Hepsi</td><td>Evet, ayrı bir tane</td><td>Sadece uygulama söylüyorsa</td><td>Çoğu dosyaları sadece gizler</td></tr>
+          </tbody>
+        </table></div>
+
+        <h2>"Şifreli" neyi değiştirir ve klasörlerde neden önemlidir</h2>
+        <p>Kilit, bir uygulamayı kimin açabileceğini belirler. Şifreleme, dosyalar nereye giderse gitsin onları kimin okuyabileceğini belirler. Fark gerçek durumlarda ortaya çıkar:</p>
+        <ul>
+          <li><strong>Telefonu şarj etmek veya müzik kopyalamak için bir bilgisayara bağlarsın.</strong> Gizli bir klasör dosya listesinde açıkça durur. Şifreli bir dosya anlamsız veridir.</li>
+          <li><strong>Telefonu dosya yöneticisi uygulaması olan birine verirsin.</strong> Dosyaları sadece adı değiştirilmiş bir klasöre taşıyan klasör kilitleme uygulamaları bir dakikada bulunur.</li>
+          <li><strong>Telefon kilitsizken kaybolur veya tamire gider.</strong> Telefonun kendisi açıkken sadece şifreli dosyalar gizli kalır.</li>
+        </ul>
+        <p>"Android klasör şifreleme" gibi aramalar aslında tam olarak bunu sorar: Uygulama dosyaları okunamaz mı yapıyor, yoksa sadece saklıyor mu? Uygulamanın mağaza sayfası veya web sitesi bunu açıkça yanıtlamalı. Sadece "güvenli" veya "gizli" diyorsa saklama yaptığını varsay.</p>
+
+        {{cta}}
+
+        <h2>Klasör kilitleme uygulaması seçmek</h2>
+        <p>Telefonunda yerleşik bir güvenli alan yoksa veya her telefonda aynı kilidi istiyorsan, geriye bir uygulama kalır. İçi gizli dosyalarla dolu bir klasörü ona emanet etmeden önce şunları kontrol et:</p>
+        <ul>
+          <li><strong>Dosyalar telefonda şifrelenir</strong>, sadece taşınmaz.</li>
+          <li><strong>Ekran kilidin olmayan bir kilit</strong>; böylece telefon PIN'ini bilenler yine de giremez.</li>
+          <li><strong>Hesap yok, yükleme yok.</strong> Ayrıntılar <a href="{{root}}guides/photo-vault-app-without-account">hesap gerektirmeyen fotoğraf kasası uygulamaları</a> yazısında.</li>
+          <li><strong>Yazıp saklayabileceğin bir kurtarma kodu</strong> ve kontrolü sende olan şifreli yedekler.</li>
+          <li><strong>Uygulama içinde klasörler</strong>; böylece düzenin taşıma sırasında bozulmaz.</li>
+        </ul>
+        <p>Sealcloak bu şekilde yapılmış bir uygulama. Eklediğin dosyalar telefonda AES-256-GCM ile şifrelenir, kasa kendine ait bir 5×5 desenle açılır (parmak izi isteğe bağlı) ve hesap yoktur, internet izni de hiç yoktur. İçinde klasörler oluşturabilir; fotoğrafları, videoları, PDF'leri ve diğer belgeleri, sesleri ve metin notlarını saklayabilirsin; arama yapabilir, klasörler arasında taşıyıp kopyalayabilirsin. Deseni unutursan 9 kelimelik bir kurtarma ifadesi seni tekrar içeri alır. Bir klasörü olduğu yerde kilitleyemez: Dosyaları kasaya eklersin, açıldıklarını kontrol edersin, sonra orijinalleri kendin silersin. Ücretsiz plan 100 fotoğraf, 10 video, 10 belge ve 10 ses dosyası alır; Pro sınırları kaldırır (bkz. <a href="{{root}}features">tüm özellikler</a>). <a href="{{root}}security">Güvenlik sayfası</a> şifrelemeyi ayrıntılı anlatıyor.</p>
+
+        <h2>Sealcloak ile klasör kilitleme, adım adım</h2>
+        <ol>
+          <li>Sealcloak'ı yükle ve 5×5 ızgarada en az 6 noktalı bir desen çiz.</li>
+          <li>9 kelimelik kurtarma ifadesini kâğıda yaz ve güvenli bir yerde sakla.</li>
+          <li>Kasada kilitlediğin klasörle aynı adı taşıyan bir klasör oluştur.</li>
+          <li><strong>+</strong>'ya dokun ve dosyaları ekle: görseller, videolar, belgeler veya ses.</li>
+          <li>Kontrol için birkaçını aç, sonra orijinalleri telefonunun dosya yöneticisinden sil.</li>
+          <li>Seçtiğin bir klasöre şifreli yedek ayarla; elle ya da zamanlamayla haftalık veya aylık.</li>
+        </ol>
+        <p>Kâğıt belgeler galeriye hiç dokunmadan içeri girer: Yerleşik tarayıcı doğrudan kasanın içinde PDF oluşturur. Uygulamanın kendisinin de dikkat çekmemesini istiyorsan <a href="{{root}}guides/hide-apps-on-android">Android'de uygulama gizleme</a> yazısına bak.</p>
+
+        <h2>Kaçınman gereken hatalar</h2>
+        <ul>
+          <li><strong>Taşımak yerine kopyalamak.</strong> Kilitsiz orijinaller olduğu yerde kalır. Sonra eski klasörü, İndirilenler'i ve WhatsApp medya klasörlerini kontrol et.</li>
+          <li><strong>Noktaya veya .nomedia'ya güvenmek.</strong> Bu bir perde, kilit değil.</li>
+          <li><strong>Telefonun PIN'ini tekrar kullanmak.</strong> Telefonun kilidini açarken seni gören, anahtarı da görmüş olur.</li>
+          <li><strong>Yedek almamak.</strong> Güvenli klasörler ve kasa uygulamaları telefonda durur. Sıfırlama, kaldırma veya kaybolan bir telefon onları da götürür.</li>
+          <li><strong>Kurtarma kodunu kaybetmek.</strong> Gerçekten şifreleme yapan uygulamalar erişimini senin için sıfırlayamaz.</li>
+        </ul>
+
+        <h2>Sonuç</h2>
+        <p>Android'de bir klasörü olduğu yerde şifreyle koruyamazsın ama içindekileri kilitli bir yere taşıyabilirsin. Samsung, Xiaomi, OPPO, realme ve OnePlus'ta yerleşik güvenli alan iyi ve ücretsiz bir başlangıç. Android 15 ve sonrasında Özel alan tamamen ayrı bir profil sunuyor. Her telefonda aynı çalışan ve dosyaları uygulamanın dışında da şifreli tutan bir kilit için şifrelemesini açıkça belirten bir kasa kullan. Sadece fotoğraflar mı? <a href="{{root}}guides/how-to-hide-photos-on-android">Android'de fotoğraf gizleme</a> ile başla.</p>
+        <p>Klasör iş için de kullandığın bir telefondaysa, önce <a href="{{root}}scenarios/personal-photos-on-work-phone">işvereninin iş telefonunda neler görebildiğine</a> bak.</p>
+        {{faq}}
+      </div>
+      {{related}}
+    </article>
+  </div>
+</section>
