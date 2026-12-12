@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T03:43:12.013Z",
+  "updated": "2026-12-12T03:33:16.536Z",
   "queries": 500,
-  "phrases": 3193,
+  "phrases": 3194,
   "queue": [
     {
       "keyword": "app lock download",
       "type": "guide",
-      "score": 234,
+      "score": 238,
       "sources": [
         "google",
         "bing"
@@ -19,7 +19,7 @@
         "itel app lock download",
         "app lock download android",
         "tecno app lock download",
-        "poco app lock download"
+        "realme app lock download"
       ]
     },
     {
@@ -64,15 +64,15 @@
       ]
     },
     {
-      "keyword": "app lock pro",
+      "keyword": "app lock enabled",
       "type": "guide",
-      "score": 70,
+      "score": 69,
       "sources": [
-        "google",
-        "bing"
+        "bing",
+        "google"
       ],
       "variants": [
-        "app lock pro android"
+        "app lock enabled android"
       ]
     },
     {
@@ -88,15 +88,15 @@
       ]
     },
     {
-      "keyword": "app lock enabled",
+      "keyword": "app lock pro",
       "type": "guide",
       "score": 68,
       "sources": [
-        "bing",
-        "google"
+        "google",
+        "bing"
       ],
       "variants": [
-        "app lock enabled android"
+        "app lock pro android"
       ]
     },
     {
@@ -108,22 +108,6 @@
         "bing"
       ],
       "variants": []
-    },
-    {
-      "keyword": "app lock honor x9d",
-      "type": "guide",
-      "score": 63,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "honor app lock",
-        "honor lock app",
-        "honor lock phone app",
-        "app lock honor",
-        "honor x9d app lock",
-        "honor phone app lock"
-      ]
     },
     {
       "keyword": "app lock vip",
@@ -150,6 +134,18 @@
       ]
     },
     {
+      "keyword": "gallery vault rob run",
+      "type": "guide",
+      "score": 60,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "gallery vault keycard rob run"
+      ]
+    },
+    {
       "keyword": "app lock login",
       "type": "guide",
       "score": 57,
@@ -158,18 +154,6 @@
         "google"
       ],
       "variants": []
-    },
-    {
-      "keyword": "gallery vault rob run",
-      "type": "guide",
-      "score": 57,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "gallery vault keycard rob run"
-      ]
     },
     {
       "keyword": "gallery lock app download old version",
@@ -237,8 +221,7 @@
       ],
       "variants": [
         "galaxy app lock",
-        "galaxy lock",
-        "app lock galaxy"
+        "galaxy lock"
       ]
     },
     {
@@ -263,31 +246,6 @@
       ]
     },
     {
-      "keyword": "app lock unlock",
-      "type": "guide",
-      "score": 43,
-      "sources": [
-        "google"
-      ],
-      "variants": [
-        "lock photo unlock",
-        "poco app lock unlock",
-        "app lock unlock code",
-        "app lock how to unlock",
-        "lock unlock picture"
-      ]
-    },
-    {
-      "keyword": "app lock application",
-      "type": "guide",
-      "score": 42,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": []
-    },
-    {
       "keyword": "app lock by default",
       "type": "guide",
       "score": 42,
@@ -308,6 +266,16 @@
       "variants": []
     },
     {
+      "keyword": "lockmypix login",
+      "type": "guide",
+      "score": 42,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": []
+    },
+    {
       "keyword": "privacy on samsung phone",
       "type": "guide",
       "score": 42,
@@ -317,6 +285,16 @@
       "variants": [
         "samsung phones and privacy"
       ]
+    },
+    {
+      "keyword": "app lock application",
+      "type": "guide",
+      "score": 41,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": []
     },
     {
       "keyword": "safe folder password forgot",
@@ -344,14 +322,19 @@
       "variants": []
     },
     {
-      "keyword": "lockmypix login",
+      "keyword": "app lock unlock",
       "type": "guide",
-      "score": 39,
+      "score": 40,
       "sources": [
-        "google",
-        "bing"
+        "google"
       ],
-      "variants": []
+      "variants": [
+        "lock photo unlock",
+        "poco app lock unlock",
+        "app lock how to unlock",
+        "app lock unlock code",
+        "lock unlock picture"
+      ]
     },
     {
       "keyword": "vaulty towers",
@@ -396,18 +379,6 @@
       ]
     },
     {
-      "keyword": "vault approle",
-      "type": "guide",
-      "score": 37,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "vault approle login"
-      ]
-    },
-    {
       "keyword": "photo vault free download",
       "type": "guide",
       "score": 36,
@@ -418,6 +389,18 @@
         "photo vault recovery app download",
         "photo video vault app download",
         "vault vst free download"
+      ]
+    },
+    {
+      "keyword": "vault approle",
+      "type": "guide",
+      "score": 35,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "vault approle login"
       ]
     },
     {
@@ -444,6 +427,19 @@
       "variants": [
         "hide video call app",
         "hide video call"
+      ]
+    },
+    {
+      "keyword": "vault app login",
+      "type": "guide",
+      "score": 33,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "vault login app",
+        "vault login"
       ]
     },
     {
@@ -501,19 +497,6 @@
         "bing"
       ],
       "variants": []
-    },
-    {
-      "keyword": "vault app login",
-      "type": "guide",
-      "score": 31,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "vault login app",
-        "vault login"
-      ]
     },
     {
       "keyword": "is it safe to give phone for repair",
@@ -610,6 +593,30 @@
       ]
     },
     {
+      "keyword": "private photos password forgot",
+      "type": "guide",
+      "score": 26,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "private album forgot password",
+        "oneplus private photos password forgot"
+      ]
+    },
+    {
+      "keyword": "app lock uninstall",
+      "type": "guide",
+      "score": 26,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "app lock uninstall protection",
+        "app lock not uninstall"
+      ]
+    },
+    {
       "keyword": "lockmypix pro",
       "type": "guide",
       "score": 25,
@@ -628,18 +635,6 @@
       ],
       "variants": [
         "nokia phone lock open"
-      ]
-    },
-    {
-      "keyword": "private photos password forgot",
-      "type": "guide",
-      "score": 25,
-      "sources": [
-        "google"
-      ],
-      "variants": [
-        "private album forgot password",
-        "oneplus private photos password forgot"
       ]
     },
     {
@@ -717,6 +712,17 @@
       "variants": []
     },
     {
+      "keyword": "hide apps lenovo tablet",
+      "type": "guide",
+      "score": 22,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "hide apps tablet"
+      ]
+    },
+    {
       "keyword": "oppo app lock",
       "type": "guide",
       "score": 22,
@@ -759,31 +765,6 @@
       ]
     },
     {
-      "keyword": "hide apps lenovo tablet",
-      "type": "guide",
-      "score": 21,
-      "sources": [
-        "google"
-      ],
-      "variants": [
-        "hide apps tablet"
-      ]
-    },
-    {
-      "keyword": "private music album cover",
-      "type": "guide",
-      "score": 21,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "private album music",
-        "private dancer album cover",
-        "private music album"
-      ]
-    },
-    {
       "keyword": "photo vault your premium has expired",
       "type": "guide",
       "score": 20,
@@ -812,15 +793,6 @@
     },
     {
       "keyword": "private album on new phone",
-      "type": "guide",
-      "score": 20,
-      "sources": [
-        "bing"
-      ],
-      "variants": []
-    },
-    {
-      "keyword": "album with hidden bonus tracks",
       "type": "guide",
       "score": 20,
       "sources": [
@@ -885,17 +857,6 @@
       ]
     },
     {
-      "keyword": "app lock by domobile",
-      "type": "guide",
-      "score": 20,
-      "sources": [
-        "google"
-      ],
-      "variants": [
-        "app lock domobile"
-      ]
-    },
-    {
       "keyword": "how to use app vault",
       "type": "guide",
       "score": 20,
@@ -915,17 +876,6 @@
       ],
       "variants": [
         "hidden videos not playing"
-      ]
-    },
-    {
-      "keyword": "app lock update",
-      "type": "guide",
-      "score": 20,
-      "sources": [
-        "google"
-      ],
-      "variants": [
-        "photo lock update"
       ]
     },
     {
@@ -1012,19 +962,27 @@
       "variants": []
     },
     {
-      "keyword": "app lock uninstall",
+      "keyword": "app lock by domobile",
       "type": "guide",
       "score": 19,
       "sources": [
         "google"
       ],
       "variants": [
-        "app lock not uninstall",
-        "app lock uninstall protection"
+        "app lock domobile"
       ]
     },
     {
       "keyword": "hidden queen videos",
+      "type": "guide",
+      "score": 18,
+      "sources": [
+        "google"
+      ],
+      "variants": []
+    },
+    {
+      "keyword": "app lock how to set",
       "type": "guide",
       "score": 18,
       "sources": [
@@ -1224,20 +1182,22 @@
       ]
     },
     {
+      "keyword": "app lock update",
+      "type": "guide",
+      "score": 18,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "photo lock update"
+      ]
+    },
+    {
       "keyword": "app lock parental control",
       "type": "guide",
       "score": 17,
       "sources": [
         "bing"
-      ],
-      "variants": []
-    },
-    {
-      "keyword": "app lock how to set",
-      "type": "guide",
-      "score": 17,
-      "sources": [
-        "google"
       ],
       "variants": []
     },
@@ -1251,6 +1211,30 @@
       "variants": []
     },
     {
+      "keyword": "vault appleton",
+      "type": "guide",
+      "score": 17,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "vault 202 appleton"
+      ]
+    },
+    {
+      "keyword": "hide apps from app drawer",
+      "type": "guide",
+      "score": 17,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "hide apps drawer",
+        "hide apps from"
+      ]
+    },
+    {
       "keyword": "hidden folder android home screen",
       "type": "guide",
       "score": 17,
@@ -1260,6 +1244,18 @@
       "variants": [
         "hidden apps back on home screen",
         "how to lock home screen folder android"
+      ]
+    },
+    {
+      "keyword": "app lock time",
+      "type": "guide",
+      "score": 17,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "app to lock your phone for period of time",
+        "app lock time limit"
       ]
     },
     {
@@ -1276,23 +1272,20 @@
       ]
     },
     {
-      "keyword": "hide apps from app drawer",
-      "type": "guide",
-      "score": 17,
-      "sources": [
-        "google"
-      ],
-      "variants": [
-        "hide apps drawer",
-        "hide apps from"
-      ]
-    },
-    {
       "keyword": "photo vaults",
       "type": "guide",
       "score": 16,
       "sources": [
         "bing"
+      ],
+      "variants": []
+    },
+    {
+      "keyword": "photo vault vern dawg",
+      "type": "guide",
+      "score": 16,
+      "sources": [
+        "google"
       ],
       "variants": []
     },
@@ -1325,6 +1318,15 @@
     },
     {
       "keyword": "hidden journal.apps",
+      "type": "guide",
+      "score": 16,
+      "sources": [
+        "google"
+      ],
+      "variants": []
+    },
+    {
+      "keyword": "hide apps realme 9 pro",
       "type": "guide",
       "score": 16,
       "sources": [
@@ -1456,17 +1458,6 @@
       ]
     },
     {
-      "keyword": "app lock time",
-      "type": "guide",
-      "score": 16,
-      "sources": [
-        "google"
-      ],
-      "variants": [
-        "app to lock your phone for period of time"
-      ]
-    },
-    {
       "keyword": "face hide boy photo",
       "type": "guide",
       "score": 16,
@@ -1479,18 +1470,6 @@
       ]
     },
     {
-      "keyword": "vault appleton",
-      "type": "guide",
-      "score": 16,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "vault 202 appleton"
-      ]
-    },
-    {
       "keyword": "samsung galaxy app lock setting",
       "type": "guide",
       "score": 16,
@@ -1500,15 +1479,6 @@
       "variants": [
         "samsung a12 app lock setting"
       ]
-    },
-    {
-      "keyword": "photo vault vern dawg",
-      "type": "guide",
-      "score": 15,
-      "sources": [
-        "google"
-      ],
-      "variants": []
     },
     {
       "keyword": "applock google play",
@@ -1590,13 +1560,36 @@
         "bing"
       ],
       "variants": []
+    },
+    {
+      "keyword": "how to open vaulty files",
+      "type": "guide",
+      "score": 15,
+      "sources": [
+        "google"
+      ],
+      "variants": [
+        "how to open vaulty"
+      ]
+    },
+    {
+      "keyword": "what is app vault",
+      "type": "guide",
+      "score": 15,
+      "sources": [
+        "bing"
+      ],
+      "variants": [
+        "what is personal vault",
+        "what is vault app"
+      ]
     }
   ],
   "alreadyCovered": [
     {
       "keyword": "photo vault app",
       "type": "guide",
-      "score": 2460,
+      "score": 2493,
       "sources": [
         "google",
         "bing"
@@ -1616,7 +1609,7 @@
     {
       "keyword": "hide videos and photos",
       "type": "guide",
-      "score": 2383,
+      "score": 2397,
       "sources": [
         "bing",
         "google"
@@ -1636,7 +1629,7 @@
     {
       "keyword": "gallery lock app",
       "type": "guide",
-      "score": 1661,
+      "score": 1662,
       "sources": [
         "google",
         "bing"
@@ -1649,14 +1642,14 @@
         "gallery lock password",
         "how to lock gallery in samsung",
         "gallery lock without app",
-        "gallery lock open"
+        "gallery lock video"
       ],
       "coveredBy": "guides/gallery-lock-android"
     },
     {
       "keyword": "lock photos",
       "type": "guide",
-      "score": 883,
+      "score": 879,
       "sources": [
         "google",
         "bing"
@@ -1676,7 +1669,7 @@
     {
       "keyword": "how to hide photos in samsung gallery",
       "type": "guide",
-      "score": 745,
+      "score": 753,
       "sources": [
         "google",
         "bing"
@@ -1696,7 +1689,7 @@
     {
       "keyword": "how to hide pictures",
       "type": "guide",
-      "score": 659,
+      "score": 654,
       "sources": [
         "google",
         "bing"
@@ -1716,7 +1709,7 @@
     {
       "keyword": "secure folder samsung",
       "type": "guide",
-      "score": 619,
+      "score": 618,
       "sources": [
         "google",
         "bing"
@@ -1727,16 +1720,16 @@
         "how to secure folder",
         "secure folder samsung forgot password",
         "how to access secure folder samsung",
-        "secure folder android",
+        "secure folder app",
         "secure folder in samsung",
-        "secure folder app"
+        "secure folder samsung app"
       ],
       "coveredBy": "compare/sealcloak-vs-files-by-google-safe-folder"
     },
     {
       "keyword": "hide photos google photos",
       "type": "guide",
-      "score": 537,
+      "score": 541,
       "sources": [
         "google",
         "bing"
@@ -1746,17 +1739,17 @@
         "how to hide photos in google photos",
         "hide photos on google photos",
         "how to hide photos on google photos",
-        "hide photos google gallery",
         "how to hide private photos in google photos",
-        "how to hide locked folder in google photos",
-        "hide photos google pixel"
+        "hide pictures in google photos",
+        "hide photos google pixel",
+        "how to hide locked folder in google photos"
       ],
       "coveredBy": "guides/how-to-hide-photos-on-android"
     },
     {
       "keyword": "hide apps on android",
       "type": "guide",
-      "score": 525,
+      "score": 529,
       "sources": [
         "google",
         "bing"
@@ -1776,7 +1769,7 @@
     {
       "keyword": "app lock on samsung",
       "type": "guide",
-      "score": 452,
+      "score": 458,
       "sources": [
         "google",
         "bing"
@@ -1786,8 +1779,8 @@
         "app lock in samsung",
         "samsung app lock",
         "samsung app lock setting",
-        "samsung galaxy app lock",
         "app lock on samsung phone",
+        "samsung galaxy app lock",
         "how to app lock in samsung",
         "best app lock for samsung"
       ],
@@ -1796,7 +1789,7 @@
     {
       "keyword": "private photo vault login",
       "type": "guide",
-      "score": 401,
+      "score": 406,
       "sources": [
         "bing",
         "google"
@@ -1805,8 +1798,8 @@
         "private photo vault free",
         "private photo vault - keepsafe",
         "private photo vault app login",
-        "private photo vault keepsafe",
         "is private photo vault safe",
+        "private photo vault keepsafe",
         "private photo vault cloud",
         "sv private photo vault",
         "private photo vault cost"
@@ -1816,7 +1809,7 @@
     {
       "keyword": "locked photos in google photos",
       "type": "guide",
-      "score": 391,
+      "score": 394,
       "sources": [
         "bing"
       ],
@@ -1835,7 +1828,7 @@
     {
       "keyword": "app lock",
       "type": "guide",
-      "score": 375,
+      "score": 371,
       "sources": [
         "google",
         "bing"
@@ -1914,14 +1907,14 @@
     {
       "keyword": "hide apps calculator",
       "type": "guide",
-      "score": 257,
+      "score": 256,
       "sources": [
         "google",
         "bing"
       ],
       "variants": [
-        "hide photos calculator app",
         "calculator lock and hide app",
+        "hide photos calculator app",
         "hide video calculator",
         "hide apps behind calculator",
         "hide photos calculator",
@@ -1934,7 +1927,7 @@
     {
       "keyword": "hide apps samsung",
       "type": "guide",
-      "score": 255,
+      "score": 253,
       "sources": [
         "bing",
         "google"
@@ -1942,9 +1935,9 @@
       "variants": [
         "hide apps on samsung",
         "hide apps in samsung",
-        "hide apps samsung galaxy",
         "hide apps samsung s25",
         "hide videos on samsung phone",
+        "hide apps samsung galaxy",
         "how to hide apps in samsung",
         "hide videos in samsung mobile",
         "how to hide apps on samsung"
@@ -1992,9 +1985,29 @@
       "coveredBy": "guides/samsung-hidden-photos"
     },
     {
+      "keyword": "oneplus app lock forgot password",
+      "type": "guide",
+      "score": 247,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "xiaomi app lock forgot password",
+        "gallery lock password forgot",
+        "gallery lock forgot password",
+        "oppo app lock forgot password",
+        "tecno app lock forgot password",
+        "forgot app lock password oppo",
+        "realme app lock password forgot",
+        "infinix app lock password forgot"
+      ],
+      "coveredBy": "guides/xiaomi-app-lock-forgot-password"
+    },
+    {
       "keyword": "hide private photos",
       "type": "guide",
-      "score": 243,
+      "score": 239,
       "sources": [
         "google",
         "bing"
@@ -2010,26 +2023,6 @@
         "how to private photos"
       ],
       "coveredBy": "guides/how-to-hide-photos-on-android"
-    },
-    {
-      "keyword": "xiaomi app lock forgot password",
-      "type": "guide",
-      "score": 239,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "gallery lock password forgot",
-        "gallery lock forgot password",
-        "oppo app lock forgot password",
-        "oneplus app lock forgot password",
-        "nothing phone app lock password forgot",
-        "tecno app lock forgot password",
-        "redmi app lock forgot password",
-        "forgot app lock password oppo"
-      ],
-      "coveredBy": "guides/xiaomi-app-lock-forgot-password"
     },
     {
       "keyword": "gallery lock free download",
@@ -2053,10 +2046,10 @@
     {
       "keyword": "hide photos video and app lock",
       "type": "guide",
-      "score": 224,
+      "score": 226,
       "sources": [
-        "bing",
-        "google"
+        "google",
+        "bing"
       ],
       "variants": [
         "hide video lock app",
@@ -2068,29 +2061,9 @@
       "coveredBy": "guides/hide-videos-on-android"
     },
     {
-      "keyword": "hide video game",
-      "type": "guide",
-      "score": 224,
-      "sources": [
-        "bing",
-        "google"
-      ],
-      "variants": [
-        "hide video app",
-        "video hide without app",
-        "hide apps game",
-        "hide video game consoles",
-        "hide apps video",
-        "best hide video app",
-        "hide and paint video game",
-        "hide and seek game video"
-      ],
-      "coveredBy": "guides/hide-videos-on-android"
-    },
-    {
       "keyword": "private space android 15",
       "type": "guide",
-      "score": 223,
+      "score": 221,
       "sources": [
         "google",
         "bing"
@@ -2108,9 +2081,29 @@
       "coveredBy": "compare/sealcloak-vs-android-private-space"
     },
     {
+      "keyword": "hide video game",
+      "type": "guide",
+      "score": 221,
+      "sources": [
+        "bing",
+        "google"
+      ],
+      "variants": [
+        "hide video app",
+        "video hide without app",
+        "hide video game consoles",
+        "hide apps video",
+        "best hide video app",
+        "hide apps game",
+        "hide and paint video game",
+        "hide and seek game video"
+      ],
+      "coveredBy": "guides/hide-videos-on-android"
+    },
+    {
       "keyword": "photo locker",
       "type": "guide",
-      "score": 222,
+      "score": 220,
       "sources": [
         "google",
         "bing"
@@ -2120,37 +2113,17 @@
         "photo locker amazon",
         "photo locker for tracing",
         "photo locker pro",
-        "photo locker app download",
         "photo locker download",
         "photo locker software",
+        "photo locker app download",
         "photo and video locker"
       ],
       "coveredBy": "guides/photo-locker-app"
     },
     {
-      "keyword": "app lock setting",
-      "type": "guide",
-      "score": 217,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "vivo app lock setting",
-        "poco app lock setting",
-        "infinix app lock setting",
-        "itel app lock setting",
-        "lava app lock setting",
-        "oppo app lock setting",
-        "nothing phone app lock setting",
-        "pixel app lock setting"
-      ],
-      "coveredBy": "guides/vivo-app-lock"
-    },
-    {
       "keyword": "photo vault password reset",
       "type": "guide",
-      "score": 215,
+      "score": 202,
       "sources": [
         "bing",
         "google"
@@ -2158,19 +2131,39 @@
       "variants": [
         "photo vault forgot password",
         "photo vault password recovery",
-        "photo vault app forgot password",
         "how to reset photo vault password",
         "how to recover photo vault password",
         "how to reset photo vault app password",
         "how to forgot photo vault password",
-        "photo vault how to recover password"
+        "photo vault how to recover password",
+        "how to reset vault app password"
       ],
       "coveredBy": "guides/photo-vault-password-reset"
     },
     {
+      "keyword": "app lock setting",
+      "type": "guide",
+      "score": 197,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "vivo app lock setting",
+        "poco app lock setting",
+        "itel app lock setting",
+        "lava app lock setting",
+        "oppo app lock setting",
+        "infinix app lock setting",
+        "nothing phone app lock setting",
+        "pixel app lock setting"
+      ],
+      "coveredBy": "guides/vivo-app-lock"
+    },
+    {
       "keyword": "how to hide gallery",
       "type": "guide",
-      "score": 192,
+      "score": 193,
       "sources": [
         "google",
         "bing"
@@ -2190,7 +2183,7 @@
     {
       "keyword": "hide photo and video",
       "type": "guide",
-      "score": 190,
+      "score": 189,
       "sources": [
         "bing"
       ],
@@ -2200,8 +2193,8 @@
         "hide photo without app",
         "hide photo video app",
         "photo hide app",
-        "photo video hide app",
         "hide photo video calculator",
+        "photo video hide app",
         "hide photo video"
       ],
       "coveredBy": "guides/hide-videos-on-android"
@@ -2209,7 +2202,7 @@
     {
       "keyword": "private album vs secure folder",
       "type": "compare",
-      "score": 186,
+      "score": 187,
       "sources": [
         "google"
       ],
@@ -2228,7 +2221,7 @@
     {
       "keyword": "gallery vault app",
       "type": "guide",
-      "score": 179,
+      "score": 184,
       "sources": [
         "google",
         "bing"
@@ -2263,37 +2256,6 @@
       "coveredBy": "guides/hide-videos-on-android"
     },
     {
-      "keyword": "hide apps download",
-      "type": "guide",
-      "score": 173,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [
-        "hide videos app download",
-        "hide video download",
-        "hide apps download free",
-        "best hide apps for android download",
-        "hide photos app download",
-        "best hide apps download",
-        "hide apps download for android",
-        "hide apps lock download"
-      ],
-      "coveredBy": "guides/hide-apps-on-android"
-    },
-    {
-      "keyword": "photo vault customer service",
-      "type": "guide",
-      "score": 165,
-      "sources": [
-        "google",
-        "bing"
-      ],
-      "variants": [],
-      "coveredBy": "guides/photo-vault-customer-service"
-    },
-    {
       "keyword": "photo vault by keepsafe",
       "type": "guide",
       "score": 164,
@@ -2308,6 +2270,24 @@
         "photo vault by keepsafe app"
       ],
       "coveredBy": "compare/sealcloak-vs-keepsafe"
+    },
+    {
+      "keyword": "hide photos on fire tablet",
+      "type": "guide",
+      "score": 163,
+      "sources": [
+        "bing"
+      ],
+      "variants": [
+        "hide apps amazon fire tablet",
+        "hide apps on fire tablet",
+        "hide apps on amazon fire tablet",
+        "how to hide photos on fire tablet",
+        "hide apps fire tablet",
+        "how to hide apps on fire tablet",
+        "how to hide apps on amazon fire tablet"
+      ],
+      "coveredBy": "guides/how-to-hide-photos-on-android"
     },
     {
       "keyword": "secure folder alternative",
@@ -2328,35 +2308,17 @@
       "coveredBy": "compare/sealcloak-vs-files-by-google-safe-folder"
     },
     {
-      "keyword": "hide photos on fire tablet",
-      "type": "guide",
-      "score": 162,
-      "sources": [
-        "bing"
-      ],
-      "variants": [
-        "hide apps amazon fire tablet",
-        "hide apps on fire tablet",
-        "hide apps on amazon fire tablet",
-        "how to hide photos on fire tablet",
-        "hide apps fire tablet",
-        "how to hide apps on fire tablet",
-        "how to hide apps on amazon fire tablet"
-      ],
-      "coveredBy": "guides/how-to-hide-photos-on-android"
-    },
-    {
       "keyword": "best private photo sharing app",
       "type": "guide",
-      "score": 158,
+      "score": 157,
       "sources": [
         "google",
         "bing"
       ],
       "variants": [
         "private photo sharing",
-        "private photo sharing websites",
         "private photo sharing app for family",
+        "private photo sharing websites",
         "private unfiltered photo sharing"
       ],
       "coveredBy": "guides/best-private-photo-storage-app"
@@ -2382,9 +2344,29 @@
       "coveredBy": "guides/samsung-hidden-photos"
     },
     {
+      "keyword": "hide apps download",
+      "type": "guide",
+      "score": 155,
+      "sources": [
+        "bing",
+        "google"
+      ],
+      "variants": [
+        "hide videos app download",
+        "hide apps download free",
+        "hide video download",
+        "hide photos app download",
+        "best hide apps for android download",
+        "best hide apps download",
+        "hide apps download for android",
+        "hide apps download free android"
+      ],
+      "coveredBy": "guides/hide-apps-on-android"
+    },
+    {
       "keyword": "hidden album",
       "type": "guide",
-      "score": 140,
+      "score": 142,
       "sources": [
         "google",
         "bing"
@@ -2396,15 +2378,15 @@
         "how to hidden photo album",
         "how to hidden album photos",
         "hidden album in samsung",
-        "samsung hidden album",
-        "hidden album in redmi"
+        "hidden album in redmi",
+        "hidden album photos"
       ],
       "coveredBy": "guides/samsung-hidden-photos"
     },
     {
       "keyword": "hide photos in vivo phone",
       "type": "guide",
-      "score": 136,
+      "score": 139,
       "sources": [
         "google"
       ],
@@ -2481,9 +2463,29 @@
       "coveredBy": "guides/hide-videos-on-android"
     },
     {
-      "keyword": "app lock password",
+      "keyword": "motorola app lock",
       "type": "guide",
       "score": 128,
+      "sources": [
+        "google",
+        "bing"
+      ],
+      "variants": [
+        "app lock in motorola phone",
+        "app lock motorola",
+        "motorola app lock settings",
+        "how to enable app lock in motorola",
+        "app lock on motorola",
+        "how to app lock in motorola",
+        "motorola app lock feature",
+        "app lock in motorola"
+      ],
+      "coveredBy": "guides/motorola-app-lock"
+    },
+    {
+      "keyword": "app lock password",
+      "type": "guide",
+      "score": 126,
       "sources": [
         "google",
         "bing"
@@ -2501,7 +2503,7 @@
       "coveredBy": "guides/gallery-lock-android"
     },
     {
-      "keyword": "motorola app lock",
+      "keyword": "vivo app lock",
       "type": "guide",
       "score": 126,
       "sources": [
@@ -2509,36 +2511,36 @@
         "bing"
       ],
       "variants": [
-        "app lock in motorola phone",
-        "app lock motorola",
-        "motorola app lock settings",
-        "how to enable app lock in motorola",
-        "app lock on motorola",
-        "how to app lock in motorola",
-        "app lock in motorola",
-        "motorola app lock feature"
+        "app lock vivo",
+        "vivo app lock unlock",
+        "app lock vivo phone",
+        "how to lock app in vivo phone",
+        "app lock in vivo mobile",
+        "vivo app lock password",
+        "app lock vivo y21",
+        "how to app lock in vivo"
       ],
-      "coveredBy": "guides/motorola-app-lock"
+      "coveredBy": "guides/vivo-app-lock"
     },
     {
-      "keyword": "vivo app lock",
+      "keyword": "safe folder",
       "type": "guide",
-      "score": 125,
+      "score": 121,
       "sources": [
         "google",
         "bing"
       ],
       "variants": [
-        "app lock vivo",
-        "app lock vivo phone",
-        "vivo app lock unlock",
-        "how to lock app in vivo phone",
-        "app lock in vivo mobile",
-        "how to app lock in vivo",
-        "app lock vivo y21",
-        "vivo app lock password"
+        "safe folder app",
+        "how to safe folder password",
+        "how to safe folder",
+        "safe folder files",
+        "safe folder google",
+        "safe folder android",
+        "safe folder password",
+        "safe folder pixel"
       ],
-      "coveredBy": "guides/vivo-app-lock"
+      "coveredBy": "compare/sealcloak-vs-files-by-google-safe-folder"
     }
   ]
 }
