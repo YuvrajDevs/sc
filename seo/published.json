@@ -222,5 +222,12 @@
     "section": "scenarios",
     "keyword": "someone asks to borrow your phone",
     "score": 0
+  },
+  {
+    "date": "2026-12-13",
+    "slug": "samsung-private-album",
+    "section": "guides",
+    "keyword": "private album samsung",
+    "score": 132
   }
 ]
